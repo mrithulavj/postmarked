@@ -2268,5 +2268,129 @@
   "paper": "#f3e8d8",
   "env": "#6d7fa3",
   "credit": "[Chinese temple in Maimachin, Mongolia](https://www.loc.gov/pictures/item/99615504/) (Library of Congress, photographed 1885–86, no rights statement given)"
+ },
+ {
+  "key": "greatwall",
+  "country": "China",
+  "region": "Asia",
+  "map": "China",
+  "at": [
+   116.02,
+   40.36
+  ],
+  "near": 2.5,
+  "name": "The Great Wall of China",
+  "year": "c. 1895",
+  "word": "明信片",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "env": "#5b7f86",
+  "credit": "[Top of the Great Wall](https://www.loc.gov/pictures/item/2025703650/) (Library of Congress, no known restrictions)",
+  "wonder": true
+ },
+ {
+  "key": "colosseum",
+  "country": "Italy",
+  "region": "Europe",
+  "map": "Italy",
+  "at": [
+   12.49,
+   41.89
+  ],
+  "near": 2,
+  "name": "The Colosseum, Rome",
+  "year": "c. 1890",
+  "word": "Cartolina postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "env": "#d98a7c",
+  "credit": "[Exterior of the Coliseum, Rome, Italy](https://www.loc.gov/pictures/item/2001700941/) (Library of Congress, no known restrictions)",
+  "wonder": true
+ },
+ {
+  "key": "petra",
+  "country": "Jordan",
+  "region": "Asia",
+  "map": "Jordan",
+  "at": [
+   35.44,
+   30.33
+  ],
+  "near": 2,
+  "name": "The Treasury, Petra",
+  "year": "c. 1898",
+  "word": "بطاقة بريدية",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "env": "#f0b06a",
+  "credit": "[Petra. Front view of Temple of el-Khazneh](https://www.loc.gov/pictures/item/2019698254/) (Library of Congress, no known restrictions)",
+  "wonder": true
+ },
+ {
+  "key": "chichenitza",
+  "country": "Mexico",
+  "region": "Americas",
+  "map": "Mexico",
+  "at": [
+   -88.57,
+   20.68
+  ],
+  "near": 2,
+  "name": "El Castillo, Chichén Itzá",
+  "year": "1843",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "env": "#d9b27c",
+  "credit": "[Castillo, Chichen Itza](https://www.loc.gov/pictures/item/2022637850/) (Library of Congress, no known restrictions)",
+  "wonder": true
+ },
+ {
+  "key": "penang",
+  "country": "Malaysia",
+  "region": "Asia",
+  "map": "Malaysia",
+  "at": [
+   114.7,
+   3.5
+  ],
+  "near": 3,
+  "name": "Malay boats in Penang harbour",
+  "year": "c. 1907",
+  "word": "Poskad",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "env": "#e9b567",
+  "credit": "[Malay boats in the harbor at Penang, Straits Settlement](https://www.loc.gov/pictures/item/2020639370/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "singapore",
+  "country": "Singapore",
+  "region": "Asia",
+  "map": "Singapore",
+  "at": [
+   103.82,
+   1.35
+  ],
+  "near": 5,
+  "name": "The fishing harbour, Singapore",
+  "year": "c. 1880",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "env": "#3d7a80",
+  "credit": "[Singapore. The fisheries](https://www.loc.gov/pictures/item/2025715345/) (Library of Congress, no known restrictions)"
  }
 ]

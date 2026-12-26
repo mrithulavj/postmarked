@@ -107,5 +107,11 @@ These pictures come from Wikimedia Commons and the Library of Congress, under th
 | Yemen | The camel market town, Aden | [Aden - View of camel market town](https://www.loc.gov/pictures/item/2025716397/) (Library of Congress, no known restrictions) |
 | Kazakhstan | The bazaar, Semey | [Bazar i.e, bazaar at Semipalatinsk i.e, Seme i](https://www.loc.gov/pictures/item/99615488/) (Library of Congress, photographed 1885–86, no rights statement given) |
 | Mongolia | The temple at Maimachin | [Chinese temple in Maimachin, Mongolia](https://www.loc.gov/pictures/item/99615504/) (Library of Congress, photographed 1885–86, no rights statement given) |
+| China | The Great Wall of China | [Top of the Great Wall](https://www.loc.gov/pictures/item/2025703650/) (Library of Congress, no known restrictions) |
+| Italy | The Colosseum, Rome | [Exterior of the Coliseum, Rome, Italy](https://www.loc.gov/pictures/item/2001700941/) (Library of Congress, no known restrictions) |
+| Jordan | The Treasury, Petra | [Petra. Front view of Temple of el-Khazneh](https://www.loc.gov/pictures/item/2019698254/) (Library of Congress, no known restrictions) |
+| Mexico | El Castillo, Chichén Itzá | [Castillo, Chichen Itza](https://www.loc.gov/pictures/item/2022637850/) (Library of Congress, no known restrictions) |
+| Malaysia | Malay boats in Penang harbour | [Malay boats in the harbor at Penang, Straits Settlement](https://www.loc.gov/pictures/item/2020639370/) (Library of Congress, no known restrictions) |
+| Singapore | The fishing harbour, Singapore | [Singapore. The fisheries](https://www.loc.gov/pictures/item/2025715345/) (Library of Congress, no known restrictions) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).
