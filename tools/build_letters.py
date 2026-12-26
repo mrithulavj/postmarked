@@ -50,5 +50,5 @@ with open(f'{ROOT}/letters.js', 'w', encoding='utf8') as f:
     for k, d in out.items(): f.write(f'  {k}: {json.dumps(d, ensure_ascii=False)},\n')
     f.write('};\n')
 with open(f'{ROOT}/CREDITS.md', 'w', encoding='utf8') as f:
-    f.write('# Picture credits\n\nThese pictures come from Wikimedia Commons, under the file names below.\n\n| Country | Card | Commons file |\n|---|---|---|\n' + '\n'.join(credits) + '\n\nThe globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).\n')
+    f.write('# Picture credits\n\nThese pictures come from Wikimedia Commons and the Library of Congress, under the names below.\n\n| Country | Card | Source |\n|---|---|---|\n' + '\n'.join(credits) + '\n\nThe globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).\n')
 print(len(out), 'letters,', len({d['country'] for d in out.values()}), 'countries')

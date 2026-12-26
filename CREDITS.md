@@ -1,8 +1,8 @@
 # Picture credits
 
-These pictures come from Wikimedia Commons, under the file names below.
+These pictures come from Wikimedia Commons and the Library of Congress, under the names below.
 
-| Country | Card | Commons file |
+| Country | Card | Source |
 |---|---|---|
 | Turkey | Hagia Sophia, Istanbul | [Hagia Sophia, Constantinople, Turkey, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Hagia_Sophia%2C_Constantinople%2C_Turkey%2C_ca._1897.jpg) (Public domain) |
 | Turkey | The Bosphorus | [Bosphorus, Rumelian & Anatolian Citadels, Constantinople, Turkey, ca. 1899.jpg](https://commons.wikimedia.org/wiki/File:Bosphorus%2C_Rumelian_%26_Anatolian_Citadels%2C_Constantinople%2C_Turkey%2C_ca._1899.jpg) (Public domain) |
@@ -32,5 +32,38 @@ These pictures come from Wikimedia Commons, under the file names below.
 | Portugal | Washing day, Madeira | [Lavadeiras da Madeira.jpg](https://commons.wikimedia.org/wiki/File:Lavadeiras_da_Madeira.jpg) (Public domain) |
 | New Zealand | Lake Manapouri | [White, Benoni fl 1900s -Lake Manawapouri, New Zealand. Benoni White del. A D Willis, lithographer, Wanganui, N.Z. (1902). (21019080613).jpg](https://commons.wikimedia.org/wiki/File:White%2C_Benoni_fl_1900s_-Lake_Manawapouri%2C_New_Zealand._Benoni_White_del._A_D_Willis%2C_lithographer%2C_Wanganui%2C_N.Z._%281902%29._%2821019080613%29.jpg) (No restrictions) |
 | Hungary | Visegrád on the Danube | [Visegrad 1900.jpg](https://commons.wikimedia.org/wiki/File:Visegrad_1900.jpg) (Public domain) |
+| Argentina | Plaza Libertad, Buenos Aires | [Buenos Aires. Plaza Libertad](https://www.loc.gov/pictures/item/2017656789/) (Library of Congress, no known restrictions) |
+| Bahamas | Bay Street, Nassau | [Bay Street, Nassau, Bahama Islands](https://www.loc.gov/pictures/item/2008679534/) (Library of Congress, no known restrictions) |
+| Belarus | A church in Minsk | [Minsk. Sobor](https://www.loc.gov/pictures/item/2018680077/) (Library of Congress, no known restrictions) |
+| Bolivia | The cathedral, La Paz | [The Cathedral at La Paz, Bolivia](https://www.loc.gov/pictures/item/2006679701/) (Library of Congress, no known restrictions) |
+| Chile | Milk sellers, Valparaíso | [Milk peddlers with horses in the street, Valparaíso, Chile](https://www.loc.gov/pictures/item/97510084/) (Library of Congress, no known restrictions) |
+| Costa Rica | National Theatre, San José | [National Theatre at San Jose, Costa Rica](https://www.loc.gov/pictures/item/2016820962/) (Library of Congress, no known restrictions) |
+| Dominica | Roseau from the sea | [Roseau, Dominica](https://www.loc.gov/pictures/item/91790577/) (Library of Congress, no known restrictions) |
+| Antigua and Barbuda | St John's harbour | [St. John's Harbour, Antigua](https://www.loc.gov/pictures/item/2003671765/) (Library of Congress, no known restrictions) |
+| Czechia | National Theatre, Prague | [National Theatre, Prague, Bohemia, Austro-Hungary](https://www.loc.gov/pictures/item/2002708489/) (Library of Congress, no known restrictions) |
+| Dominican Republic | Santo Domingo, an old view | [Urbs Domingo in Hispaniola; bird's-eye view of Santo Domingo](https://www.loc.gov/pictures/item/2022651722/) (Library of Congress, no known restrictions) |
+| Estonia | Viru Gate, Tallinn | [Tallinn. Viru varav. Reval. Lempforie](https://www.loc.gov/pictures/item/2025705231/) (Library of Congress, no known restrictions) |
+| Falkland Islands | Shipping at Port Stanley | [Shipping and view of entrance, Port Stanley](https://www.loc.gov/pictures/item/2025705266/) (Library of Congress, no known restrictions) |
+| Finland | Uspenski Cathedral, Helsinki | [The new cathedral, Helsingfors, Russia, i.e., Helsinki, Finland](https://www.loc.gov/pictures/item/2001697412/) (Library of Congress, no known restrictions) |
+| Grenada | St George's, an old view | [Vue du fort et ville de St. George dans l'isle de la Grenade et du Morne de l'hopital emporté d'assaut par les troupes f](https://www.loc.gov/pictures/item/2004670070/) (Library of Congress, no known restrictions) |
+| Guatemala | The arch and Volcán de Agua, Antigua | [Arch of St. Catherine and Volcano "Agua", Antigua, Guatemala](https://www.loc.gov/pictures/item/2025710526/) (Library of Congress, no known restrictions) |
+| Haiti | A street in Port-au-Prince | [Street scene, Port-au-Prince, Hayti, W.I](https://www.loc.gov/pictures/item/2016798789/) (Library of Congress, no known restrictions) |
+| Iceland | Reykjavík | [Reykjavik](https://www.loc.gov/pictures/item/2025710652/) (Library of Congress, no known restrictions) |
+| Jamaica | Kingston harbour | [Boat landing, Kingston, Jamaica, W.I](https://www.loc.gov/pictures/item/2016808494/) (Library of Congress, no known restrictions) |
+| Latvia | The quay, Riga | [Panorama by the quay, Riga, Russia, (i.e., Latvia)](https://www.loc.gov/pictures/item/2001697480/) (Library of Congress, no known restrictions) |
+| Mexico | The cathedral, Mexico City | [Cathedral de Mexico, Mexico City, Mexico](https://www.loc.gov/pictures/item/2002714360/) (Library of Congress, no known restrictions) |
+| Peru | Plaza de Armas, Lima | [Cathedral in the Plaza de Armas, Lima, Peru](https://www.loc.gov/pictures/item/93511954/) (Library of Congress, no known restrictions) |
+| Saint Kitts and Nevis | The hills of St Kitts | [The lovely isle of St. Kitts, B. W. I](https://www.loc.gov/pictures/item/2021642021/) (Library of Congress, no known restrictions) |
+| Saint Lucia | The Pitons from the water | [Gran Piton, St. Lucia, B.W.I. - mountain wonder of the Indies](https://www.loc.gov/pictures/item/2003681166/) (Library of Congress, no known restrictions) |
+| Saint Vincent and the Grenadines | Above Kingstown | [Kingstown, St. Vincent, B.W.I., from the heights, showing Bequia and the Grenadines](https://www.loc.gov/pictures/item/2003680298/) (Library of Congress, no known restrictions) |
+| Slovakia | Štrbské Pleso, High Tatras | [Csorber (i.e., Csorba) See, Tatra, Austro-Hungary](https://www.loc.gov/pictures/item/2002710902/) (Library of Congress, no known restrictions) |
+| Suriname | Keizerstraat, Paramaribo | [Paramaribo (Suriname) Keizerstraat](https://www.loc.gov/pictures/item/2025715629/) (Library of Congress, no known restrictions) |
+| Sweden | Skansen, Stockholm | [Skansen, Stockholm, Sweden](https://www.loc.gov/pictures/item/2001700740/) (Library of Congress, no known restrictions) |
+| Trinidad and Tobago | Royal palms, Port of Spain | [Royal palms, Port of Spain, Trinidad, W.I](https://www.loc.gov/pictures/item/2016808521/) (Library of Congress, no known restrictions) |
+| Venezuela | The cathedral and plaza, Caracas | [Cathedral and plaza, Caracas, Venezuela](https://www.loc.gov/pictures/item/2016798826/) (Library of Congress, no known restrictions) |
+| El Salvador | Market day, San Salvador | [Market at San Salvador, El Salvador](https://www.loc.gov/pictures/item/2006683813/) (Library of Congress, no known restrictions) |
+| Greenland | Homes at Prøven, 1881 | [Natives and hut at Proven, Greenland, July, 1881](https://www.loc.gov/pictures/item/2009634182/) (Library of Congress, no known restrictions) |
+| Albania | A shepherd on the Shkodër road | [On the road between old Scutari and Scutari proper. A shepherd bringing his sheep home. He wears the white wool Albanian](https://www.loc.gov/pictures/item/2017678699/) (Library of Congress, no known restrictions) |
+| Puerto Rico | El Morro, San Juan | [Morro, San Juan, Puerto Rico, EL](https://www.loc.gov/pictures/item/2016798806/) (Library of Congress, no known restrictions) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).

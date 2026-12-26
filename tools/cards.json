@@ -768,5 +768,665 @@
   "credit": "[Visegrad 1900.jpg](https://commons.wikimedia.org/wiki/File:Visegrad_1900.jpg) (Public domain)",
   "env": "#d9b27c",
   "region": "Europe"
+ },
+ {
+  "key": "buenosaires",
+  "country": "Argentina",
+  "region": "Americas",
+  "map": "Argentina",
+  "at": [
+   -64.7,
+   -34.6
+  ],
+  "near": 1.4,
+  "name": "Plaza Libertad, Buenos Aires",
+  "year": "c. 1890",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "env": "#e3b7bd",
+  "credit": "[Buenos Aires. Plaza Libertad](https://www.loc.gov/pictures/item/2017656789/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "nassau",
+  "country": "Bahamas",
+  "region": "Americas",
+  "map": "Bahamas",
+  "at": [
+   -77.9,
+   24.5
+  ],
+  "near": 4.5,
+  "name": "Bay Street, Nassau",
+  "year": "1901",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "env": "#ee9f6e",
+  "credit": "[Bay Street, Nassau, Bahama Islands](https://www.loc.gov/pictures/item/2008679534/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "minsk",
+  "country": "Belarus",
+  "region": "Europe",
+  "map": "Belarus",
+  "at": [
+   28,
+   53.5
+  ],
+  "near": 3,
+  "name": "A church in Minsk",
+  "year": "1912",
+  "word": "Паштоўка",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "env": "#6d7fa3",
+  "credit": "[Minsk. Sobor](https://www.loc.gov/pictures/item/2018680077/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "lapaz",
+  "country": "Bolivia",
+  "region": "Americas",
+  "map": "Bolivia",
+  "at": [
+   -64.7,
+   -16.7
+  ],
+  "near": 1.8,
+  "name": "The cathedral, La Paz",
+  "year": "1868",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "env": "#5b7f86",
+  "credit": "[The Cathedral at La Paz, Bolivia](https://www.loc.gov/pictures/item/2006679701/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "valparaiso",
+  "country": "Chile",
+  "region": "Americas",
+  "map": "Chile",
+  "at": [
+   -71.2,
+   -35.9
+  ],
+  "near": 2.1,
+  "name": "Milk sellers, Valparaíso",
+  "year": "c. 1890",
+  "word": "Tarjeta postal",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "env": "#d98a7c",
+  "credit": "[Milk peddlers with horses in the street, Valparaíso, Chile](https://www.loc.gov/pictures/item/97510084/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "sanjose",
+  "country": "Costa Rica",
+  "region": "Americas",
+  "map": "Costa Rica",
+  "at": [
+   -84.2,
+   10
+  ],
+  "near": 4.5,
+  "name": "National Theatre, San José",
+  "year": "c. 1909",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "env": "#f0b06a",
+  "credit": "[National Theatre at San Jose, Costa Rica](https://www.loc.gov/pictures/item/2016820962/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "roseau",
+  "country": "Dominica",
+  "region": "Americas",
+  "map": "Dominica",
+  "at": [
+   -61.36,
+   15.42
+  ],
+  "near": 5,
+  "name": "Roseau from the sea",
+  "year": "1837",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "env": "#d9b27c",
+  "credit": "[Roseau, Dominica](https://www.loc.gov/pictures/item/91790577/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "stjohns",
+  "country": "Antigua and Barbuda",
+  "region": "Americas",
+  "map": "Antigua and Barbuda",
+  "at": [
+   -61.8,
+   17.08
+  ],
+  "near": 5,
+  "name": "St John's harbour",
+  "year": "",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "env": "#e9b567",
+  "credit": "[St. John's Harbour, Antigua](https://www.loc.gov/pictures/item/2003671765/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "prague",
+  "country": "Czechia",
+  "region": "Europe",
+  "map": "Czechia",
+  "at": [
+   15.3,
+   49.8
+  ],
+  "near": 4,
+  "name": "National Theatre, Prague",
+  "year": "c. 1890",
+  "word": "Dopisnice",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "env": "#3d7a80",
+  "credit": "[National Theatre, Prague, Bohemia, Austro-Hungary](https://www.loc.gov/pictures/item/2002708489/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "santodomingo",
+  "country": "Dominican Republic",
+  "region": "Americas",
+  "map": "Dominican Rep.",
+  "at": [
+   -70.5,
+   18.9
+  ],
+  "near": 4.5,
+  "name": "Santo Domingo, an old view",
+  "year": "1671",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "env": "#a8c98f",
+  "credit": "[Urbs Domingo in Hispaniola; bird's-eye view of Santo Domingo](https://www.loc.gov/pictures/item/2022651722/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "tallinn",
+  "country": "Estonia",
+  "region": "Europe",
+  "map": "Estonia",
+  "at": [
+   25.8,
+   58.6
+  ],
+  "near": 4.5,
+  "name": "Viru Gate, Tallinn",
+  "year": "c. 1890",
+  "word": "Postkaart",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "env": "#3f6b45",
+  "credit": "[Tallinn. Viru varav. Reval. Lempforie](https://www.loc.gov/pictures/item/2025705231/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "stanley",
+  "country": "Falkland Islands",
+  "region": "Americas",
+  "map": "Falkland Is.",
+  "at": [
+   -59.4,
+   -51.7
+  ],
+  "near": 4.5,
+  "name": "Shipping at Port Stanley",
+  "year": "c. 1870",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "env": "#e6c27a",
+  "credit": "[Shipping and view of entrance, Port Stanley](https://www.loc.gov/pictures/item/2025705266/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "helsinki",
+  "country": "Finland",
+  "region": "Europe",
+  "map": "Finland",
+  "at": [
+   26.1,
+   64.3
+  ],
+  "near": 2.6,
+  "name": "Uspenski Cathedral, Helsinki",
+  "year": "c. 1890",
+  "word": "Postikortti",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "env": "#31577f",
+  "credit": "[The new cathedral, Helsingfors, Russia, i.e., Helsinki, Finland](https://www.loc.gov/pictures/item/2001697412/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "stgeorges",
+  "country": "Grenada",
+  "region": "Americas",
+  "map": "Grenada",
+  "at": [
+   -61.68,
+   12.11
+  ],
+  "near": 5,
+  "name": "St George's, an old view",
+  "year": "",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "env": "#9dc0df",
+  "credit": "[Vue du fort et ville de St. George dans l'isle de la Grenade et du Morne de l'hopital emporté d'assaut par les troupes f](https://www.loc.gov/pictures/item/2004670070/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "antigua",
+  "country": "Guatemala",
+  "region": "Americas",
+  "map": "Guatemala",
+  "at": [
+   -90.4,
+   15.7
+  ],
+  "near": 3.7,
+  "name": "The arch and Volcán de Agua, Antigua",
+  "year": "c. 1940",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "env": "#27506b",
+  "credit": "[Arch of St. Catherine and Volcano \"Agua\", Antigua, Guatemala](https://www.loc.gov/pictures/item/2025710526/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "portauprince",
+  "country": "Haiti",
+  "region": "Americas",
+  "map": "Haiti",
+  "at": [
+   -72.7,
+   18.9
+  ],
+  "near": 4.5,
+  "name": "A street in Port-au-Prince",
+  "year": "1901",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "env": "#b9c7dc",
+  "credit": "[Street scene, Port-au-Prince, Hayti, W.I](https://www.loc.gov/pictures/item/2016798789/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "reykjavik",
+  "country": "Iceland",
+  "region": "Europe",
+  "map": "Iceland",
+  "at": [
+   -18.8,
+   65.1
+  ],
+  "near": 3.7,
+  "name": "Reykjavík",
+  "year": "c. 1900",
+  "word": "Póstkort",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "env": "#8f86b5",
+  "credit": "[Reykjavik](https://www.loc.gov/pictures/item/2025710652/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "kingston",
+  "country": "Jamaica",
+  "region": "Americas",
+  "map": "Jamaica",
+  "at": [
+   -77.3,
+   18.1
+  ],
+  "near": 4.5,
+  "name": "Kingston harbour",
+  "year": "1901",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "env": "#b9a6cf",
+  "credit": "[Boat landing, Kingston, Jamaica, W.I](https://www.loc.gov/pictures/item/2016808494/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "riga",
+  "country": "Latvia",
+  "region": "Europe",
+  "map": "Latvia",
+  "at": [
+   24.8,
+   56.8
+  ],
+  "near": 4.3,
+  "name": "The quay, Riga",
+  "year": "c. 1890",
+  "word": "Pastkarte",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "env": "#7fb9bd",
+  "credit": "[Panorama by the quay, Riga, Russia, (i.e., Latvia)](https://www.loc.gov/pictures/item/2001697480/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "mexicocity",
+  "country": "Mexico",
+  "region": "Americas",
+  "map": "Mexico",
+  "at": [
+   -102.2,
+   23.9
+  ],
+  "near": 1.5,
+  "name": "The cathedral, Mexico City",
+  "year": "1926",
+  "word": "Tarjeta postal",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "env": "#8cc0b0",
+  "credit": "[Cathedral de Mexico, Mexico City, Mexico](https://www.loc.gov/pictures/item/2002714360/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "lima",
+  "country": "Peru",
+  "region": "Americas",
+  "map": "Peru",
+  "at": [
+   -74.4,
+   -9.1
+  ],
+  "near": 1.7,
+  "name": "Plaza de Armas, Lima",
+  "year": "c. 1900",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "env": "#e8a998",
+  "credit": "[Cathedral in the Plaza de Armas, Lima, Peru](https://www.loc.gov/pictures/item/93511954/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "stkitts",
+  "country": "Saint Kitts and Nevis",
+  "region": "Americas",
+  "map": "Saint Kitts and Nevis",
+  "at": [
+   -62.75,
+   17.33
+  ],
+  "near": 5,
+  "name": "The hills of St Kitts",
+  "year": "1903",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "env": "#a9c4d6",
+  "credit": "[The lovely isle of St. Kitts, B. W. I](https://www.loc.gov/pictures/item/2021642021/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "granpiton",
+  "country": "Saint Lucia",
+  "region": "Americas",
+  "map": "Saint Lucia",
+  "at": [
+   -60.97,
+   13.9
+  ],
+  "near": 5,
+  "name": "The Pitons from the water",
+  "year": "1903",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "env": "#8fb4dc",
+  "credit": "[Gran Piton, St. Lucia, B.W.I. - mountain wonder of the Indies](https://www.loc.gov/pictures/item/2003681166/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "kingstown",
+  "country": "Saint Vincent and the Grenadines",
+  "region": "Americas",
+  "map": "Saint Vincent and the Grenadines",
+  "at": [
+   -61.2,
+   13.25
+  ],
+  "near": 5,
+  "name": "Above Kingstown",
+  "year": "1903",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "env": "#86a86a",
+  "credit": "[Kingstown, St. Vincent, B.W.I., from the heights, showing Bequia and the Grenadines](https://www.loc.gov/pictures/item/2003680298/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "strbske",
+  "country": "Slovakia",
+  "region": "Europe",
+  "map": "Slovakia",
+  "at": [
+   19.5,
+   48.7
+  ],
+  "near": 4.5,
+  "name": "Štrbské Pleso, High Tatras",
+  "year": "c. 1890",
+  "word": "Dopisnica",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "env": "#e3b7bd",
+  "credit": "[Csorber (i.e., Csorba) See, Tatra, Austro-Hungary](https://www.loc.gov/pictures/item/2002710902/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "paramaribo",
+  "country": "Suriname",
+  "region": "Americas",
+  "map": "Suriname",
+  "at": [
+   -55.9,
+   4.1
+  ],
+  "near": 3.4,
+  "name": "Keizerstraat, Paramaribo",
+  "year": "c. 1890",
+  "word": "Briefkaart",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "env": "#ee9f6e",
+  "credit": "[Paramaribo (Suriname) Keizerstraat](https://www.loc.gov/pictures/item/2025715629/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "skansen",
+  "country": "Sweden",
+  "region": "Europe",
+  "map": "Sweden",
+  "at": [
+   16.1,
+   62.4
+  ],
+  "near": 2.4,
+  "name": "Skansen, Stockholm",
+  "year": "c. 1890",
+  "word": "Brevkort",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "env": "#6d7fa3",
+  "credit": "[Skansen, Stockholm, Sweden](https://www.loc.gov/pictures/item/2001700740/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "portofspain",
+  "country": "Trinidad and Tobago",
+  "region": "Americas",
+  "map": "Trinidad and Tobago",
+  "at": [
+   -61.3,
+   10.4
+  ],
+  "near": 4.5,
+  "name": "Royal palms, Port of Spain",
+  "year": "1901",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "env": "#5b7f86",
+  "credit": "[Royal palms, Port of Spain, Trinidad, W.I](https://www.loc.gov/pictures/item/2016808521/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "caracas",
+  "country": "Venezuela",
+  "region": "Americas",
+  "map": "Venezuela",
+  "at": [
+   -66.2,
+   7.2
+  ],
+  "near": 1.9,
+  "name": "The cathedral and plaza, Caracas",
+  "year": "1901",
+  "word": "Tarjeta postal",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "env": "#d98a7c",
+  "credit": "[Cathedral and plaza, Caracas, Venezuela](https://www.loc.gov/pictures/item/2016798826/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "sansalvador",
+  "country": "El Salvador",
+  "region": "Americas",
+  "map": "El Salvador",
+  "at": [
+   -88.9,
+   13.7
+  ],
+  "near": 4.5,
+  "name": "Market day, San Salvador",
+  "year": "c. 1930",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "env": "#f0b06a",
+  "credit": "[Market at San Salvador, El Salvador](https://www.loc.gov/pictures/item/2006683813/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "proven",
+  "country": "Greenland",
+  "region": "Americas",
+  "map": "Greenland",
+  "at": [
+   -42,
+   73.2
+  ],
+  "near": 1.5,
+  "name": "Homes at Prøven, 1881",
+  "year": "1881",
+  "word": "Postkort",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "env": "#d9b27c",
+  "credit": "[Natives and hut at Proven, Greenland, July, 1881](https://www.loc.gov/pictures/item/2009634182/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "shkoder",
+  "country": "Albania",
+  "region": "Europe",
+  "map": "Albania",
+  "at": [
+   20,
+   41.1
+  ],
+  "near": 4.5,
+  "name": "A shepherd on the Shkodër road",
+  "year": "1921",
+  "word": "Kartolinë postare",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "env": "#e9b567",
+  "credit": "[On the road between old Scutari and Scutari proper. A shepherd bringing his sheep home. He wears the white wool Albanian](https://www.loc.gov/pictures/item/2017678699/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "elmorro",
+  "country": "Puerto Rico",
+  "region": "Americas",
+  "map": "Puerto Rico",
+  "at": [
+   -66.5,
+   18.2
+  ],
+  "near": 4.5,
+  "name": "El Morro, San Juan",
+  "year": "1901",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "env": "#3d7a80",
+  "credit": "[Morro, San Juan, Puerto Rico, EL](https://www.loc.gov/pictures/item/2016798806/) (Library of Congress, no known restrictions)"
  }
 ]
