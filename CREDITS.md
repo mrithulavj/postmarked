@@ -145,7 +145,7 @@ These pictures come from Wikimedia Commons and the Library of Congress, under th
 | Thailand | Wat Arun, Bangkok | [Bangkok - Elephant Wat exterior](https://www.loc.gov/pictures/item/2004707851/) (Library of Congress, no known restrictions) |
 | Armenia | Bringing home the spinning wheels, Yerevan | [Erivan -- Taking home spinning wheels & cotton](https://www.loc.gov/pictures/item/2014706302/) (Library of Congress, no known restrictions) |
 | Indonesia | Watering the street, Batavia (now Jakarta) | [Batavia - man watering the street with large watering cans hanging from shoulders](https://www.loc.gov/pictures/item/2004707814/) (Library of Congress, no known restrictions) |
-| Kyrgyzstan | Waiting for the eclipse, Tian Shan, 1907 | [Nabli︠u︡denīe solnechnago zatmi︠e︡nīi︠a︡ 1/I 1907 g. bliz st. Cherni︠a︡evo v gorakh Ti︠a︡nʹ-Shani︠a︡ nad Sali︠u︡ktinskim](https://www.loc.gov/pictures/item/2018680267/) (Library of Congress, no known restrictions) |
 | Nigeria | The people of Benin City | [Benin. cum priviligio. Africa](https://www.loc.gov/pictures/item/2022651745/) (Library of Congress, no known restrictions) |
+| Kyrgyzstan | Waiting for the eclipse, Tian Shan, 1907 | [Nabli︠u︡denīe solnechnago zatmi︠e︡nīi︠a︡ 1/I 1907 g. bliz st. Cherni︠a︡evo v gorakh Ti︠a︡nʹ-Shani︠a︡ nad Sali︠u︡ktinskim](https://www.loc.gov/pictures/item/2018680267/) (Library of Congress, no known restrictions) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).
