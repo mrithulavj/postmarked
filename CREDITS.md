@@ -144,7 +144,6 @@ These pictures come from Wikimedia Commons and the Library of Congress, under th
 | Taiwan | An irrigation pump in the fields | [Formosa -- Irrigation Pump](https://www.loc.gov/pictures/item/2014708603/) (Library of Congress, no known restrictions) |
 | Thailand | Wat Arun, Bangkok | [Bangkok - Elephant Wat exterior](https://www.loc.gov/pictures/item/2004707851/) (Library of Congress, no known restrictions) |
 | Armenia | Bringing home the spinning wheels, Yerevan | [Erivan -- Taking home spinning wheels & cotton](https://www.loc.gov/pictures/item/2014706302/) (Library of Congress, no known restrictions) |
-| Grenada | The fort and town of St George | [Vue du fort et ville de St. George dans l'isle de la Grenade et du Morne de l'hopital emporté d'assaut par les troupes f](https://www.loc.gov/pictures/item/2004670070/) (Library of Congress, no known restrictions) |
 | Indonesia | Watering the street, Batavia (now Jakarta) | [Batavia - man watering the street with large watering cans hanging from shoulders](https://www.loc.gov/pictures/item/2004707814/) (Library of Congress, no known restrictions) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).
