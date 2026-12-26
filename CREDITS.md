@@ -118,5 +118,16 @@ These pictures come from Wikimedia Commons and the Library of Congress, under th
 | Morocco | A street in Tangier | [Tangier - street scene](https://www.loc.gov/pictures/item/2004707575/) (Library of Congress, no known restrictions) |
 | Philippines | Plaza de Cervantes, Manila | [Street scene, Manila, P.I](https://www.loc.gov/pictures/item/95502347/) (Library of Congress, no known restrictions) |
 | Tunisia | Bab Souika Square, Tunis | [Bab Suika-Suker Square, Tunis, Tunisia](https://www.loc.gov/pictures/item/2001699385/) (Library of Congress, no known restrictions) |
+| Ghana | Fishing boats at Elmina | [Gold Coast, British West Africa, fishing boats on beach, Elmina](https://www.loc.gov/pictures/item/2006678518/) (Library of Congress, no known restrictions) |
+| Liberia | Ashmun Street, Monrovia | [Ashmun Street, Monrovia Liberia](https://www.loc.gov/pictures/item/2002695198/) (Library of Congress, no known restrictions) |
+| Sierra Leone | Freetown, 1792 | [Free Town, Sierra Leone, November 10, 1792](https://www.loc.gov/pictures/item/2022642199/) (Library of Congress, no known restrictions) |
+| Ethiopia | High Street, Harar | [Street scene: Harar-High St. leading to market, Abyssinia  Ethiopia](https://www.loc.gov/pictures/item/2014683643/) (Library of Congress, no known restrictions) |
+| Kenya | A street in Mombasa | [Street scene, Mombasa, Kenya](https://www.loc.gov/pictures/item/95519804/) (Library of Congress, no known restrictions) |
+| Mozambique | Mozambique from the water | [A glimpse of Mozambique, the metropolis of Portuguese East Africa](https://www.loc.gov/pictures/item/2021636339/) (Library of Congress, no known restrictions) |
+| Sudan | Khartoum and the Nile from the air | [Sudan. Khartoum. Air view. Khartoum, Nile and R.R. i.e., railroad bridge](https://www.loc.gov/pictures/item/2019708060/) (Library of Congress, no known restrictions) |
+| Tanzania | The Sultan's palace on the sea front, Zanzibar | [Zanzibar. Sultan's palace on the sea front](https://www.loc.gov/pictures/item/2019692006/) (Library of Congress, no known restrictions) |
+| South Sudan | Dawn at Juba airfield | [Sudan. Juba to southern border of Sudan. The sun rises as passengers board the plane](https://www.loc.gov/pictures/item/2019708196/) (Library of Congress, no known restrictions) |
+| Uganda | Kampala from Cathedral Hill | [Uganda. Kampala. The city from Cathedral Hill](https://www.loc.gov/pictures/item/2019708217/) (Library of Congress, no known restrictions) |
+| South Africa | Government Avenue, Cape Town | [Government Avenue, Cape Town](https://www.loc.gov/pictures/item/2017657655/) (Library of Congress, no known restrictions) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).
