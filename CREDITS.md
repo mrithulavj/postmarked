@@ -130,5 +130,12 @@ These pictures come from Wikimedia Commons and the Library of Congress, under th
 | South Africa | Government Avenue, Cape Town | [Government Avenue, Cape Town](https://www.loc.gov/pictures/item/2017657655/) (Library of Congress, no known restrictions) |
 | Zimbabwe | The ruins of Great Zimbabwe | [The Great Zimbabwe, ancient ruins](https://www.loc.gov/pictures/item/89714067/) (Library of Congress, no known restrictions) |
 | Mozambique | Mozambique from the water | [A glimpse of Mozambique, the metropolis of Portuguese East Africa](https://www.loc.gov/pictures/item/2021636339/) (Library of Congress, no known restrictions) |
+| Antarctica | The Terra Nova in the pack ice | [Terra Nova imprisoned in the ice](https://www.loc.gov/pictures/item/2009633379/) (Library of Congress, no known restrictions) |
+| Fiji | A thatched house near Suva | [Native grass house with protected roof, near Suva, Fiji Islands](https://www.loc.gov/pictures/item/2008678942/) (Library of Congress, no known restrictions) |
+| Honduras | The Maya ruins of Copán | [Honduras, C.A. Vista Panoramica de la Plaza Principal. Copan Ruinas, Honduras. Copan central view of the Mayan ruins](https://www.loc.gov/pictures/item/2025710588/) (Library of Congress, no known restrictions) |
+| Nicaragua | Casa Comercial, Corinto | [Casa Comercial, Corinto Nic. C.A](https://www.loc.gov/pictures/item/2025714186/) (Library of Congress, no known restrictions) |
+| North Macedonia | The Konak, Monastir (now Bitola) | [The Konak, Monastir - Serbia](https://www.loc.gov/pictures/item/2014703187/) (Library of Congress, no known restrictions) |
+| Panama | The cathedral tower, Old Panama | [Ruins of the Tower and Cathedral of St. Anastasius, Old Panama](https://www.loc.gov/pictures/item/2025714645/) (Library of Congress, no known restrictions) |
+| Samoa | A village near Apia | [Remote among the waves of the Pacific - native village near Apia, Samoa](https://www.loc.gov/pictures/item/2021642090/) (Library of Congress, no known restrictions) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).

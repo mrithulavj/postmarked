@@ -2732,5 +2732,145 @@
   "paper": "#f7f0df",
   "env": "#ee9f6e",
   "credit": "[A glimpse of Mozambique, the metropolis of Portuguese East Africa](https://www.loc.gov/pictures/item/2021636339/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "terranova",
+  "country": "Antarctica",
+  "region": "Antarctica",
+  "map": "Antarctica",
+  "at": [
+   83.1,
+   -84.8
+  ],
+  "near": 1.4,
+  "name": "The Terra Nova in the pack ice",
+  "year": "c. 1910",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "env": "#6d7fa3",
+  "credit": "[Terra Nova imprisoned in the ice](https://www.loc.gov/pictures/item/2009633379/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "suva",
+  "country": "Fiji",
+  "region": "Oceania",
+  "map": "Fiji",
+  "at": [
+   178,
+   -17.8
+  ],
+  "near": 4.5,
+  "name": "A thatched house near Suva",
+  "year": "1908",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "env": "#5b7f86",
+  "credit": "[Native grass house with protected roof, near Suva, Fiji Islands](https://www.loc.gov/pictures/item/2008678942/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "copan",
+  "country": "Honduras",
+  "region": "Americas",
+  "map": "Honduras",
+  "at": [
+   -86.6,
+   14.8
+  ],
+  "near": 3.6,
+  "name": "The Maya ruins of Copán",
+  "year": "c. 1970",
+  "word": "Tarjeta postal",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "env": "#d98a7c",
+  "credit": "[Honduras, C.A. Vista Panoramica de la Plaza Principal. Copan Ruinas, Honduras. Copan central view of the Mayan ruins](https://www.loc.gov/pictures/item/2025710588/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "corinto",
+  "country": "Nicaragua",
+  "region": "Americas",
+  "map": "Nicaragua",
+  "at": [
+   -85,
+   12.8
+  ],
+  "near": 3.5,
+  "name": "Casa Comercial, Corinto",
+  "year": "c. 1900",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "env": "#f0b06a",
+  "credit": "[Casa Comercial, Corinto Nic. C.A](https://www.loc.gov/pictures/item/2025714186/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "bitola",
+  "country": "North Macedonia",
+  "region": "Europe",
+  "map": "Macedonia",
+  "at": [
+   21.7,
+   41.6
+  ],
+  "near": 4.5,
+  "name": "The Konak, Monastir (now Bitola)",
+  "year": "c. 1915",
+  "word": "Поштенска картичка",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "env": "#d9b27c",
+  "credit": "[The Konak, Monastir - Serbia](https://www.loc.gov/pictures/item/2014703187/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "oldpanama",
+  "country": "Panama",
+  "region": "Americas",
+  "map": "Panama",
+  "at": [
+   -80.1,
+   8.5
+  ],
+  "near": 4.1,
+  "name": "The cathedral tower, Old Panama",
+  "year": "c. 1920",
+  "word": "Tarjeta postal",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "env": "#e9b567",
+  "credit": "[Ruins of the Tower and Cathedral of St. Anastasius, Old Panama](https://www.loc.gov/pictures/item/2025714645/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "apia",
+  "country": "Samoa",
+  "region": "Oceania",
+  "map": "Samoa",
+  "at": [
+   -172.1,
+   -13.75
+  ],
+  "near": 5,
+  "name": "A village near Apia",
+  "year": "c. 1860",
+  "word": "Postkarte",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "env": "#3d7a80",
+  "credit": "[Remote among the waves of the Pacific - native village near Apia, Samoa](https://www.loc.gov/pictures/item/2021642090/) (Library of Congress, no known restrictions)"
  }
 ]
