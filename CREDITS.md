@@ -88,5 +88,24 @@ These pictures come from Wikimedia Commons and the Library of Congress, under th
 | Russia | St Basil's Cathedral, Moscow | [St. Basil Cathedral, Moscow, Russia](https://www.loc.gov/pictures/item/90713169/) (Library of Congress, no known restrictions) |
 | San Marino | The third tower, San Marino | [Repubblica di S. Marino - Terza Torre vista dalla Seconda Penna](https://www.loc.gov/pictures/item/2025715229/) (Library of Congress, no known restrictions) |
 | Syria | The Minaret of the Bride, Damascus | [General view and Minaret of the Bride, Damascus, Holy Land, (i.e. Syria)](https://www.loc.gov/pictures/item/2002724978/) (Library of Congress, no known restrictions) |
+| Cambodia | The National Museum, Phnom Penh | [Phnom-Penh (Cambodge). National Museum main front](https://www.loc.gov/pictures/item/2025703358/) (Library of Congress, no known restrictions) |
+| Egypt | A street in Cairo | [Cairo. Arab Street](https://www.loc.gov/pictures/item/2025704119/) (Library of Congress, no known restrictions) |
+| Iran | Sheikh Lotfollah Mosque, Isfahan | [Sbikh Lotfolah Mosqua i.e. Sheikh Lotfollah Mosque Isfahan](https://www.loc.gov/pictures/item/2025710713/) (Library of Congress, no known restrictions) |
+| Iraq | The Tigris at Baghdad | [Iraq. (Mesopotamia). Baghdad. River scenes on the Tigris. The Tigris. River scene on the outskirts of Baghdad](https://www.loc.gov/pictures/item/2019706807/) (Library of Congress, no known restrictions) |
+| Saudi Arabia | A camel caravan of pilgrims | [Mecca, ca. 1910. Camel caravan of pilgrims to Mecca](https://www.loc.gov/pictures/item/2019695024/) (Library of Congress, no known restrictions) |
+| Turkmenistan | Yurts at Baýramaly | [Tekin yurts, Bairam-Ali area, Turkmenistan](https://www.loc.gov/pictures/item/2018681228/) (Library of Congress, no known restrictions) |
+| Uruguay | The cathedral, Montevideo | [Uruguay - Montevideo--Plaza de Constitution](https://www.loc.gov/pictures/item/96500012/) (Library of Congress, no known restrictions) |
+| Uzbekistan | Hazrat-i-Hizr Mosque, Samarkand | [Hazrat-i-Hizr mosque. Samarkand](https://www.loc.gov/pictures/item/2018680107/) (Library of Congress, no known restrictions) |
+| Vatican City | St Peter's Square | [Vatican & St. Peter's Church, Rome](https://www.loc.gov/pictures/item/2017648291/) (Library of Congress, no known restrictions) |
+| Malta | The Grand Harbour, Valletta | [Valletta - Malta - Entrance Grand Harbour](https://www.loc.gov/pictures/item/2025713609/) (Library of Congress, no known restrictions) |
+| India | The Burmese pagoda, Eden Gardens, Calcutta | [Calcutta Eden Garden with Burmese pagoda](https://www.loc.gov/pictures/item/2017658186/) (Library of Congress, no known restrictions) |
+| Myanmar | A monastery in Mandalay | [Mogoung Kyoung, Mandalay](https://www.loc.gov/pictures/item/2025703355/) (Library of Congress, no known restrictions) |
+| North Korea | Autumn in the Kumgang mountains | [Manmulsang in autumn (Mt. Kumgang-san)](https://www.loc.gov/pictures/item/2025714213/) (Library of Congress, no known restrictions) |
+| South Korea | The South Gate, Seoul | [Outside the South Gate, on one of the main highways of the Hermit Capitol, Seoul, Korea](https://www.loc.gov/pictures/item/2003665569/) (Library of Congress, no known restrictions) |
+| Sri Lanka | A street in Colombo | [Ceylon. Colombo. Street Scene](https://www.loc.gov/pictures/item/2017657635/) (Library of Congress, no known restrictions) |
+| Vietnam | A street in Saigon | [Street in Saigon, capital and commercial centre of French Cochin China](https://www.loc.gov/pictures/item/98507482/) (Library of Congress, no known restrictions) |
+| Yemen | The camel market town, Aden | [Aden - View of camel market town](https://www.loc.gov/pictures/item/2025716397/) (Library of Congress, no known restrictions) |
+| Kazakhstan | The bazaar, Semey | [Bazar i.e, bazaar at Semipalatinsk i.e, Seme i](https://www.loc.gov/pictures/item/99615488/) (Library of Congress, photographed 1885–86, no rights statement given) |
+| Mongolia | The temple at Maimachin | [Chinese temple in Maimachin, Mongolia](https://www.loc.gov/pictures/item/99615504/) (Library of Congress, photographed 1885–86, no rights statement given) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).

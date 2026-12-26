@@ -1888,5 +1888,385 @@
   "paper": "#f5f1e6",
   "env": "#e9b567",
   "credit": "[General view and Minaret of the Bride, Damascus, Holy Land, (i.e. Syria)](https://www.loc.gov/pictures/item/2002724978/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "phnompenh",
+  "country": "Cambodia",
+  "region": "Asia",
+  "map": "Cambodia",
+  "at": [
+   104.9,
+   12.7
+  ],
+  "near": 3.1,
+  "name": "The National Museum, Phnom Penh",
+  "year": "c. 1960",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "env": "#a8c98f",
+  "credit": "[Phnom-Penh (Cambodge). National Museum main front](https://www.loc.gov/pictures/item/2025703358/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "cairo",
+  "country": "Egypt",
+  "region": "Africa",
+  "map": "Egypt",
+  "at": [
+   31.13,
+   29.98
+  ],
+  "near": 2,
+  "name": "A street in Cairo",
+  "year": "c. 1900",
+  "word": "بطاقة بريدية",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "env": "#3f6b45",
+  "credit": "[Cairo. Arab Street](https://www.loc.gov/pictures/item/2025704119/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "isfahan",
+  "country": "Iran",
+  "region": "Asia",
+  "map": "Iran",
+  "at": [
+   54.5,
+   32.5
+  ],
+  "near": 1.6,
+  "name": "Sheikh Lotfollah Mosque, Isfahan",
+  "year": "c. 1950",
+  "word": "کارت پستال",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "env": "#e6c27a",
+  "credit": "[Sbikh Lotfolah Mosqua i.e. Sheikh Lotfollah Mosque Isfahan](https://www.loc.gov/pictures/item/2025710713/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "baghdad",
+  "country": "Iraq",
+  "region": "Asia",
+  "map": "Iraq",
+  "at": [
+   43.8,
+   33
+  ],
+  "near": 2.4,
+  "name": "The Tigris at Baghdad",
+  "year": "1932",
+  "word": "بطاقة بريدية",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "env": "#31577f",
+  "credit": "[Iraq. (Mesopotamia). Baghdad. River scenes on the Tigris. The Tigris. River scene on the outskirts of Baghdad](https://www.loc.gov/pictures/item/2019706807/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "hejaz",
+  "country": "Saudi Arabia",
+  "region": "Asia",
+  "map": "Saudi Arabia",
+  "at": [
+   44.6,
+   24.1
+  ],
+  "near": 1.5,
+  "name": "A camel caravan of pilgrims",
+  "year": "c. 1910",
+  "word": "بطاقة بريدية",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "env": "#9dc0df",
+  "credit": "[Mecca, ca. 1910. Camel caravan of pilgrims to Mecca](https://www.loc.gov/pictures/item/2019695024/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "bayramaly",
+  "country": "Turkmenistan",
+  "region": "Asia",
+  "map": "Turkmenistan",
+  "at": [
+   59.3,
+   39.1
+  ],
+  "near": 2.3,
+  "name": "Yurts at Baýramaly",
+  "year": "c. 1905",
+  "word": "Açyk hat",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "env": "#27506b",
+  "credit": "[Tekin yurts, Bairam-Ali area, Turkmenistan](https://www.loc.gov/pictures/item/2018681228/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "montevideo",
+  "country": "Uruguay",
+  "region": "Americas",
+  "map": "Uruguay",
+  "at": [
+   -56,
+   -32.8
+  ],
+  "near": 3.2,
+  "name": "The cathedral, Montevideo",
+  "year": "c. 1880",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "env": "#b9c7dc",
+  "credit": "[Uruguay - Montevideo--Plaza de Constitution](https://www.loc.gov/pictures/item/96500012/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "samarkand",
+  "country": "Uzbekistan",
+  "region": "Asia",
+  "map": "Uzbekistan",
+  "at": [
+   63.4,
+   41.8
+  ],
+  "near": 2.4,
+  "name": "Hazrat-i-Hizr Mosque, Samarkand",
+  "year": "c. 1905",
+  "word": "Pochta kartasi",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "env": "#8f86b5",
+  "credit": "[Hazrat-i-Hizr mosque. Samarkand](https://www.loc.gov/pictures/item/2018680107/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "stpeters",
+  "country": "Vatican City",
+  "region": "Europe",
+  "map": "Vatican City",
+  "at": [
+   12.45,
+   41.9
+  ],
+  "near": 5,
+  "name": "St Peter's Square",
+  "year": "1883",
+  "word": "Cartolina postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "env": "#b9a6cf",
+  "credit": "[Vatican & St. Peter's Church, Rome](https://www.loc.gov/pictures/item/2017648291/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "valletta",
+  "country": "Malta",
+  "region": "Europe",
+  "map": "Malta",
+  "at": [
+   14.4,
+   35.9
+  ],
+  "near": 5,
+  "name": "The Grand Harbour, Valletta",
+  "year": "c. 1900",
+  "word": "Kartolina",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "env": "#b9a6cf",
+  "credit": "[Valletta - Malta - Entrance Grand Harbour](https://www.loc.gov/pictures/item/2025713609/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "edengardens",
+  "country": "India",
+  "region": "Asia",
+  "map": "India",
+  "at": [
+   78.04,
+   27.17
+  ],
+  "near": 1.7,
+  "name": "The Burmese pagoda, Eden Gardens, Calcutta",
+  "year": "c. 1890",
+  "word": "पोस्टकार्ड",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "env": "#7fb9bd",
+  "credit": "[Calcutta Eden Garden with Burmese pagoda](https://www.loc.gov/pictures/item/2017658186/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "mandalay",
+  "country": "Myanmar",
+  "region": "Asia",
+  "map": "Myanmar",
+  "at": [
+   96.5,
+   20.9
+  ],
+  "near": 2.1,
+  "name": "A monastery in Mandalay",
+  "year": "1924",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "env": "#8cc0b0",
+  "credit": "[Mogoung Kyoung, Mandalay](https://www.loc.gov/pictures/item/2025703355/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "kumgang",
+  "country": "North Korea",
+  "region": "Asia",
+  "map": "North Korea",
+  "at": [
+   127.1,
+   40.1
+  ],
+  "near": 3.5,
+  "name": "Autumn in the Kumgang mountains",
+  "year": "1981",
+  "word": "우편엽서",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "env": "#e8a998",
+  "credit": "[Manmulsang in autumn (Mt. Kumgang-san)](https://www.loc.gov/pictures/item/2025714213/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "seoul",
+  "country": "South Korea",
+  "region": "Asia",
+  "map": "South Korea",
+  "at": [
+   127.8,
+   36.4
+  ],
+  "near": 3.8,
+  "name": "The South Gate, Seoul",
+  "year": "1904",
+  "word": "우편엽서",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "env": "#a9c4d6",
+  "credit": "[Outside the South Gate, on one of the main highways of the Hermit Capitol, Seoul, Korea](https://www.loc.gov/pictures/item/2003665569/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "colombo",
+  "country": "Sri Lanka",
+  "region": "Asia",
+  "map": "Sri Lanka",
+  "at": [
+   80.7,
+   7.7
+  ],
+  "near": 4.3,
+  "name": "A street in Colombo",
+  "year": "c. 1890",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "env": "#8fb4dc",
+  "credit": "[Ceylon. Colombo. Street Scene](https://www.loc.gov/pictures/item/2017657635/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "saigon",
+  "country": "Vietnam",
+  "region": "Asia",
+  "map": "Vietnam",
+  "at": [
+   106.3,
+   16.6
+  ],
+  "near": 2.6,
+  "name": "A street in Saigon",
+  "year": "1915",
+  "word": "Bưu thiếp",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "env": "#86a86a",
+  "credit": "[Street in Saigon, capital and commercial centre of French Cochin China](https://www.loc.gov/pictures/item/98507482/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "aden",
+  "country": "Yemen",
+  "region": "Asia",
+  "map": "Yemen",
+  "at": [
+   47.5,
+   15.9
+  ],
+  "near": 2.4,
+  "name": "The camel market town, Aden",
+  "year": "c. 1910",
+  "word": "بطاقة بريدية",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "env": "#e3b7bd",
+  "credit": "[Aden - View of camel market town](https://www.loc.gov/pictures/item/2025716397/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "semey",
+  "country": "Kazakhstan",
+  "region": "Asia",
+  "map": "Kazakhstan",
+  "at": [
+   67.2,
+   48.4
+  ],
+  "near": 1.4,
+  "name": "The bazaar, Semey",
+  "year": "c. 1885",
+  "word": "Пошта карточкасы",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "env": "#ee9f6e",
+  "credit": "[Bazar i.e, bazaar at Semipalatinsk i.e, Seme i](https://www.loc.gov/pictures/item/99615488/) (Library of Congress, photographed 1885–86, no rights statement given)"
+ },
+ {
+  "key": "maimachin",
+  "country": "Mongolia",
+  "region": "Asia",
+  "map": "Mongolia",
+  "at": [
+   103,
+   47
+  ],
+  "near": 1.7,
+  "name": "The temple at Maimachin",
+  "year": "c. 1885",
+  "word": "Шуудангийн карт",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "env": "#6d7fa3",
+  "credit": "[Chinese temple in Maimachin, Mongolia](https://www.loc.gov/pictures/item/99615504/) (Library of Congress, photographed 1885–86, no rights statement given)"
  }
 ]
