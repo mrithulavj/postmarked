@@ -3032,5 +3032,45 @@
   "paper": "#f7f0df",
   "env": "#b9a6cf",
   "credit": "[Batavia - man watering the street with large watering cans hanging from shoulders](https://www.loc.gov/pictures/item/2004707814/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "tianshan",
+  "country": "Kyrgyzstan",
+  "region": "Asia",
+  "map": "Kyrgyzstan",
+  "at": [
+   74.6,
+   41.5
+  ],
+  "near": 3.1,
+  "name": "Waiting for the eclipse, Tian Shan, 1907",
+  "year": "1907",
+  "word": "Почта карточкасы",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "env": "#b9a6cf",
+  "credit": "[Nabli︠u︡denīe solnechnago zatmi︠e︡nīi︠a︡ 1/I 1907 g. bliz st. Cherni︠a︡evo v gorakh Ti︠a︡nʹ-Shani︠a︡ nad Sali︠u︡ktinskim](https://www.loc.gov/pictures/item/2018680267/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "benincity",
+  "country": "Nigeria",
+  "region": "Africa",
+  "map": "Nigeria",
+  "at": [
+   8,
+   9.5
+  ],
+  "near": 1.9,
+  "name": "The people of Benin City",
+  "year": "c. 1700",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "env": "#7fb9bd",
+  "credit": "[Benin. cum priviligio. Africa](https://www.loc.gov/pictures/item/2022651745/) (Library of Congress, no known restrictions)"
  }
 ]
