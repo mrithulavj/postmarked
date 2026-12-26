@@ -5,7 +5,11 @@ const CLAUDE_URL = 'https://claude.ai/artifact/K2Reeg9CkPsoBYKKHwqubM';
 const LETTERS = self.POSTMARKED_CARDS; // every card lives in letters.js
 const COUNTRIES = {};
 for (const k in LETTERS) (COUNTRIES[LETTERS[k].country] ||= []).push(k);
-const NAMES = Object.keys(COUNTRIES).sort();
+for (const c in COUNTRIES) COUNTRIES[c].sort((a, b) => !!LETTERS[a].wonder - !!LETTERS[b].wonder); // everyday cards first
+const NAMES = Object.keys(COUNTRIES).sort((a, b) => a.localeCompare(b));
+const REGIONS = [...new Set(NAMES.map(n => LETTERS[COUNTRIES[n][0]].region))].sort();
+const plain = t => t.normalize('NFD').replace(/[^a-z ]/gi, '').toLowerCase();
+let region;
 const FONTS = [
   ['Homemade Apple', 17], ['Caveat', 25], ['Reenie Beanie', 29], ['La Belle Aurore', 24],
   ['Pinyon Script', 26], ['Gaegu', 23], ['Special Elite', 17], ['EB Garamond', 21],
@@ -56,7 +60,7 @@ const art = l => `<img src="img/${l}.jpg" alt="${LETTERS[l].name}">`;
 const bunnies = '<div class="bun">' + [1, 2, 3].map(i => `<img src="img/bunny${i}.png" alt="">`).join('') + '</div>';
 const pagoda = c => `<img class="pag ${c}" src="img/pagoda.png" alt="">`;
 const stamp = (i, l) => `<span class="stamp"><img src="img/${i === OWN ? l : 'stamp-' + STAMPS[i][0]}.jpg" alt="${STAMPS[i][1]} stamp"></span>`;
-const postmark = (l, word = LETTERS[l].country) => `<svg class="pm" viewBox="0 0 150 64" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="32" cy="32" r="29" stroke-width="2"/><circle cx="32" cy="32" r="19"/><path id="pmc" d="M9.500 32a22.500 22.500 0 0 1 45 0" stroke="none"/><text font-size="7" font-family="DM Mono,monospace" fill="currentColor" stroke="none" letter-spacing="${word.length > 10 ? 0 : 1}"><textPath href="#pmc" startOffset="50%" text-anchor="middle">${word.toUpperCase()}</textPath></text><path d="M22 28h20M20 33h24M24 38h16M14 45q18 12 36 0"/><path stroke-width="1.6" d="${[14, 24, 34, 44].map(y => `M62 ${y}q10-8 20 0t20 0 20 0 20 0`).join('')}"/></svg>`;
+const postmark = (l, word = LETTERS[l].country) => `<svg class="pm" viewBox="0 0 150 64" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="32" cy="32" r="29" stroke-width="2"/><circle cx="32" cy="32" r="19"/><path id="pmc" d="M9.500 32a22.500 22.500 0 0 1 45 0" stroke="none"/><text font-size="${Math.min(7, 108 / word.length).toFixed(1)}" font-family="DM Mono,monospace" fill="currentColor" stroke="none" letter-spacing="${word.length > 10 ? 0 : 1}"><textPath href="#pmc" startOffset="50%" text-anchor="middle">${word.toUpperCase()}</textPath></text><path d="M22 28h20M20 33h24M24 38h16M14 45q18 12 36 0"/><path stroke-width="1.6" d="${[14, 24, 34, 44].map(y => `M62 ${y}q10-8 20 0t20 0 20 0 20 0`).join('')}"/></svg>`;
 const decor = (l, c = '') => LETTERS[l].head ? '' : l === 'sakura' ? pagoda(c) : bunnies;
 const vars = l => `--f:'${FONTS[l.font][0]}',cursive;--s:${FONTS[l.font][1]}px;--i:${INKS[l.ink][1]};--p:${LETTERS[l.letter].paper};--e:${LETTERS[l.letter].env};--e2:${LETTERS[l.letter].env2};--et:${LETTERS[l.letter].text};--a:${LETTERS[l.letter].print || '#1b1a1799'}`;
 
@@ -106,10 +110,12 @@ const screens = {
       <div class="globe"><canvas id="globe" aria-label="Globe. Drag to turn it and tap a country, or use the list of countries below."></canvas>
         <div class="zoom"><button data-zoom="1.35" aria-label="Zoom in">+</button><button data-zoom=".74" aria-label="Zoom out">&minus;</button></div></div>
       <div id="card" aria-live="polite"></div>
-      <nav aria-label="Countries"><h2>${NAMES.length} countries, ${Object.keys(LETTERS).length} letters</h2><div class="strip">
-        <button data-lucky class="lucky">Surprise me</button>${NAMES.map(n => `<button data-country="${esc(n)}">${esc(n)}</button>`).join('')}</div>
+      <nav aria-label="Countries"><h2>${NAMES.length} places, ${Object.keys(LETTERS).length} letters</h2>
+        <div class="find"><input id="find" type="search" placeholder="Find a country" aria-label="Find a country" autocomplete="off"><button data-lucky class="btn t">Surprise me</button></div>
+        <div class="strip tabs">${[...REGIONS, 'World wonders'].map(n => `<button data-region="${n}">${n}</button>`).join('')}</div>
+        <div class="strip" id="names"></div>
         <details><summary>Picture credits</summary><ul>${Object.values(LETTERS).filter(x => x.credit).map(x => { const [, t, u, l] = x.credit.match(/^\[(.+)\]\((\S+)\) \((.+)\)$/); return `<li>${esc(x.name)}: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>, ${esc(l)}</li>`; }).join('')}</ul></details>${maker}</nav>`;
-    showCard();
+    region = L.region; list(); showCard();
     Globe.mount($('#globe'), L);
   },
   write() {
@@ -139,15 +145,23 @@ const screens = {
   },
 };
 
+// The country list: one part of the world at a time, or whatever matches the search box.
+function list() {
+  const q = plain($('#find').value.trim()), won = region === 'World wonders';
+  const on = d.letter, btn = (attr, v, label, sel) => `<button data-${attr}="${esc(v)}" ${press(sel)}>${esc(label)}</button>`;
+  $('#names').innerHTML = !q && won
+    ? Object.keys(LETTERS).filter(k => LETTERS[k].wonder).map(k => btn('letter', k, LETTERS[k].name, k === on)).join('')
+    : NAMES.filter(n => q ? plain(n).includes(q) : LETTERS[COUNTRIES[n][0]].region === region).map(n => btn('country', n, n, n === LETTERS[on].country)).join('') || '<p class="by">No country by that name</p>';
+  document.querySelectorAll('[data-region]').forEach(b => b.setAttribute('aria-pressed', !q && b.dataset.region === region));
+}
 function showCard() {
   const L = LETTERS[d.letter], all = COUNTRIES[L.country], i = all.indexOf(d.letter);
   $('#card').innerHTML = `<button class="mini ${d.letter === 'sakura' ? 'airm' : ''}" data-write aria-label="Write on the ${esc(L.name)} card">${art(d.letter)}<div class="low ${L.head ? 'vint' : ''}" style="background:${L.paper};--a:${L.print || '#1b1a1799'}">${L.head ? `<div class="head">${L.head}</div>` : ''}<i></i>${decor(d.letter)}</div></button>
-    <div class="about"><h2>${esc(L.country)}</h2><p>${esc(L.name)}${L.year ? ', ' + esc(L.year) : ''}</p>
+    <div class="about"><h2>${esc(L.country)}</h2>${L.wonder ? '<p class="won">&#9733; World wonder</p>' : ''}<p>${esc(L.name)}${L.year ? ', ' + esc(L.year) : ''}</p>
     ${all.length > 1 ? `<div class="more">${all.map(k => `<button data-letter="${k}" ${press(k === d.letter)} aria-label="${esc(LETTERS[k].name)}"><img src="img/${k}.jpg" alt=""></button>`).join('')}</div>` : ''}
     <button class="btn k" data-write>Write on this card</button></div>`;
-  document.querySelectorAll('[data-country]').forEach(b => b.setAttribute('aria-pressed', b.dataset.country === L.country));
 }
-function pick(k) { d.letter = k; save(); showCard(); Globe.fly(LETTERS[k]); }
+function pick(k) { d.letter = k; save(); if (region !== 'World wonders') region = LETTERS[k].region; list(); showCard(); Globe.fly(LETTERS[k]); }
 const Globe = makeGlobe({
   letters: LETTERS, calm,
   onPick: c => pick(COUNTRIES[c][0]),
@@ -207,7 +221,8 @@ document.addEventListener('click', async e => {
   const b = e.target.closest('button'); if (!b) return;
   const s = b.dataset;
   if (s.go) go(s.go);
-  else if (s.letter) pick(s.letter);
+  else if (s.region) { region = s.region; $('#find').value = ''; list(); }
+  else if (s.letter) { pick(s.letter); if (b.closest('#names') && innerWidth < 900) scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' }); }
   else if (s.country) { pick(COUNTRIES[s.country][0]); if (innerWidth < 900) scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' }); }
   else if ('lucky' in s) { const o = Object.keys(LETTERS).filter(k => LETTERS[k].country !== LETTERS[d.letter].country); pick(o[Math.random() * o.length | 0]); if (innerWidth < 900) scrollTo(0, 0); }
   else if (s.zoom) Globe.zoom(+s.zoom);
@@ -225,7 +240,7 @@ document.addEventListener('click', async e => {
   else if ('peek' in s) { scrollTo(0, 0); openLetter(d, true); }
   else if ('new' in s) { d = { ...fresh(), letter: d.letter }; save(); go('choose'); }
 });
-document.addEventListener('input', e => { const k = e.target.dataset.k; if (k) { d[k] = e.target.value; save(); if (k === 'msg') grow(); } });
+document.addEventListener('input', e => { if (e.target.id === 'find') return list(); const k = e.target.dataset.k; if (k) { d[k] = e.target.value; save(); if (k === 'msg') grow(); } });
 addEventListener('resize', grow);
 addEventListener('hashchange', route);
 document.fonts?.ready.then(grow);

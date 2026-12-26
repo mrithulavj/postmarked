@@ -13,7 +13,8 @@
   "env": "#eedcc6",
   "env2": "#dfc9ae",
   "text": "#3a2420",
-  "wax": "#9c2b2b"
+  "wax": "#9c2b2b",
+  "region": "Asia"
  },
  {
   "key": "lily",
@@ -29,7 +30,8 @@
   "env": "#c3cda9",
   "env2": "#aeba92",
   "text": "#2c3624",
-  "wax": "#b5667c"
+  "wax": "#b5667c",
+  "region": "Europe"
  },
  {
   "key": "lace",
@@ -45,7 +47,8 @@
   "env": "#35436f",
   "env2": "#2a3558",
   "text": "#f8ecdc",
-  "wax": "#e8d3bf"
+  "wax": "#e8d3bf",
+  "region": "Europe"
  },
  {
   "key": "ghar",
@@ -66,7 +69,8 @@
   "head": "<b class=\"pc\">Post Card</b>",
   "note": "The address to be written on this side",
   "edge": "H. A. Mirza &amp; Sons, Delhi.",
-  "foot": "114"
+  "foot": "114",
+  "region": "Asia"
  },
  {
   "key": "mosque",
@@ -87,7 +91,8 @@
   "head": "<img src=\"img/crest.png\" alt=\"\"><div><b class=\"tk\">Tuck's Post Card</b><small>Carte Postale</small></div>",
   "note": "(For address only)",
   "edge": "Raphael Tuck &amp; Sons' &ldquo;Oilette&rdquo;",
-  "foot": "Royal Mosque, Lahore"
+  "foot": "Royal Mosque, Lahore",
+  "region": "Asia"
  },
  {
   "key": "park",
@@ -108,7 +113,8 @@
   "head": "<b class=\"pc\">Post Card</b>",
   "note": "The address to be written on this side",
   "edge": "H. A. Mirza &amp; Sons, Delhi.",
-  "foot": "113"
+  "foot": "113",
+  "region": "Asia"
  },
  {
   "key": "hood",
@@ -129,7 +135,8 @@
   "head": "<img src=\"img/flying.png\" alt=\"\"><div><b class=\"or\">1859 &ndash; Oregon &ndash; 1959<br>Centennial Post Card</b></div>",
   "note": "<em>address</em>",
   "edge": "",
-  "foot": "Mt. Hood and Lost Lake"
+  "foot": "Mt. Hood and Lost Lake",
+  "region": "Americas"
  },
  {
   "key": "istanbul",
@@ -149,7 +156,8 @@
   "wax": "#a3352a",
   "paper": "#f7f0df",
   "credit": "[Hagia Sophia, Constantinople, Turkey, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Hagia_Sophia%2C_Constantinople%2C_Turkey%2C_ca._1897.jpg) (Public domain)",
-  "env": "#9dc0df"
+  "env": "#9dc0df",
+  "region": "Asia"
  },
  {
   "key": "bosphorus",
@@ -169,7 +177,8 @@
   "wax": "#c98a2b",
   "paper": "#f3e8d8",
   "credit": "[Bosphorus, Rumelian & Anatolian Citadels, Constantinople, Turkey, ca. 1899.jpg](https://commons.wikimedia.org/wiki/File:Bosphorus%2C_Rumelian_%26_Anatolian_Citadels%2C_Constantinople%2C_Turkey%2C_ca._1899.jpg) (Public domain)",
-  "env": "#e8a998"
+  "env": "#e8a998",
+  "region": "Asia"
  },
  {
   "key": "fjaerland",
@@ -189,7 +198,8 @@
   "wax": "#a3352a",
   "paper": "#f5f1e6",
   "credit": "[Flickr - …trialsanderrors - Mundal, Fjaerland, Sognefjord, Norway, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Mundal%2C_Fjaerland%2C_Sognefjord%2C_Norway%2C_ca._1897.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
-  "env": "#5b7f86"
+  "env": "#5b7f86",
+  "region": "Europe"
  },
  {
   "key": "glacier",
@@ -209,7 +219,8 @@
   "wax": "#c98a2b",
   "paper": "#efe9d8",
   "credit": "[Loen, Kjenndalsbreen, Nordfjord, Norway, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Loen%2C_Kjenndalsbreen%2C_Nordfjord%2C_Norway%2C_ca._1897.jpg) (Public domain)",
-  "env": "#2f4d5c"
+  "env": "#2f4d5c",
+  "region": "Europe"
  },
  {
   "key": "peles",
@@ -230,7 +241,8 @@
   "paper": "#f7f0df",
   "credit": "[Flickr - …trialsanderrors - Peleş Castle, Sinaia, Romania, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Pele%C5%9F_Castle%2C_Sinaia%2C_Romania%2C_ca._1895.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
   "focus": 0.4,
-  "env": "#3f6b45"
+  "env": "#3f6b45",
+  "region": "Europe"
  },
  {
   "key": "odesa",
@@ -250,7 +262,8 @@
   "wax": "#345a8c",
   "paper": "#f3e8d8",
   "credit": "[Flickr - …trialsanderrors - Richelieu Stairs, Odessa, Ukraine, Russian Empire, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Richelieu_Stairs%2C_Odessa%2C_Ukraine%2C_Russian_Empire%2C_ca._1895.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
-  "env": "#b9a6cf"
+  "env": "#b9a6cf",
+  "region": "Europe"
  },
  {
   "key": "vienna",
@@ -270,7 +283,8 @@
   "wax": "#3f7d4c",
   "paper": "#f5f1e6",
   "credit": "[Flickr - …trialsanderrors - The Graben, Vienna, Austria-Hungary, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_The_Graben%2C_Vienna%2C_Austria-Hungary%2C_ca._1895.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
-  "env": "#e3b7bd"
+  "env": "#e3b7bd",
+  "region": "Europe"
  },
  {
   "key": "rothenburg",
@@ -291,7 +305,8 @@
   "paper": "#f7f0df",
   "credit": "[City hall, Rothenburg ob der Tauber, Bavaria, Germany, 1890s.jpg](https://commons.wikimedia.org/wiki/File:City_hall%2C_Rothenburg_ob_der_Tauber%2C_Bavaria%2C_Germany%2C_1890s.jpg) (Public domain)",
   "focus": 0.35,
-  "env": "#e9b567"
+  "env": "#e9b567",
+  "region": "Europe"
  },
  {
   "key": "heidelberg",
@@ -311,7 +326,8 @@
   "wax": "#c98a2b",
   "paper": "#f3e8d8",
   "credit": "[Heidelberg, seen from the Terrace, Germany, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Heidelberg%2C_seen_from_the_Terrace%2C_Germany%2C_1890s.jpg) (Public domain)",
-  "env": "#6f9a5b"
+  "env": "#6f9a5b",
+  "region": "Europe"
  },
  {
   "key": "amsterdam",
@@ -331,7 +347,8 @@
   "wax": "#d2662b",
   "paper": "#f5f1e6",
   "credit": "[Groen Burgwal, Amsterdam, North Holland, the Netherlands, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Groen_Burgwal%2C_Amsterdam%2C_North_Holland%2C_the_Netherlands%2C_1890s.jpg) (Public domain)",
-  "env": "#27506b"
+  "env": "#27506b",
+  "region": "Europe"
  },
  {
   "key": "dordrecht",
@@ -352,7 +369,8 @@
   "paper": "#efe9d8",
   "credit": "[Dam and Maashaven, Dordrecht, Holland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Dam_and_Maashaven%2C_Dordrecht%2C_Holland%2C_1890s.jpg) (Public domain)",
   "focus": 0.35,
-  "env": "#a9c4d6"
+  "env": "#a9c4d6",
+  "region": "Europe"
  },
  {
   "key": "taj",
@@ -360,8 +378,8 @@
   "country": "India",
   "map": "India",
   "at": [
-   78.5,
-   22.5
+   78.04,
+   27.17
   ],
   "near": 1.7,
   "name": "Taj Mahal, Agra",
@@ -372,7 +390,9 @@
   "wax": "#3f7d4c",
   "paper": "#f7f0df",
   "credit": "[Taj Mahal, Agra, India, ca. 1900.jpg](https://commons.wikimedia.org/wiki/File:Taj_Mahal%2C_Agra%2C_India%2C_ca._1900.jpg) (Public domain)",
-  "env": "#d98a7c"
+  "env": "#d98a7c",
+  "region": "Asia",
+  "wonder": true
  },
  {
   "key": "giza",
@@ -380,8 +400,8 @@
   "country": "Egypt",
   "map": "Egypt",
   "at": [
-   30,
-   26.8
+   31.13,
+   29.98
   ],
   "near": 2,
   "name": "Pyramids near Cairo",
@@ -398,7 +418,9 @@
    0.955,
    0.94
   ],
-  "env": "#e6c27a"
+  "env": "#e6c27a",
+  "region": "Africa",
+  "wonder": true
  },
  {
   "key": "venice",
@@ -418,7 +440,8 @@
   "wax": "#345a8c",
   "paper": "#f5f1e6",
   "credit": "[Doge's Palace and piazzetta, Venice, Italy, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Doge%27s_Palace_and_piazzetta%2C_Venice%2C_Italy%2C_1890s.jpg) (Public domain)",
-  "env": "#7fb9bd"
+  "env": "#7fb9bd",
+  "region": "Europe"
  },
  {
   "key": "rio",
@@ -439,7 +462,8 @@
   "paper": "#efe9d8",
   "credit": "[Vista Chinesa em cartão postal de 1911.jpg](https://commons.wikimedia.org/wiki/File:Vista_Chinesa_em_cart%C3%A3o_postal_de_1911.jpg) (Public domain)",
   "focus": 0.6,
-  "env": "#ee9f6e"
+  "env": "#ee9f6e",
+  "region": "Americas"
  },
  {
   "key": "moraine",
@@ -465,7 +489,8 @@
    0.97,
    0.95
   ],
-  "env": "#3d7a80"
+  "env": "#3d7a80",
+  "region": "Americas"
  },
  {
   "key": "lugano",
@@ -485,7 +510,8 @@
   "wax": "#a3352a",
   "paper": "#f3e8d8",
   "credit": "[Lugano, San Salvatore, Ticino, Switzerland, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Lugano%2C_San_Salvatore%2C_Ticino%2C_Switzerland%2C_ca._1895.jpg) (Public domain)",
-  "env": "#b9c7dc"
+  "env": "#b9c7dc",
+  "region": "Europe"
  },
  {
   "key": "glendalough",
@@ -505,7 +531,8 @@
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
   "credit": "[Glendalough, County Wicklow, Ireland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Glendalough%2C_County_Wicklow%2C_Ireland%2C_1890s.jpg) (Public domain)",
-  "env": "#4d7a4f"
+  "env": "#4d7a4f",
+  "region": "Europe"
  },
  {
   "key": "acropolis",
@@ -531,7 +558,8 @@
    0.98,
    0.95
   ],
-  "env": "#8fb4dc"
+  "env": "#8fb4dc",
+  "region": "Europe"
  },
  {
   "key": "canefield",
@@ -558,7 +586,8 @@
    0.95
   ],
   "focus": 0.8,
-  "env": "#f0b06a"
+  "env": "#f0b06a",
+  "region": "Americas"
  },
  {
   "key": "copenhagen",
@@ -578,7 +607,8 @@
   "wax": "#345a8c",
   "paper": "#efe9d8",
   "credit": "[Flickr - …trialsanderrors - Royal Theatre, Copenhagen, Denmark, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Royal_Theatre%2C_Copenhagen%2C_Denmark%2C_ca._1897.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
-  "env": "#d8a0a0"
+  "env": "#d8a0a0",
+  "region": "Europe"
  },
  {
   "key": "dunnottar",
@@ -598,7 +628,8 @@
   "wax": "#a3352a",
   "paper": "#f5f1e6",
   "credit": "[Dunottar Castle, Stonehaven, Scotland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Dunottar_Castle%2C_Stonehaven%2C_Scotland%2C_1890s.jpg) (Public domain)",
-  "env": "#6d7fa3"
+  "env": "#6d7fa3",
+  "region": "Europe"
  },
  {
   "key": "teahouse",
@@ -624,7 +655,8 @@
    0.98,
    0.66
   ],
-  "env": "#c9493c"
+  "env": "#c9493c",
+  "region": "Asia"
  },
  {
   "key": "sansebastian",
@@ -644,7 +676,8 @@
   "wax": "#c98a2b",
   "paper": "#f7f0df",
   "credit": "[Flickr - …trialsanderrors - The harbor, San Sebastián, Basque Country, Spain, ca. 1898.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_The_harbor%2C_San_Sebasti%C3%A1n%2C_Basque_Country%2C_Spain%2C_ca._1898.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
-  "env": "#f2a58c"
+  "env": "#f2a58c",
+  "region": "Europe"
  },
  {
   "key": "cairns",
@@ -664,7 +697,8 @@
   "wax": "#c98a2b",
   "paper": "#f3e8d8",
   "credit": "[StateLibQld 1 191919 Trinity Inlet, Cairns Harbour, ca. 1910.jpg](https://commons.wikimedia.org/wiki/File:StateLibQld_1_191919_Trinity_Inlet%2C_Cairns_Harbour%2C_ca._1910.jpg) (Public domain)",
-  "env": "#5aa39a"
+  "env": "#5aa39a",
+  "region": "Oceania"
  },
  {
   "key": "madeira",
@@ -684,7 +718,8 @@
   "wax": "#a3352a",
   "paper": "#f5f1e6",
   "credit": "[Lavadeiras da Madeira.jpg](https://commons.wikimedia.org/wiki/File:Lavadeiras_da_Madeira.jpg) (Public domain)",
-  "env": "#a8c98f"
+  "env": "#a8c98f",
+  "region": "Europe"
  },
  {
   "key": "manapouri",
@@ -710,7 +745,8 @@
    0.9,
    0.77
   ],
-  "env": "#8f86b5"
+  "env": "#8f86b5",
+  "region": "Oceania"
  },
  {
   "key": "visegrad",
@@ -730,6 +766,7 @@
   "wax": "#3f7d4c",
   "paper": "#f5f1e6",
   "credit": "[Visegrad 1900.jpg](https://commons.wikimedia.org/wiki/File:Visegrad_1900.jpg) (Public domain)",
-  "env": "#d9b27c"
+  "env": "#d9b27c",
+  "region": "Europe"
  }
 ]

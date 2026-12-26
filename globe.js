@@ -1,6 +1,8 @@
 // A draggable, zoomable globe drawn on a canvas. Countries that have cards are coloured in.
 function makeGlobe({ letters, calm, onPick, onMiss }) {
   const pins = Object.values(Object.values(letters).reduce((m, L) => (m[L.country] ||= L, m), {}));
+  const drawn = new Set(); // names that have a shape on the map; tiny countries only get a pin
+  const wonders = new Set(Object.values(letters).filter(L => L.wonder).map(L => L.country));
   const byMap = Object.fromEntries(pins.map(L => [L.map, L]));
   const proj = d3.geoOrthographic().clipAngle(90).precision(.6);
   const graticule = d3.geoGraticule10();
@@ -31,7 +33,7 @@ function makeGlobe({ letters, calm, onPick, onMiss }) {
     for (const L of pins) {
       if (cur && L.country === cur.country || !front(L.at)) continue;
       const [x, y] = proj(L.at); if (Math.hypot(x - W / 2, y - H / 2) > R * 1.02) continue;
-      ctx.beginPath(); ctx.arc(x, y, hover === L ? 6.5 : 4.5, 0, 7); ctx.fillStyle = '#f8f4e6'; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = '#1b1a17'; ctx.stroke();
+      ctx.beginPath(); const r = Math.min(4.5, 1.9 + k * .8); ctx.arc(x, y, hover === L ? r + 2 : r, 0, 7); ctx.fillStyle = wonders.has(L.country) ? '#e8b84a' : '#f8f4e6'; ctx.fill(); ctx.lineWidth = Math.min(2, .8 + k * .4); ctx.strokeStyle = '#1b1a17'; ctx.stroke();
     }
     if (cur && front(cur.at)) {
       const [x, y] = proj(cur.at), i = pic(keyOf(cur)), w = Math.max(84, W * .17), h = w * .68;
@@ -68,11 +70,11 @@ function makeGlobe({ letters, calm, onPick, onMiss }) {
     if (calm()) { rot = [-to[0], -to[1]]; k = k1; flight = null; } else flight = { t: 0, go, k0: k, k1, dip: Math.min(.5, d3.geoDistance(from, to) * .2) };
     last = performance.now(); wake();
   }
-  function zoom(f) { spin = false; flight = null; k = Math.max(1, Math.min(6, k * f)); wake(); }
+  function zoom(f) { spin = false; flight = null; k = Math.max(1, Math.min(9, k * f)); wake(); }
   const at = e => { const b = cv.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
-  function hit([x, y], r) {
+  function hit([x, y], r, tiny) {
     let best, bd = r;
-    for (const L of pins) if (front(L.at)) { const p = proj(L.at), q = Math.hypot(p[0] - x, p[1] - y); if (q < bd) { bd = q; best = L; } }
+    for (const L of pins) if (front(L.at) && !(tiny && drawn.has(L.map))) { const p = proj(L.at), q = Math.hypot(p[0] - x, p[1] - y); if (q < bd) { bd = q; best = L; } }
     return best;
   }
   function land([x, y]) {
@@ -84,7 +86,7 @@ function makeGlobe({ letters, calm, onPick, onMiss }) {
     cv.onpointerdown = e => { cv.setPointerCapture(e.pointerId); ptr.set(e.pointerId, at(e)); if (ptr.size === 1) moved = 0; spin = false; flight = null; cv.classList.add('drag'); gap = 0; };
     cv.onpointermove = e => {
       const p = at(e), o = ptr.get(e.pointerId);
-      if (!o) { const h = hit(p, 16); if (h !== hover) { hover = h; cv.classList.toggle('hit', !!h); wake(); } return; }
+      if (!o) { const f = land(p), h = hit(p, 9, true) || (f && byMap[f.properties.name]) || hit(p, 14); if (h !== hover) { hover = h; cv.classList.toggle('hit', !!h); wake(); } return; }
       ptr.set(e.pointerId, p);
       if (ptr.size === 2) { const [a, b] = [...ptr.values()], g = Math.hypot(a[0] - b[0], a[1] - b[1]); if (gap) zoom(g / gap); gap = g; moved = 99; return; }
       const dx = p[0] - o[0], dy = p[1] - o[1], s = 57.3 / proj.scale(); moved += Math.abs(dx) + Math.abs(dy);
@@ -93,7 +95,7 @@ function makeGlobe({ letters, calm, onPick, onMiss }) {
     cv.onpointerup = e => {
       const p = at(e); ptr.delete(e.pointerId); gap = 0; cv.classList.remove('drag');
       if (moved > 8 || ptr.size) return;
-      const f = hit(p, 14) || land(p);
+      const g = land(p), f = hit(p, 9, true) || (g && byMap[g.properties.name]) || hit(p, 14) || g;
       if (!f) return; const L = f.country ? f : byMap[f.properties.name];
       hover = null; L ? onPick(L.country) : onMiss(f.properties.name);
     };
@@ -107,7 +109,7 @@ function makeGlobe({ letters, calm, onPick, onMiss }) {
       rot = [-L.at[0], -Math.max(-40, Math.min(45, L.at[1]))]; spin = !calm();
       ro?.disconnect(); ro = new ResizeObserver(() => { const q = Math.min(2, devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * q; cv.height = H * q; ctx.setTransform(q, 0, 0, q, 0, 0); draw(); wake(); }); ro.observe(cv);
       listen(); last = performance.now();
-      if (!world) fetch('vendor/countries.json').then(r => r.json()).then(t => { world = topojson.feature(t, t.objects.countries).features; wake(); }).catch(() => {});
+      if (!world) fetch('vendor/countries.json').then(r => r.json()).then(t => { world = topojson.feature(t, t.objects.countries).features; world.forEach(f => drawn.add(f.properties.name)); wake(); }).catch(() => {});
       wake();
     },
     stop() { cancelAnimationFrame(raf); raf = 0; ro?.disconnect(); },

@@ -35,7 +35,7 @@ for c in cards:
         if im.width / im.height < 1.5:   # keep every card close to postcard shape
             h = int(im.width / 1.5); y = int((im.height - h) * c.get('focus', .5)); im = im.crop((0, y, im.width, y + h))
         im.resize((960, round(960 * im.height / im.width)), Image.LANCZOS).save(art, quality=82, optimize=True)
-    d = {k: c[k] for k in ('country', 'map', 'at', 'near', 'name', 'year', 'paper', 'print', 'env', 'env2', 'text', 'wax', 'head', 'note', 'edge', 'foot') if k in c}
+    d = {k: c[k] for k in ('country', 'region', 'map', 'at', 'wonder', 'near', 'name', 'year', 'paper', 'print', 'env', 'env2', 'text', 'wax', 'head', 'note', 'edge', 'foot') if k in c}
     if 'env' not in d: d['env'], d['env2'] = envelope(art)
     if 'env2' not in d: d['env2'] = hexa([int(d['env'][i:i + 2], 16) / 255 * .9 for i in (1, 3, 5)])
     d.setdefault('text', '#1f2c2c' if lum(d['env']) > .22 else '#fbf1de')
