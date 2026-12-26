@@ -601,6 +601,32 @@
   "env": "#6d7fa3"
  },
  {
+  "key": "teahouse",
+  "src": "china1",
+  "country": "China",
+  "map": "China",
+  "at": [
+   104,
+   34
+  ],
+  "near": 1.5,
+  "name": "Tea house, Shanghai",
+  "year": "c. 1912",
+  "word": "明信片",
+  "type": "tk",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "credit": "[Chinese Tea House in Native City Shanghai (1912) 01.jpg](https://commons.wikimedia.org/wiki/File:Chinese_Tea_House_in_Native_City_Shanghai_%281912%29_01.jpg) (Public domain)",
+  "crop": [
+   0.02,
+   0.235,
+   0.98,
+   0.66
+  ],
+  "env": "#c9493c"
+ },
+ {
   "key": "sansebastian",
   "src": "spain1",
   "country": "Spain",
