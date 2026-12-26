@@ -1,0 +1,510 @@
+[
+ {
+  "key": "sakura",
+  "country": "Japan",
+  "map": "Japan",
+  "at": [
+   138.5,
+   36
+  ],
+  "near": 2,
+  "name": "Night blossoms",
+  "paper": "#eedcc6",
+  "env": "#eedcc6",
+  "env2": "#dfc9ae",
+  "text": "#3a2420",
+  "wax": "#9c2b2b"
+ },
+ {
+  "key": "lily",
+  "country": "France",
+  "map": "France",
+  "at": [
+   1.5,
+   48.6
+  ],
+  "near": 2.6,
+  "name": "Water lilies",
+  "paper": "#f8f4e9",
+  "env": "#c3cda9",
+  "env2": "#aeba92",
+  "text": "#2c3624",
+  "wax": "#b5667c"
+ },
+ {
+  "key": "lace",
+  "country": "Belgium",
+  "map": "Belgium",
+  "at": [
+   4.4,
+   50.7
+  ],
+  "near": 3.4,
+  "name": "Blue lace",
+  "paper": "#f8f4e9",
+  "env": "#35436f",
+  "env2": "#2a3558",
+  "text": "#f8ecdc",
+  "wax": "#e8d3bf"
+ },
+ {
+  "key": "ghar",
+  "country": "Pakistan",
+  "map": "Pakistan",
+  "at": [
+   70.5,
+   31
+  ],
+  "near": 1.7,
+  "name": "Nautch Ghar, Rawalpindi",
+  "paper": "#f7f0df",
+  "env": "#efbd92",
+  "env2": "#e0a878",
+  "text": "#33402a",
+  "wax": "#3f7d4c",
+  "print": "#2e7a45",
+  "head": "<b class=\"pc\">Post Card</b>",
+  "note": "The address to be written on this side",
+  "edge": "H. A. Mirza &amp; Sons, Delhi.",
+  "foot": "114"
+ },
+ {
+  "key": "mosque",
+  "country": "Pakistan",
+  "map": "Pakistan",
+  "at": [
+   70.5,
+   31
+  ],
+  "near": 1.7,
+  "name": "Royal Mosque, Lahore",
+  "paper": "#f2e7d9",
+  "env": "#a8b8d2",
+  "env2": "#93a5c2",
+  "text": "#29344d",
+  "wax": "#a4503f",
+  "print": "#a2503f",
+  "head": "<img src=\"img/crest.png\" alt=\"\"><div><b class=\"tk\">Tuck's Post Card</b><small>Carte Postale</small></div>",
+  "note": "(For address only)",
+  "edge": "Raphael Tuck &amp; Sons' &ldquo;Oilette&rdquo;",
+  "foot": "Royal Mosque, Lahore"
+ },
+ {
+  "key": "park",
+  "country": "Pakistan",
+  "map": "Pakistan",
+  "at": [
+   70.5,
+   31
+  ],
+  "near": 1.7,
+  "name": "The Park, Rawalpindi",
+  "paper": "#f7f0df",
+  "env": "#9dbfb2",
+  "env2": "#87ac9e",
+  "text": "#1f3a30",
+  "wax": "#c9764a",
+  "print": "#2e7a45",
+  "head": "<b class=\"pc\">Post Card</b>",
+  "note": "The address to be written on this side",
+  "edge": "H. A. Mirza &amp; Sons, Delhi.",
+  "foot": "113"
+ },
+ {
+  "key": "hood",
+  "country": "United States",
+  "map": "United States of America",
+  "at": [
+   -105,
+   41
+  ],
+  "near": 1.4,
+  "name": "Mount Hood, Oregon",
+  "paper": "#f1efe8",
+  "env": "#34503f",
+  "env2": "#294234",
+  "text": "#f4eee0",
+  "wax": "#d9707f",
+  "print": "#8a2f3a",
+  "head": "<img src=\"img/flying.png\" alt=\"\"><div><b class=\"or\">1859 &ndash; Oregon &ndash; 1959<br>Centennial Post Card</b></div>",
+  "note": "<em>address</em>",
+  "edge": "",
+  "foot": "Mt. Hood and Lost Lake"
+ },
+ {
+  "key": "istanbul",
+  "src": "turkey2",
+  "country": "Turkey",
+  "map": "Turkey",
+  "at": [
+   33.5,
+   39
+  ],
+  "near": 2.2,
+  "name": "Hagia Sophia, Istanbul",
+  "year": "c. 1897",
+  "word": "Kartpostal",
+  "type": "di",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "credit": "[Hagia Sophia, Constantinople, Turkey, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Hagia_Sophia%2C_Constantinople%2C_Turkey%2C_ca._1897.jpg) (Public domain)",
+  "env": "#9dc0df"
+ },
+ {
+  "key": "bosphorus",
+  "src": "turkey1",
+  "country": "Turkey",
+  "map": "Turkey",
+  "at": [
+   33.5,
+   39
+  ],
+  "near": 2.2,
+  "name": "The Bosphorus",
+  "year": "c. 1899",
+  "word": "Kartpostal",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "credit": "[Bosphorus, Rumelian & Anatolian Citadels, Constantinople, Turkey, ca. 1899.jpg](https://commons.wikimedia.org/wiki/File:Bosphorus%2C_Rumelian_%26_Anatolian_Citadels%2C_Constantinople%2C_Turkey%2C_ca._1899.jpg) (Public domain)",
+  "env": "#e8a998"
+ },
+ {
+  "key": "fjaerland",
+  "src": "norway2",
+  "country": "Norway",
+  "map": "Norway",
+  "at": [
+   8.5,
+   61
+  ],
+  "near": 2.4,
+  "name": "Fjærland, Sognefjord",
+  "year": "c. 1897",
+  "word": "Brevkort",
+  "type": "tk",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[Flickr - …trialsanderrors - Mundal, Fjaerland, Sognefjord, Norway, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Mundal%2C_Fjaerland%2C_Sognefjord%2C_Norway%2C_ca._1897.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
+  "env": "#5b7f86"
+ },
+ {
+  "key": "glacier",
+  "src": "norway1",
+  "country": "Norway",
+  "map": "Norway",
+  "at": [
+   8.5,
+   61
+  ],
+  "near": 2.4,
+  "name": "Kjenndalsbreen, Nordfjord",
+  "year": "c. 1897",
+  "word": "Brevkort",
+  "type": "tk",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "credit": "[Loen, Kjenndalsbreen, Nordfjord, Norway, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Loen%2C_Kjenndalsbreen%2C_Nordfjord%2C_Norway%2C_ca._1897.jpg) (Public domain)",
+  "env": "#2f4d5c"
+ },
+ {
+  "key": "peles",
+  "src": "romania",
+  "country": "Romania",
+  "map": "Romania",
+  "at": [
+   25,
+   45.8
+  ],
+  "near": 3,
+  "name": "Peleș Castle, Sinaia",
+  "year": "c. 1895",
+  "word": "Carte poștală",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "credit": "[Flickr - …trialsanderrors - Peleş Castle, Sinaia, Romania, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Pele%C5%9F_Castle%2C_Sinaia%2C_Romania%2C_ca._1895.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
+  "focus": 0.4,
+  "env": "#3f6b45"
+ },
+ {
+  "key": "odesa",
+  "src": "ukraine",
+  "country": "Ukraine",
+  "map": "Ukraine",
+  "at": [
+   31.5,
+   49
+  ],
+  "near": 2.6,
+  "name": "The great stairs, Odesa",
+  "year": "c. 1895",
+  "word": "Поштова листівка",
+  "type": "tk",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "credit": "[Flickr - …trialsanderrors - Richelieu Stairs, Odessa, Ukraine, Russian Empire, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Richelieu_Stairs%2C_Odessa%2C_Ukraine%2C_Russian_Empire%2C_ca._1895.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
+  "env": "#b9a6cf"
+ },
+ {
+  "key": "vienna",
+  "src": "austria2",
+  "country": "Austria",
+  "map": "Austria",
+  "at": [
+   14.5,
+   47.5
+  ],
+  "near": 3.4,
+  "name": "The Graben, Vienna",
+  "year": "c. 1895",
+  "word": "Postkarte",
+  "type": "di",
+  "print": "#7a3350",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "credit": "[Flickr - …trialsanderrors - The Graben, Vienna, Austria-Hungary, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_The_Graben%2C_Vienna%2C_Austria-Hungary%2C_ca._1895.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
+  "env": "#e3b7bd"
+ },
+ {
+  "key": "rothenburg",
+  "src": "germany2",
+  "country": "Germany",
+  "map": "Germany",
+  "at": [
+   10.3,
+   51
+  ],
+  "near": 3,
+  "name": "Rothenburg ob der Tauber",
+  "year": "1890s",
+  "word": "Postkarte",
+  "type": "tk",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "credit": "[City hall, Rothenburg ob der Tauber, Bavaria, Germany, 1890s.jpg](https://commons.wikimedia.org/wiki/File:City_hall%2C_Rothenburg_ob_der_Tauber%2C_Bavaria%2C_Germany%2C_1890s.jpg) (Public domain)",
+  "focus": 0.35,
+  "env": "#e9b567"
+ },
+ {
+  "key": "heidelberg",
+  "src": "germany1",
+  "country": "Germany",
+  "map": "Germany",
+  "at": [
+   10.3,
+   51
+  ],
+  "near": 3,
+  "name": "Heidelberg",
+  "year": "1890s",
+  "word": "Postkarte",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "credit": "[Heidelberg, seen from the Terrace, Germany, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Heidelberg%2C_seen_from_the_Terrace%2C_Germany%2C_1890s.jpg) (Public domain)",
+  "env": "#6f9a5b"
+ },
+ {
+  "key": "amsterdam",
+  "src": "nl1",
+  "country": "Netherlands",
+  "map": "Netherlands",
+  "at": [
+   5.4,
+   52.3
+  ],
+  "near": 3.6,
+  "name": "Groenburgwal, Amsterdam",
+  "year": "1890s",
+  "word": "Briefkaart",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#d2662b",
+  "paper": "#f5f1e6",
+  "credit": "[Groen Burgwal, Amsterdam, North Holland, the Netherlands, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Groen_Burgwal%2C_Amsterdam%2C_North_Holland%2C_the_Netherlands%2C_1890s.jpg) (Public domain)",
+  "env": "#27506b"
+ },
+ {
+  "key": "dordrecht",
+  "src": "nl2",
+  "country": "Netherlands",
+  "map": "Netherlands",
+  "at": [
+   5.4,
+   52.3
+  ],
+  "near": 3.6,
+  "name": "Dordrecht",
+  "year": "1890s",
+  "word": "Briefkaart",
+  "type": "pc",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "credit": "[Dam and Maashaven, Dordrecht, Holland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Dam_and_Maashaven%2C_Dordrecht%2C_Holland%2C_1890s.jpg) (Public domain)",
+  "focus": 0.35,
+  "env": "#a9c4d6"
+ },
+ {
+  "key": "taj",
+  "src": "india1",
+  "country": "India",
+  "map": "India",
+  "at": [
+   78.5,
+   22.5
+  ],
+  "near": 1.7,
+  "name": "Taj Mahal, Agra",
+  "year": "c. 1900",
+  "word": "पोस्टकार्ड",
+  "type": "tk",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "credit": "[Taj Mahal, Agra, India, ca. 1900.jpg](https://commons.wikimedia.org/wiki/File:Taj_Mahal%2C_Agra%2C_India%2C_ca._1900.jpg) (Public domain)",
+  "env": "#d98a7c"
+ },
+ {
+  "key": "giza",
+  "src": "egypt1",
+  "country": "Egypt",
+  "map": "Egypt",
+  "at": [
+   30,
+   26.8
+  ],
+  "near": 2,
+  "name": "Pyramids near Cairo",
+  "year": "1890s",
+  "word": "بطاقة بريدية",
+  "type": "tk",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "credit": "[Kairo, village arabe et pyramids..jpg](https://commons.wikimedia.org/wiki/File:Kairo%2C_village_arabe_et_pyramids..jpg) (No restrictions)",
+  "crop": [
+   0.035,
+   0.04,
+   0.955,
+   0.94
+  ],
+  "env": "#e6c27a"
+ },
+ {
+  "key": "venice",
+  "src": "italy1",
+  "country": "Italy",
+  "map": "Italy",
+  "at": [
+   12.3,
+   43
+  ],
+  "near": 2.8,
+  "name": "Doge's Palace, Venice",
+  "year": "1890s",
+  "word": "Cartolina postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "credit": "[Doge's Palace and piazzetta, Venice, Italy, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Doge%27s_Palace_and_piazzetta%2C_Venice%2C_Italy%2C_1890s.jpg) (Public domain)",
+  "env": "#7fb9bd"
+ },
+ {
+  "key": "rio",
+  "src": "brazil1",
+  "country": "Brazil",
+  "map": "Brazil",
+  "at": [
+   -52,
+   -10
+  ],
+  "near": 1.4,
+  "name": "Vista Chinesa, Rio de Janeiro",
+  "year": "1911",
+  "word": "Cartão postal",
+  "type": "di",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "credit": "[Vista Chinesa em cartão postal de 1911.jpg](https://commons.wikimedia.org/wiki/File:Vista_Chinesa_em_cart%C3%A3o_postal_de_1911.jpg) (Public domain)",
+  "focus": 0.6,
+  "env": "#ee9f6e"
+ },
+ {
+  "key": "moraine",
+  "src": "canada1",
+  "country": "Canada",
+  "map": "Canada",
+  "at": [
+   -108,
+   57
+  ],
+  "near": 1.4,
+  "name": "Moraine Lake, Alberta",
+  "year": "c. 1903",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "credit": "[Moraine Lake, Alberta-LCCN2008679648.jpg](https://commons.wikimedia.org/wiki/File:Moraine_Lake%2C_Alberta-LCCN2008679648.jpg) (Public domain)",
+  "crop": [
+   0.03,
+   0.035,
+   0.97,
+   0.95
+  ],
+  "env": "#3d7a80"
+ },
+ {
+  "key": "lugano",
+  "src": "swiss1",
+  "country": "Switzerland",
+  "map": "Switzerland",
+  "at": [
+   8.2,
+   46.8
+  ],
+  "near": 4,
+  "name": "San Salvatore, Lugano",
+  "year": "c. 1895",
+  "word": "Postkarte",
+  "type": "di",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "credit": "[Lugano, San Salvatore, Ticino, Switzerland, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Lugano%2C_San_Salvatore%2C_Ticino%2C_Switzerland%2C_ca._1895.jpg) (?)",
+  "env": "#b9c7dc"
+ },
+ {
+  "key": "glendalough",
+  "src": "ireland1",
+  "country": "Ireland",
+  "map": "Ireland",
+  "at": [
+   -8,
+   53.3
+  ],
+  "near": 3.2,
+  "name": "Glendalough, County Wicklow",
+  "year": "1890s",
+  "word": "Cárta poist",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "credit": "[Glendalough, County Wicklow, Ireland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Glendalough%2C_County_Wicklow%2C_Ireland%2C_1890s.jpg) (?)",
+  "env": "#4d7a4f"
+ }
+]
