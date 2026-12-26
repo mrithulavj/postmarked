@@ -2594,26 +2594,6 @@
   "credit": "[Street scene, Mombasa, Kenya](https://www.loc.gov/pictures/item/95519804/) (Library of Congress, no known restrictions)"
  },
  {
-  "key": "mozambique",
-  "country": "Mozambique",
-  "region": "Africa",
-  "map": "Mozambique",
-  "at": [
-   35.5,
-   -17.2
-  ],
-  "near": 2,
-  "name": "Mozambique from the water",
-  "year": "1912",
-  "word": "Bilhete postal",
-  "type": "tk",
-  "print": "#2e7a45",
-  "wax": "#3f7d4c",
-  "paper": "#f5f1e6",
-  "env": "#8cc0b0",
-  "credit": "[A glimpse of Mozambique, the metropolis of Portuguese East Africa](https://www.loc.gov/pictures/item/2021636339/) (Library of Congress, no known restrictions)"
- },
- {
   "key": "khartoum",
   "country": "Sudan",
   "region": "Africa",
@@ -2712,5 +2692,45 @@
   "paper": "#efe9d8",
   "env": "#e3b7bd",
   "credit": "[Government Avenue, Cape Town](https://www.loc.gov/pictures/item/2017657655/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "greatzimbabwe",
+  "country": "Zimbabwe",
+  "region": "Africa",
+  "map": "Zimbabwe",
+  "at": [
+   29.8,
+   -18.9
+  ],
+  "near": 2.5,
+  "name": "The ruins of Great Zimbabwe",
+  "year": "c. 1890",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "env": "#e3b7bd",
+  "credit": "[The Great Zimbabwe, ancient ruins](https://www.loc.gov/pictures/item/89714067/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "mozambique",
+  "country": "Mozambique",
+  "region": "Africa",
+  "map": "Mozambique",
+  "at": [
+   35.5,
+   -17.2
+  ],
+  "near": 2,
+  "name": "Mozambique from the water",
+  "year": "1912",
+  "word": "Bilhete postal",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "env": "#ee9f6e",
+  "credit": "[A glimpse of Mozambique, the metropolis of Portuguese East Africa](https://www.loc.gov/pictures/item/2021636339/) (Library of Congress, no known restrictions)"
  }
 ]
