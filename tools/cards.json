@@ -2392,5 +2392,105 @@
   "paper": "#efe9d8",
   "env": "#3d7a80",
   "credit": "[Singapore. The fisheries](https://www.loc.gov/pictures/item/2025715345/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "algiers",
+  "country": "Algeria",
+  "region": "Africa",
+  "map": "Algeria",
+  "at": [
+   2.6,
+   28.1
+  ],
+  "near": 1.5,
+  "name": "The harbour, Algiers",
+  "year": "c. 1899",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "env": "#a8c98f",
+  "credit": "[The harbor and admiralty, Algiers, Algeria](https://www.loc.gov/pictures/item/2001696369/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "tripoli",
+  "country": "Libya",
+  "region": "Africa",
+  "map": "Libya",
+  "at": [
+   18,
+   27
+  ],
+  "near": 1.6,
+  "name": "Sunset at Tripoli",
+  "year": "c. 1898",
+  "word": "Cartolina postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "env": "#3f6b45",
+  "credit": "[Tripoli - Lybia](https://www.loc.gov/pictures/item/2025713563/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "tangier",
+  "country": "Morocco",
+  "region": "Africa",
+  "map": "Morocco",
+  "at": [
+   -8.7,
+   29.8
+  ],
+  "near": 2.2,
+  "name": "A street in Tangier",
+  "year": "1894",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "env": "#e6c27a",
+  "credit": "[Tangier - street scene](https://www.loc.gov/pictures/item/2004707575/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "manila",
+  "country": "Philippines",
+  "region": "Asia",
+  "map": "Philippines",
+  "at": [
+   121.6,
+   15.7
+  ],
+  "near": 3.6,
+  "name": "Plaza de Cervantes, Manila",
+  "year": "1899",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "env": "#31577f",
+  "credit": "[Street scene, Manila, P.I](https://www.loc.gov/pictures/item/95502347/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "tunis",
+  "country": "Tunisia",
+  "region": "Africa",
+  "map": "Tunisia",
+  "at": [
+   9.5,
+   34.1
+  ],
+  "near": 3.3,
+  "name": "Bab Souika Square, Tunis",
+  "year": "c. 1899",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "env": "#9dc0df",
+  "credit": "[Bab Suika-Suker Square, Tunis, Tunisia](https://www.loc.gov/pictures/item/2001699385/) (Library of Congress, no known restrictions)"
  }
 ]

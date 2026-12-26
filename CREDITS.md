@@ -113,5 +113,10 @@ These pictures come from Wikimedia Commons and the Library of Congress, under th
 | Mexico | El Castillo, Chichén Itzá | [Castillo, Chichen Itza](https://www.loc.gov/pictures/item/2022637850/) (Library of Congress, no known restrictions) |
 | Malaysia | Malay boats in Penang harbour | [Malay boats in the harbor at Penang, Straits Settlement](https://www.loc.gov/pictures/item/2020639370/) (Library of Congress, no known restrictions) |
 | Singapore | The fishing harbour, Singapore | [Singapore. The fisheries](https://www.loc.gov/pictures/item/2025715345/) (Library of Congress, no known restrictions) |
+| Algeria | The harbour, Algiers | [The harbor and admiralty, Algiers, Algeria](https://www.loc.gov/pictures/item/2001696369/) (Library of Congress, no known restrictions) |
+| Libya | Sunset at Tripoli | [Tripoli - Lybia](https://www.loc.gov/pictures/item/2025713563/) (Library of Congress, no known restrictions) |
+| Morocco | A street in Tangier | [Tangier - street scene](https://www.loc.gov/pictures/item/2004707575/) (Library of Congress, no known restrictions) |
+| Philippines | Plaza de Cervantes, Manila | [Street scene, Manila, P.I](https://www.loc.gov/pictures/item/95502347/) (Library of Congress, no known restrictions) |
+| Tunisia | Bab Souika Square, Tunis | [Bab Suika-Suker Square, Tunis, Tunisia](https://www.loc.gov/pictures/item/2001699385/) (Library of Congress, no known restrictions) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).
