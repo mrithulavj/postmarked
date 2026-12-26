@@ -27,11 +27,11 @@ function makeGlobe({ letters, calm, onPick, onMiss }) {
       ctx.fill(); ctx.strokeStyle = '#6b665980'; ctx.lineWidth = .7; ctx.stroke();
     }
     ctx.restore();
-    ctx.beginPath(); ctx.arc(W / 2, H / 2, Math.min(cut, R * 1.06), 0, 7); ctx.strokeStyle = '#1b1a17'; ctx.lineWidth = 1; ctx.stroke();
+    ctx.beginPath(); ctx.arc(W / 2, H / 2, Math.min(cut, R * 1.06), 0, 7); ctx.strokeStyle = '#4f5f3a'; ctx.lineWidth = 1; ctx.stroke();
     for (const L of pins) {
       if (cur && L.country === cur.country || !front(L.at)) continue;
       const [x, y] = proj(L.at); if (Math.hypot(x - W / 2, y - H / 2) > R * 1.02) continue;
-      ctx.beginPath(); ctx.arc(x, y, hover === L ? 6.5 : 4.5, 0, 7); ctx.fillStyle = '#f9f9ee'; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = '#1b1a17'; ctx.stroke();
+      ctx.beginPath(); ctx.arc(x, y, hover === L ? 6.5 : 4.5, 0, 7); ctx.fillStyle = '#f8f4e6'; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = '#1b1a17'; ctx.stroke();
     }
     if (cur && front(cur.at)) {
       const [x, y] = proj(cur.at), i = pic(keyOf(cur)), w = Math.max(84, W * .17), h = w * .68;
@@ -45,9 +45,9 @@ function makeGlobe({ letters, calm, onPick, onMiss }) {
       ctx.restore();
     }
     if (hover && hover !== cur && front(hover.at)) {
-      const [x, y] = proj(hover.at); ctx.font = "400 13px 'DM Mono',monospace";
+      const [x, y] = proj(hover.at); ctx.font = "italic 400 18px 'EB Garamond',serif";
       const w = ctx.measureText(hover.country).width + 20, l = Math.max(2, Math.min(W - w - 2, x - w / 2));
-      ctx.fillStyle = '#1b1a17'; ctx.beginPath(); ctx.rect(l, y - 40, w, 28); ctx.fill(); ctx.fillStyle = '#f9f9ee'; ctx.textBaseline = 'middle'; ctx.fillText(hover.country, l + 10, y - 25.5);
+      ctx.fillStyle = '#1b1a17'; ctx.beginPath(); ctx.rect(l, y - 40, w, 28); ctx.fill(); ctx.fillStyle = '#f8f4e6'; ctx.textBaseline = 'middle'; ctx.fillText(hover.country, l + 10, y - 25.5);
     }
   }
   let last = 0;

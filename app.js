@@ -56,7 +56,7 @@ const art = l => `<img src="img/${l}.jpg" alt="${LETTERS[l].name}">`;
 const bunnies = '<div class="bun">' + [1, 2, 3].map(i => `<img src="img/bunny${i}.png" alt="">`).join('') + '</div>';
 const pagoda = c => `<img class="pag ${c}" src="img/pagoda.png" alt="">`;
 const stamp = (i, l) => `<span class="stamp"><img src="img/${i === OWN ? l : 'stamp-' + STAMPS[i][0]}.jpg" alt="${STAMPS[i][1]} stamp"></span>`;
-const postmark = l => `<svg class="pm" viewBox="0 0 150 64" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="32" cy="32" r="29" stroke-width="2"/><circle cx="32" cy="32" r="19"/><path id="pmc" d="M9.500 32a22.500 22.500 0 0 1 45 0" stroke="none"/><text font-size="7" font-family="DM Mono,monospace" fill="currentColor" stroke="none" letter-spacing="${LETTERS[l].country.length > 10 ? 0 : 1}"><textPath href="#pmc" startOffset="50%" text-anchor="middle">${LETTERS[l].country.toUpperCase()}</textPath></text><path d="M22 28h20M20 33h24M24 38h16M14 45q18 12 36 0"/><path stroke-width="1.6" d="${[14, 24, 34, 44].map(y => `M62 ${y}q10-8 20 0t20 0 20 0 20 0`).join('')}"/></svg>`;
+const postmark = (l, word = LETTERS[l].country) => `<svg class="pm" viewBox="0 0 150 64" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="32" cy="32" r="29" stroke-width="2"/><circle cx="32" cy="32" r="19"/><path id="pmc" d="M9.500 32a22.500 22.500 0 0 1 45 0" stroke="none"/><text font-size="7" font-family="DM Mono,monospace" fill="currentColor" stroke="none" letter-spacing="${word.length > 10 ? 0 : 1}"><textPath href="#pmc" startOffset="50%" text-anchor="middle">${word.toUpperCase()}</textPath></text><path d="M22 28h20M20 33h24M24 38h16M14 45q18 12 36 0"/><path stroke-width="1.6" d="${[14, 24, 34, 44].map(y => `M62 ${y}q10-8 20 0t20 0 20 0 20 0`).join('')}"/></svg>`;
 const decor = (l, c = '') => LETTERS[l].head ? '' : l === 'sakura' ? pagoda(c) : bunnies;
 const vars = l => `--f:'${FONTS[l.font][0]}',cursive;--s:${FONTS[l.font][1]}px;--i:${INKS[l.ink][1]};--p:${LETTERS[l.letter].paper};--e:${LETTERS[l.letter].env};--e2:${LETTERS[l.letter].env2};--et:${LETTERS[l.letter].text};--a:${LETTERS[l.letter].print || '#1b1a1799'}`;
 
@@ -94,8 +94,8 @@ const press = v => `aria-pressed="${!!v}"`;
 const screens = {
   home() {
     app.className = 'home';
-    app.innerHTML = `<div class="env open" style="${vars({ ...d, letter: 'lily' })}">${envBody('lily', ['lace', 'sakura', 'lily'].map((l, i) => `<img class="fan ${'abc'[i]}" style="z-index:1" src="img/${l}.jpg" alt="">`).join(''))}</div>
-      <h1 class="big">Postmarked</h1><p class="by">handwritten letters<br>from anywhere in the world</p>
+    app.innerHTML = `<h1 class="big">Postmarked</h1><p class="by">Pick a postcard, write a letter, send it across the world</p>
+      <div class="env open" style="${vars({ ...d, letter: 'lily' })}">${envBody('lily', ['lace', 'sakura', 'lily'].map((l, i) => `<img class="fan ${'abc'[i]}" style="z-index:1" src="img/${l}.jpg" alt="">`).join(''))}${postmark('sakura', 'Postmarked').replace('class="pm"', 'class="stampmark"')}</div>
       <div class="row"><button class="btn k" data-go="choose">Write a letter</button></div>${maker}`;
     $('.flap').classList.add('low');
   },
@@ -131,7 +131,7 @@ const screens = {
       <input class="link" id="link" readonly aria-label="Link to your letter">
       <div class="row"><button class="btn k" data-copy>Copy link</button><a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp</a></div>
       <div class="row"><button class="btn t" data-peek>Preview</button><button class="btn t" data-go="write">Edit</button><button class="btn t" data-new>New letter</button></div>
-      <p class="sub" style="font-size:13px">The letter lives inside the link itself, so anyone with the link can read it. Nothing is stored anywhere else.</p>`;
+      <p class="sub" style="font-size:16px">The letter lives inside the link itself, so anyone with the link can read it. Nothing is stored anywhere else.</p>`;
     const url = base() + '#' + await pack(d);
     if (!$('#link')) return;
     $('#link').value = url;
