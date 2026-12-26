@@ -1,5 +1,5 @@
 // Made by tools/build_letters.py from tools/cards.json. Edit those, then run the script.
-self.DIGILETTERS = {
+self.POSTMARKED_CARDS = {
   sakura: {"country": "Japan", "map": "Japan", "at": [138.5, 36], "near": 2, "name": "Night blossoms", "paper": "#eedcc6", "env": "#eedcc6", "env2": "#dfc9ae", "text": "#3a2420", "wax": "#9c2b2b"},
   lily: {"country": "France", "map": "France", "at": [1.5, 48.6], "near": 2.6, "name": "Water lilies", "paper": "#f8f4e9", "env": "#c3cda9", "env2": "#aeba92", "text": "#2c3624", "wax": "#b5667c"},
   lace: {"country": "Belgium", "map": "Belgium", "at": [4.4, 50.7], "near": 3.4, "name": "Blue lace", "paper": "#f8f4e9", "env": "#35436f", "env2": "#2a3558", "text": "#f8ecdc", "wax": "#e8d3bf"},

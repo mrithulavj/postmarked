@@ -162,3 +162,5 @@ details{font-size:13px;text-align:left}summary{cursor:pointer;padding:10px 0;wid
 #say{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#f5f5dc;padding:10px 18px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:20;width:max-content;max-width:90vw;text-align:center}
 #say.on{opacity:1}
 @media(prefers-reduced-motion:reduce){*,*::before{transition:none!important;animation:none!important}}
+
+.maker a{color:var(--ink);text-underline-offset:4px;display:inline-block;padding:10px 0}.home .maker{margin-top:8px}

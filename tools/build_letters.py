@@ -46,7 +46,7 @@ for c in cards:
     out[key] = d
     if c.get('credit'): credits.append(f"| {c['country']} | {c['name']} | {c['credit']} |")
 with open(f'{ROOT}/letters.js', 'w', encoding='utf8') as f:
-    f.write('// Made by tools/build_letters.py from tools/cards.json. Edit those, then run the script.\nself.DIGILETTERS = {\n')
+    f.write('// Made by tools/build_letters.py from tools/cards.json. Edit those, then run the script.\nself.POSTMARKED_CARDS = {\n')
     for k, d in out.items(): f.write(f'  {k}: {json.dumps(d, ensure_ascii=False)},\n')
     f.write('};\n')
 with open(f'{ROOT}/CREDITS.md', 'w', encoding='utf8') as f:

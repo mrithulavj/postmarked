@@ -2,7 +2,7 @@
 // When shown inside claude.ai the page can't see its own public address, so it is written here.
 const CLAUDE_URL = 'https://claude.ai/artifact/K2Reeg9CkPsoBYKKHwqubM';
 
-const LETTERS = self.DIGILETTERS; // every card lives in letters.js
+const LETTERS = self.POSTMARKED_CARDS; // every card lives in letters.js
 const COUNTRIES = {};
 for (const k in LETTERS) (COUNTRIES[LETTERS[k].country] ||= []).push(k);
 const NAMES = Object.keys(COUNTRIES).sort();
@@ -86,7 +86,8 @@ const envBody = (l, inner) => { const L = LETTERS[l]; return `
 const seal = c => `<svg viewBox="0 0 84 84" aria-hidden="true"><path fill="${c}" style="filter:drop-shadow(0 2px 2px #0005)" d="M42 4c9-2 13 4 20 7s13 8 14 17 6 13 3 22-9 10-13 17-11 12-20 11-14 3-22-1S13 67 8 59 4 43 7 34s4-15 12-20S33 6 42 4z"/><circle cx="42" cy="42" r="26" fill="#0001" stroke="#0003" stroke-width="2"/><path d="M42 57C28 47 27 40 28 36c2-6 11-7 14 1 3-8 12-7 14-1 1 4 0 11-14 21z" fill="#0002" stroke="#fff5" stroke-width="1.2"/></svg>`;
 const envFace = (l, tag) => `<${tag} class="face ${l.letter === 'sakura' ? 'edge airm' : ''}" ${tag === 'button' ? 'aria-label="Turn the envelope over"' : ''}><div><small>${esc(l.from)}</small>${postmark(l.letter)}${stamp(l.stamp, l.letter)}<p>${esc(l.to || 'For you')}</p></div></${tag}>`;
 
-const logo = '<button class="logo" data-go="home">Digiletter</button>';
+const maker = '<p class="by maker">Made by <a href="https://www.linkedin.com/in/mrithulavijay" target="_blank" rel="noopener">Mrithula Vijay</a></p>';
+const logo = '<button class="logo" data-go="home">Postmarked</button>';
 const press = v => `aria-pressed="${!!v}"`;
 
 /* ---- screens ---- */
@@ -94,8 +95,8 @@ const screens = {
   home() {
     app.className = 'home';
     app.innerHTML = `<div class="env open" style="${vars({ ...d, letter: 'lily' })}">${envBody('lily', ['lace', 'sakura', 'lily'].map((l, i) => `<img class="fan ${'abc'[i]}" style="z-index:1" src="img/${l}.jpg" alt="">`).join(''))}</div>
-      <h1 class="big">Digiletter</h1><p class="by">handwritten letters<br>from anywhere in the world</p>
-      <div class="row"><button class="btn k" data-go="choose">Write a letter</button></div>`;
+      <h1 class="big">Postmarked</h1><p class="by">handwritten letters<br>from anywhere in the world</p>
+      <div class="row"><button class="btn k" data-go="choose">Write a letter</button></div>${maker}`;
     $('.flap').classList.add('low');
   },
   choose() {
@@ -107,7 +108,7 @@ const screens = {
       <div id="card" aria-live="polite"></div>
       <nav aria-label="Countries"><h2>${NAMES.length} countries, ${Object.keys(LETTERS).length} letters</h2><div class="strip">
         <button data-lucky class="lucky">Surprise me</button>${NAMES.map(n => `<button data-country="${esc(n)}">${esc(n)}</button>`).join('')}</div>
-        <details><summary>Picture credits</summary><ul>${Object.values(LETTERS).filter(x => x.credit).map(x => { const [, t, u, l] = x.credit.match(/^\[(.+)\]\((\S+)\) \((.+)\)$/); return `<li>${esc(x.name)}: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>, ${esc(l)}</li>`; }).join('')}</ul></details></nav>`;
+        <details><summary>Picture credits</summary><ul>${Object.values(LETTERS).filter(x => x.credit).map(x => { const [, t, u, l] = x.credit.match(/^\[(.+)\]\((\S+)\) \((.+)\)$/); return `<li>${esc(x.name)}: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>, ${esc(l)}</li>`; }).join('')}</ul></details>${maker}</nav>`;
     showCard();
     Globe.mount($('#globe'), L);
   },
@@ -178,7 +179,7 @@ async function unfold(l, mine) {
   app.className = '';
   app.innerHTML = `${letterHTML(l)}<div class="after w"><div class="row">${mine
     ? '<button class="btn k" data-go="send">Back to your link</button>'
-    : '<button class="btn k" data-reply>Write back</button>'}<button class="btn" data-again>Fold it away</button></div>${mine ? '' : logo}</div>`;
+    : '<button class="btn k" data-reply>Write back</button>'}<button class="btn" data-again>Fold it away</button></div>${mine ? '' : logo + maker}</div>`;
   scrollTo(0, 0);
   const el = $('.letter'); el.classList.add('shut', 'arrive');
   $('[data-again]').onclick = () => { scrollTo(0, 0); openLetter(l, mine); };

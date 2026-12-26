@@ -1,4 +1,4 @@
-# Digiletter
+# Postmarked
 
 Spin a globe, pick a vintage postcard from that country, write a letter on it and send it as a link. Whoever opens the link turns over the envelope, breaks the wax seal and unfolds the letter.
 
@@ -14,7 +14,7 @@ Then open http://localhost:8000. Opening `index.html` straight from disk won't l
 
 ## Host it
 
-Upload the folder to any static host. On Vercel, import this repository and leave the build settings empty.
+Upload the folder to any static host. On Vercel, import this repository, choose the framework preset "Other" and leave the build settings empty. It needs no API keys or environment variables.
 
 ## Add a country
 
@@ -33,3 +33,5 @@ Don't rename a card's `key` once letters have been sent, because their links ref
 | `letters.js` | The cards (generated) |
 | `style.css` | All styling |
 | `CREDITS.md` | Where the pictures came from |
+
+Made by [Mrithula Vijay](https://www.linkedin.com/in/mrithulavijay).
