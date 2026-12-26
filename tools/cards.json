@@ -484,7 +484,7 @@
   "print": "#2b4f86",
   "wax": "#a3352a",
   "paper": "#f3e8d8",
-  "credit": "[Lugano, San Salvatore, Ticino, Switzerland, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Lugano%2C_San_Salvatore%2C_Ticino%2C_Switzerland%2C_ca._1895.jpg) (?)",
+  "credit": "[Lugano, San Salvatore, Ticino, Switzerland, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Lugano%2C_San_Salvatore%2C_Ticino%2C_Switzerland%2C_ca._1895.jpg) (Public domain)",
   "env": "#b9c7dc"
  },
  {
@@ -504,7 +504,206 @@
   "print": "#2e7a45",
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
-  "credit": "[Glendalough, County Wicklow, Ireland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Glendalough%2C_County_Wicklow%2C_Ireland%2C_1890s.jpg) (?)",
+  "credit": "[Glendalough, County Wicklow, Ireland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Glendalough%2C_County_Wicklow%2C_Ireland%2C_1890s.jpg) (Public domain)",
   "env": "#4d7a4f"
+ },
+ {
+  "key": "acropolis",
+  "src": "greece1",
+  "country": "Greece",
+  "map": "Greece",
+  "at": [
+   22.5,
+   39.3
+  ],
+  "near": 3,
+  "name": "The Acropolis, Athens",
+  "year": "1890s",
+  "word": "Καρτ ποστάλ",
+  "type": "tk",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "credit": "[Athènes. LʹAcropole Avec Temple de Jupiter Olympien LCCN2017656399.jpg](https://commons.wikimedia.org/wiki/File:Ath%C3%A8nes._L%CA%B9Acropole_Avec_Temple_de_Jupiter_Olympien_LCCN2017656399.jpg) (Public domain)",
+  "crop": [
+   0.02,
+   0.02,
+   0.98,
+   0.95
+  ],
+  "env": "#8fb4dc"
+ },
+ {
+  "key": "canefield",
+  "src": "cuba1",
+  "country": "Cuba",
+  "map": "Cuba",
+  "at": [
+   -79,
+   21.9
+  ],
+  "near": 2.6,
+  "name": "Sugar cane harvest",
+  "year": "c. 1900",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "credit": "[Detroit Photographic Company (1001).jpg](https://commons.wikimedia.org/wiki/File:Detroit_Photographic_Company_%281001%29.jpg) (Public domain)",
+  "crop": [
+   0.02,
+   0.02,
+   0.975,
+   0.95
+  ],
+  "focus": 0.8,
+  "env": "#f0b06a"
+ },
+ {
+  "key": "copenhagen",
+  "src": "denmark",
+  "country": "Denmark",
+  "map": "Denmark",
+  "at": [
+   9.4,
+   56
+  ],
+  "near": 3.8,
+  "name": "Royal Theatre, Copenhagen",
+  "year": "c. 1897",
+  "word": "Postkort",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "credit": "[Flickr - …trialsanderrors - Royal Theatre, Copenhagen, Denmark, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Royal_Theatre%2C_Copenhagen%2C_Denmark%2C_ca._1897.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
+  "env": "#d8a0a0"
+ },
+ {
+  "key": "dunnottar",
+  "src": "uk2",
+  "country": "United Kingdom",
+  "map": "United Kingdom",
+  "at": [
+   -2.5,
+   54.5
+  ],
+  "near": 2.8,
+  "name": "Dunnottar Castle, Scotland",
+  "year": "1890s",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[Dunottar Castle, Stonehaven, Scotland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Dunottar_Castle%2C_Stonehaven%2C_Scotland%2C_1890s.jpg) (Public domain)",
+  "env": "#6d7fa3"
+ },
+ {
+  "key": "sansebastian",
+  "src": "spain1",
+  "country": "Spain",
+  "map": "Spain",
+  "at": [
+   -3.8,
+   40.2
+  ],
+  "near": 2.8,
+  "name": "The harbour, San Sebastián",
+  "year": "1890s",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "credit": "[Flickr - …trialsanderrors - The harbor, San Sebastián, Basque Country, Spain, ca. 1898.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_The_harbor%2C_San_Sebasti%C3%A1n%2C_Basque_Country%2C_Spain%2C_ca._1898.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
+  "env": "#f2a58c"
+ },
+ {
+  "key": "cairns",
+  "src": "australia3",
+  "country": "Australia",
+  "map": "Australia",
+  "at": [
+   134,
+   -25
+  ],
+  "near": 1.4,
+  "name": "Trinity Inlet, Cairns",
+  "year": "c. 1910",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "credit": "[StateLibQld 1 191919 Trinity Inlet, Cairns Harbour, ca. 1910.jpg](https://commons.wikimedia.org/wiki/File:StateLibQld_1_191919_Trinity_Inlet%2C_Cairns_Harbour%2C_ca._1910.jpg) (Public domain)",
+  "env": "#5aa39a"
+ },
+ {
+  "key": "madeira",
+  "src": "portugal1",
+  "country": "Portugal",
+  "map": "Portugal",
+  "at": [
+   -8.2,
+   39.6
+  ],
+  "near": 3.2,
+  "name": "Washing day, Madeira",
+  "year": "c. 1900",
+  "word": "Bilhete postal",
+  "type": "di",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[Lavadeiras da Madeira.jpg](https://commons.wikimedia.org/wiki/File:Lavadeiras_da_Madeira.jpg) (Public domain)",
+  "env": "#a8c98f"
+ },
+ {
+  "key": "manapouri",
+  "src": "nz1",
+  "country": "New Zealand",
+  "map": "New Zealand",
+  "at": [
+   172,
+   -42
+  ],
+  "near": 2.2,
+  "name": "Lake Manapouri",
+  "year": "1900s",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "credit": "[White, Benoni fl 1900s -Lake Manawapouri, New Zealand. Benoni White del. A D Willis, lithographer, Wanganui, N.Z. (1902). (21019080613).jpg](https://commons.wikimedia.org/wiki/File:White%2C_Benoni_fl_1900s_-Lake_Manawapouri%2C_New_Zealand._Benoni_White_del._A_D_Willis%2C_lithographer%2C_Wanganui%2C_N.Z._%281902%29._%2821019080613%29.jpg) (No restrictions)",
+  "crop": [
+   0.03,
+   0.045,
+   0.9,
+   0.77
+  ],
+  "env": "#8f86b5"
+ },
+ {
+  "key": "visegrad",
+  "src": "hungary1",
+  "country": "Hungary",
+  "map": "Hungary",
+  "at": [
+   19.3,
+   47.1
+  ],
+  "near": 3.8,
+  "name": "Visegrád on the Danube",
+  "year": "1900",
+  "word": "Levelezőlap",
+  "type": "tk",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "credit": "[Visegrad 1900.jpg](https://commons.wikimedia.org/wiki/File:Visegrad_1900.jpg) (Public domain)",
+  "env": "#d9b27c"
  }
 ]
