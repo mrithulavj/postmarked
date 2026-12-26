@@ -172,5 +172,6 @@ details{font-size:16px;text-align:left}summary{cursor:pointer;padding:10px 0;wid
 
 .maker a{color:var(--rose);text-underline-offset:4px;display:inline-block;padding:10px 0}.home .maker{margin-top:8px}
 
-body:not(:has(.home))::after{height:clamp(200px,20vw,330px)}
+/* the map is for the home page only */
+body:not(:has(.home))::after{display:none}
 .tools .strip button{background:#fbf8ec}.tools .strip [aria-pressed=true]{background:#dfe5c9}
