@@ -137,5 +137,8 @@ These pictures come from Wikimedia Commons and the Library of Congress, under th
 | North Macedonia | The Konak, Monastir (now Bitola) | [The Konak, Monastir - Serbia](https://www.loc.gov/pictures/item/2014703187/) (Library of Congress, no known restrictions) |
 | Panama | The cathedral tower, Old Panama | [Ruins of the Tower and Cathedral of St. Anastasius, Old Panama](https://www.loc.gov/pictures/item/2025714645/) (Library of Congress, no known restrictions) |
 | Samoa | A village near Apia | [Remote among the waves of the Pacific - native village near Apia, Samoa](https://www.loc.gov/pictures/item/2021642090/) (Library of Congress, no known restrictions) |
+| Afghanistan | The Bala Hissar and city of Kabul | [The Balla Hissar and city of Caubul from the upper part of the citadel](https://www.loc.gov/pictures/item/95509498/) (Library of Congress, no known restrictions) |
+| Barbados | Bridgetown in 1695 | [A prospect of Bridge Town in Barbados 1695 by Samuel Copen](https://www.loc.gov/pictures/item/99472674/) (Library of Congress, no known restrictions) |
+| Slovenia | Lake Bled | [Veldes, general view, Carniola, Austro-Hungary](https://www.loc.gov/pictures/item/2002710717/) (Library of Congress, no known restrictions) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).

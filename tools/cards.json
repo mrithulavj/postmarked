@@ -2872,5 +2872,65 @@
   "paper": "#efe9d8",
   "env": "#3d7a80",
   "credit": "[Remote among the waves of the Pacific - native village near Apia, Samoa](https://www.loc.gov/pictures/item/2021642090/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "kabul",
+  "country": "Afghanistan",
+  "region": "Asia",
+  "map": "Afghanistan",
+  "at": [
+   66,
+   33.8
+  ],
+  "near": 2.1,
+  "name": "The Bala Hissar and city of Kabul",
+  "year": "1842",
+  "word": "پوست کارت",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "env": "#a8c98f",
+  "credit": "[The Balla Hissar and city of Caubul from the upper part of the citadel](https://www.loc.gov/pictures/item/95509498/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "bridgetown",
+  "country": "Barbados",
+  "region": "Americas",
+  "map": "Barbados",
+  "at": [
+   -59.55,
+   13.18
+  ],
+  "near": 5,
+  "name": "Bridgetown in 1695",
+  "year": "1695",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "env": "#3f6b45",
+  "credit": "[A prospect of Bridge Town in Barbados 1695 by Samuel Copen](https://www.loc.gov/pictures/item/99472674/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "bled",
+  "country": "Slovenia",
+  "region": "Europe",
+  "map": "Slovenia",
+  "at": [
+   14.9,
+   46.1
+  ],
+  "near": 4.5,
+  "name": "Lake Bled",
+  "year": "c. 1890",
+  "word": "Dopisnica",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "env": "#e6c27a",
+  "credit": "[Veldes, general view, Carniola, Austro-Hungary](https://www.loc.gov/pictures/item/2002710717/) (Library of Congress, no known restrictions)"
  }
 ]
