@@ -93,12 +93,18 @@ const press = v => `aria-pressed="${!!v}"`;
 const screens = {
   home() {
     app.className = 'home';
+    app.innerHTML = `<div class="env open" style="${vars({ ...d, letter: 'lily' })}">${envBody('lily', ['lace', 'sakura', 'lily'].map((l, i) => `<img class="fan ${'abc'[i]}" style="z-index:1" src="img/${l}.jpg" alt="">`).join(''))}</div>
+      <h1 class="big">Digiletter</h1><p class="by">handwritten letters<br>from anywhere in the world</p>
+      <div class="row"><button class="btn k" data-go="choose">Write a letter</button></div>`;
+    $('.flap').classList.add('low');
+  },
+  choose() {
+    app.className = 'choose';
     const L = LETTERS[d.letter];
-    app.innerHTML = `<div class="pane"><button class="logo" data-go="home">Digiletter</button>
-        <h1>Spin the world, pick a card, write a letter</h1>
-        <div id="card" aria-live="polite"></div></div>
+    app.innerHTML = `${logo}<h2>Spin the globe, pick a letter</h2>
       <div class="globe"><canvas id="globe" aria-label="Globe. Drag to turn it and tap a country, or use the list of countries below."></canvas>
         <div class="zoom"><button data-zoom="1.35" aria-label="Zoom in">+</button><button data-zoom=".74" aria-label="Zoom out">&minus;</button></div></div>
+      <div id="card" aria-live="polite"></div>
       <nav aria-label="Countries"><h2>${NAMES.length} countries, ${Object.keys(LETTERS).length} letters</h2><div class="strip">
         <button data-lucky class="lucky">Surprise me</button>${NAMES.map(n => `<button data-country="${esc(n)}">${esc(n)}</button>`).join('')}</div>
         <details><summary>Picture credits</summary><ul>${Object.values(LETTERS).filter(x => x.credit).map(x => { const [, t, u, l] = x.credit.match(/^\[(.+)\]\((\S+)\) \((.+)\)$/); return `<li>${esc(x.name)}: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>, ${esc(l)}</li>`; }).join('')}</ul></details></nav>`;
@@ -106,14 +112,14 @@ const screens = {
     Globe.mount($('#globe'), L);
   },
   write() {
-    app.className = 'write';
+    app.className = '';
     const order = [OWN, ...STAMPS.keys()].filter((x, i, a) => a.indexOf(x) === i);
-    app.innerHTML = `<div class="tools"><button class="logo" data-go="home">Digiletter</button><h2>A letter from ${esc(LETTERS[d.letter].country)}</h2>
+    app.innerHTML = `${logo}<h2 class="top">A letter from ${esc(LETTERS[d.letter].country)}</h2><div class="write"><div class="tools">
       <div><p class="lab">Handwriting</p><div class="strip">${FONTS.map(([n, s], i) => `<button data-set="font" data-v="${i}" ${press(i === d.font)} aria-label="${n}" style="font:400 ${Math.round(s * .88)}px/1.2 '${n}',cursive">${esc(d.to || 'Dearest')}</button>`).join('')}</div></div>
       <div><p class="lab">Ink</p><div class="strip">${INKS.map(([n, c], i) => `<button class="ink" data-set="ink" data-v="${i}" ${press(i === d.ink)} aria-label="${n}"><i style="background:${c}"></i></button>`).join('')}</div></div>
       <div><p class="lab">Stamp</p><div class="strip">${order.map(i => `<button class="st" data-set="stamp" data-v="${i}" ${press(i === d.stamp)} aria-label="${STAMPS[i][1]}">${stamp(i, d.letter)}</button>`).join('')}</div></div></div>
       <div class="desk">${letterHTML(d, true)}<p class="count"></p>
-      <div class="row"><button class="btn" data-go="home">Change card</button><button class="btn k" data-seal>Seal the letter</button></div></div>`;
+      <div class="row"><button class="btn" data-go="choose">Change card</button><button class="btn k" data-seal>Seal the letter</button></div></div></div>`;
     grow();
   },
   async send() {
@@ -177,7 +183,7 @@ async function unfold(l, mine) {
   const el = $('.letter'); el.classList.add('shut', 'arrive');
   $('[data-again]').onclick = () => { scrollTo(0, 0); openLetter(l, mine); };
   const r = $('[data-reply]');
-  if (r) r.onclick = () => { d = clean({ ...fresh(), letter: l.letter, to: l.from, from: l.to }); save(); go('home'); };
+  if (r) r.onclick = () => { d = clean({ ...fresh(), letter: l.letter, to: l.from, from: l.to }); save(); go('choose'); };
   await wait(1100); el.classList.add('opening'); el.classList.remove('shut');
   await wait(1500); $('.after')?.classList.remove('w');
 }
@@ -190,7 +196,7 @@ async function route() {
   scrollTo(0, 0); $('#say').classList.remove('on');
   if (/^[zp]-/.test(h)) {
     try { openLetter(await unpack(h)); }
-    catch { app.className = 'read'; app.innerHTML = `<h1>Lost in the post</h1><p class="sub">The link seems to have been cut short, so the letter can't be opened. Ask for it to be sent again.</p><button class="btn k" data-go="home">Write a letter</button>`; }
+    catch { app.className = 'read'; app.innerHTML = `<h1>Lost in the post</h1><p class="sub">The link seems to have been cut short, so the letter can't be opened. Ask for it to be sent again.</p><button class="btn k" data-go="choose">Write a letter</button>`; }
   } else (Object.hasOwn(screens, h) ? screens[h] : screens.home)();
 }
 let timer;
@@ -201,8 +207,8 @@ document.addEventListener('click', async e => {
   const s = b.dataset;
   if (s.go) go(s.go);
   else if (s.letter) pick(s.letter);
-  else if (s.country) { pick(COUNTRIES[s.country][0]); if (innerWidth < 860) scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' }); }
-  else if ('lucky' in s) { const o = Object.keys(LETTERS).filter(k => LETTERS[k].country !== LETTERS[d.letter].country); pick(o[Math.random() * o.length | 0]); if (innerWidth < 860) scrollTo(0, 0); }
+  else if (s.country) { pick(COUNTRIES[s.country][0]); if (innerWidth < 900) scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' }); }
+  else if ('lucky' in s) { const o = Object.keys(LETTERS).filter(k => LETTERS[k].country !== LETTERS[d.letter].country); pick(o[Math.random() * o.length | 0]); if (innerWidth < 900) scrollTo(0, 0); }
   else if (s.zoom) Globe.zoom(+s.zoom);
   else if ('write' in s) go('write');
   else if (s.set) {
@@ -216,7 +222,7 @@ document.addEventListener('click', async e => {
     catch { $('#link').select(); say('Press and hold the link to copy it'); }
   }
   else if ('peek' in s) { scrollTo(0, 0); openLetter(d, true); }
-  else if ('new' in s) { d = { ...fresh(), letter: d.letter }; save(); go('home'); }
+  else if ('new' in s) { d = { ...fresh(), letter: d.letter }; save(); go('choose'); }
 });
 document.addEventListener('input', e => { const k = e.target.dataset.k; if (k) { d[k] = e.target.value; save(); if (k === 'msg') grow(); } });
 addEventListener('resize', grow);
