@@ -5,8 +5,8 @@ html{background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 var(--ui);overflow-x:clip}
 /* the top of an atlas page: a degree scale, then a map fading into the paper */
 body{position:relative;isolation:isolate}
-body::before{content:'';display:block;height:9px;border-block:1px solid #5b5743;background:repeating-linear-gradient(90deg,#5b5743 0 30px,#fbf7e8 30px 60px)}
-body::after{content:'';position:absolute;z-index:-1;inset:9px 0 auto;height:clamp(210px,20vw,330px);background:url(img/atlas.svg) 52% 30%/max(100%,1100px) auto no-repeat;opacity:.75;-webkit-mask:linear-gradient(#000 25%,#0000);mask:linear-gradient(#000 25%,#0000);pointer-events:none}
+body::before{content:'';display:block;height:9px;border-block:1px solid #6d6248;background:linear-gradient(#f8f4e6,#f8f4e6) 0 100%/100% 2px no-repeat,linear-gradient(#6d6248,#6d6248) 0 5px/100% 1px no-repeat,repeating-linear-gradient(90deg,#6d6248 0 24px,#fbf7e8 24px 48px)}
+body::after{content:'';position:absolute;z-index:-1;inset:9px 0 auto;height:clamp(300px,32vw,620px);background:radial-gradient(ellipse 330px 120px at 50% 90px,#f8f4e6d9,#f8f4e600),url(img/atlas.jpg) 50% 0/max(100%,1150px) auto no-repeat;-webkit-mask:linear-gradient(#000 30%,#0000);mask:linear-gradient(#000 30%,#0000);pointer-events:none}
 main{min-height:calc(100vh - 9px);min-height:calc(100svh - 9px);display:flex;flex-direction:column;align-items:center;padding:28px 16px 56px;text-align:center}
 img{max-width:100%;display:block}
 h1,h2,p{margin:0}
@@ -171,3 +171,6 @@ details{font-size:16px;text-align:left}summary{cursor:pointer;padding:10px 0;wid
 @media(prefers-reduced-motion:reduce){*,*::before{transition:none!important;animation:none!important}}
 
 .maker a{color:var(--rose);text-underline-offset:4px;display:inline-block;padding:10px 0}.home .maker{margin-top:8px}
+
+body:not(:has(.home))::after{height:clamp(200px,20vw,330px)}
+.tools .strip button{background:#fbf8ec}.tools .strip [aria-pressed=true]{background:#dfe5c9}
