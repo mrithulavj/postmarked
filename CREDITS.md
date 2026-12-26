@@ -65,5 +65,28 @@ These pictures come from Wikimedia Commons and the Library of Congress, under th
 | Greenland | Homes at Prøven, 1881 | [Natives and hut at Proven, Greenland, July, 1881](https://www.loc.gov/pictures/item/2009634182/) (Library of Congress, no known restrictions) |
 | Albania | A shepherd on the Shkodër road | [On the road between old Scutari and Scutari proper. A shepherd bringing his sheep home. He wears the white wool Albanian](https://www.loc.gov/pictures/item/2017678699/) (Library of Congress, no known restrictions) |
 | Puerto Rico | El Morro, San Juan | [Morro, San Juan, Puerto Rico, EL](https://www.loc.gov/pictures/item/2016798806/) (Library of Congress, no known restrictions) |
+| Bosnia and Herzegovina | The old bridge, Mostar | [Mostar, with old Narenta Bridge, Herzegowina, Austro-Hungary](https://www.loc.gov/pictures/item/2002710851/) (Library of Congress, no known restrictions) |
+| Bulgaria | The market hall, Sofia | [Sofia - Markthalle (i. Hintergrunde d. Synagoge)](https://www.loc.gov/pictures/item/2025703351/) (Library of Congress, no known restrictions) |
+| Colombia | The old fort, Cartagena | [Colombia - Cartagena. Ancient Spanish fort at entrance to harbor](https://www.loc.gov/pictures/item/2012647039/) (Library of Congress, no known restrictions) |
+| Croatia | Plitvice Lakes | [Pletvicerseen (i.e., Plitvice Lake), Ermitensee, Croatia, Austro-Hungary](https://www.loc.gov/pictures/item/2002710744/) (Library of Congress, no known restrictions) |
+| Ecuador | La Merced, Quito | [The Merced Church. Quito, Ecuador](https://www.loc.gov/pictures/item/2025703716/) (Library of Congress, no known restrictions) |
+| Kosovo | A craftsman in his shop, Prizren | [The master workman. Sitting cross-legged in his tiny shop in one of the queer streets of Prizren, this Turkish artisan w](https://www.loc.gov/pictures/item/2017677460/) (Library of Congress, no known restrictions) |
+| Lithuania | Village life | [Peasants in village, Lithuania](https://www.loc.gov/pictures/item/96510342/) (Library of Congress, no known restrictions) |
+| Luxembourg | The old town, Luxembourg | [The town, Luxembourg](https://www.loc.gov/pictures/item/2001699407/) (Library of Congress, no known restrictions) |
+| Monaco | Monte Carlo from Fort Antoine | [Monte Carlo, from Fort Antoine, Monaco (Riviera)](https://www.loc.gov/pictures/item/2002715106/) (Library of Congress, no known restrictions) |
+| Montenegro | Cetinje | [From the east, Cetinje, Montenegro](https://www.loc.gov/pictures/item/2001699409/) (Library of Congress, no known restrictions) |
+| Poland | The Royal Castle, Warsaw | [The Late Royal Castle, Warsaw, Russia (i.e. Warsaw, Poland)](https://www.loc.gov/pictures/item/2001697530/) (Library of Congress, no known restrictions) |
+| Serbia | An ox cart in Belgrade | [Rapid transit in Belgrade, Serbia](https://www.loc.gov/pictures/item/96521182/) (Library of Congress, no known restrictions) |
+| Andorra | Ordino | [Andorra. Ordino](https://www.loc.gov/pictures/item/2025702819/) (Library of Congress, no known restrictions) |
+| Azerbaijan | The Summer Centre, Baku | [The Summer Centre for Public Gatherings, Baku, Azerbaijan](https://www.loc.gov/pictures/item/2018679932/) (Library of Congress, no known restrictions) |
+| Cyprus | St Hilarion Castle, Kyrenia | [Cyprus. Kyoenia. St. Hilarion Castle from first line of fortification](https://www.loc.gov/pictures/item/2019712647/) (Library of Congress, no known restrictions) |
+| Georgia | The old town and fortress, Tbilisi | [Town and fortress, Tiflis, Russia, (Tbilisi, Georgia)](https://www.loc.gov/pictures/item/2001697511/) (Library of Congress, no known restrictions) |
+| Israel | Boatmen of Jaffa | [Barque et Bateliers de Jaffa](https://www.loc.gov/pictures/item/2017650150/) (Library of Congress, no known restrictions) |
+| Jordan | The south theatre, Jerash | [Ruins of Jerash (Gerasa). Jerash, south theatre and forum. Showing the entire forum from the theatre. Village in backgro](https://www.loc.gov/pictures/item/2019693467/) (Library of Congress, no known restrictions) |
+| Lebanon | The temples of Baalbek | [View of the two temples, Baalbek, Holy Land, (i.e., Ba'labakk, Lebanon)](https://www.loc.gov/pictures/item/2002724956/) (Library of Congress, no known restrictions) |
+| Palestine | Bethlehem | [Bethlehem: within the walls](https://www.loc.gov/pictures/item/2025714508/) (Library of Congress, no known restrictions) |
+| Russia | St Basil's Cathedral, Moscow | [St. Basil Cathedral, Moscow, Russia](https://www.loc.gov/pictures/item/90713169/) (Library of Congress, no known restrictions) |
+| San Marino | The third tower, San Marino | [Repubblica di S. Marino - Terza Torre vista dalla Seconda Penna](https://www.loc.gov/pictures/item/2025715229/) (Library of Congress, no known restrictions) |
+| Syria | The Minaret of the Bride, Damascus | [General view and Minaret of the Bride, Damascus, Holy Land, (i.e. Syria)](https://www.loc.gov/pictures/item/2002724978/) (Library of Congress, no known restrictions) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).

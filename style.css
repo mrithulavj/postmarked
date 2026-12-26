@@ -181,3 +181,5 @@ body:not(:has(.home))::after{display:none}
 .tabs button{font-style:italic;color:var(--leaf)}
 .won{color:#8a5f0c;font-style:italic}
 #names{min-height:44px}
+.mini .head{white-space:nowrap}
+@media(max-width:899px){.mini .head b{font-size:14px}}

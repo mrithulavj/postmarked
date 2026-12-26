@@ -1428,5 +1428,465 @@
   "paper": "#efe9d8",
   "env": "#3d7a80",
   "credit": "[Morro, San Juan, Puerto Rico, EL](https://www.loc.gov/pictures/item/2016798806/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "mostar",
+  "country": "Bosnia and Herzegovina",
+  "region": "Europe",
+  "map": "Bosnia and Herz.",
+  "at": [
+   17.8,
+   44.2
+  ],
+  "near": 4.5,
+  "name": "The old bridge, Mostar",
+  "year": "c. 1890",
+  "word": "Dopisnica",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "env": "#a8c98f",
+  "credit": "[Mostar, with old Narenta Bridge, Herzegowina, Austro-Hungary](https://www.loc.gov/pictures/item/2002710851/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "sofia",
+  "country": "Bulgaria",
+  "region": "Europe",
+  "map": "Bulgaria",
+  "at": [
+   25.2,
+   42.8
+  ],
+  "near": 3.7,
+  "name": "The market hall, Sofia",
+  "year": "c. 1890",
+  "word": "Пощенска карта",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "env": "#3f6b45",
+  "credit": "[Sofia - Markthalle (i. Hintergrunde d. Synagoge)](https://www.loc.gov/pictures/item/2025703351/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "cartagena",
+  "country": "Colombia",
+  "region": "Americas",
+  "map": "Colombia",
+  "at": [
+   -73.1,
+   3.9
+  ],
+  "near": 1.8,
+  "name": "The old fort, Cartagena",
+  "year": "1915",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "env": "#e6c27a",
+  "credit": "[Colombia - Cartagena. Ancient Spanish fort at entrance to harbor](https://www.loc.gov/pictures/item/2012647039/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "plitvice",
+  "country": "Croatia",
+  "region": "Europe",
+  "map": "Croatia",
+  "at": [
+   16.6,
+   45
+  ],
+  "near": 4.4,
+  "name": "Plitvice Lakes",
+  "year": "c. 1890",
+  "word": "Dopisnica",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "env": "#31577f",
+  "credit": "[Pletvicerseen (i.e., Plitvice Lake), Ermitensee, Croatia, Austro-Hungary](https://www.loc.gov/pictures/item/2002710744/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "quito",
+  "country": "Ecuador",
+  "region": "Americas",
+  "map": "Ecuador",
+  "at": [
+   -78.4,
+   -1.5
+  ],
+  "near": 2.8,
+  "name": "La Merced, Quito",
+  "year": "c. 1935",
+  "word": "Tarjeta postal",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "env": "#9dc0df",
+  "credit": "[The Merced Church. Quito, Ecuador](https://www.loc.gov/pictures/item/2025703716/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "prizren",
+  "country": "Kosovo",
+  "region": "Europe",
+  "map": "Kosovo",
+  "at": [
+   20.9,
+   42.6
+  ],
+  "near": 4.5,
+  "name": "A craftsman in his shop, Prizren",
+  "year": "1920",
+  "word": "Kartolinë postare",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "env": "#27506b",
+  "credit": "[The master workman. Sitting cross-legged in his tiny shop in one of the queer streets of Prizren, this Turkish artisan w](https://www.loc.gov/pictures/item/2017677460/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "lithuania",
+  "country": "Lithuania",
+  "region": "Europe",
+  "map": "Lithuania",
+  "at": [
+   23.9,
+   55.3
+  ],
+  "near": 4.3,
+  "name": "Village life",
+  "year": "c. 1900",
+  "word": "Atvirukas",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "env": "#b9c7dc",
+  "credit": "[Peasants in village, Lithuania](https://www.loc.gov/pictures/item/96510342/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "luxembourg",
+  "country": "Luxembourg",
+  "region": "Europe",
+  "map": "Luxembourg",
+  "at": [
+   6,
+   49.8
+  ],
+  "near": 4.5,
+  "name": "The old town, Luxembourg",
+  "year": "c. 1890",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "env": "#8f86b5",
+  "credit": "[The town, Luxembourg](https://www.loc.gov/pictures/item/2001699407/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "monaco",
+  "country": "Monaco",
+  "region": "Europe",
+  "map": "Monaco",
+  "at": [
+   7.42,
+   43.74
+  ],
+  "near": 5,
+  "name": "Monte Carlo from Fort Antoine",
+  "year": "c. 1890",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "env": "#b9a6cf",
+  "credit": "[Monte Carlo, from Fort Antoine, Monaco (Riviera)](https://www.loc.gov/pictures/item/2002715106/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "cetinje",
+  "country": "Montenegro",
+  "region": "Europe",
+  "map": "Montenegro",
+  "at": [
+   19.3,
+   42.8
+  ],
+  "near": 4.5,
+  "name": "Cetinje",
+  "year": "c. 1890",
+  "word": "Дописна карта",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "env": "#7fb9bd",
+  "credit": "[From the east, Cetinje, Montenegro](https://www.loc.gov/pictures/item/2001699409/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "warsaw",
+  "country": "Poland",
+  "region": "Europe",
+  "map": "Poland",
+  "at": [
+   19.3,
+   52.1
+  ],
+  "near": 2.7,
+  "name": "The Royal Castle, Warsaw",
+  "year": "c. 1890",
+  "word": "Karta pocztowa",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "env": "#8cc0b0",
+  "credit": "[The Late Royal Castle, Warsaw, Russia (i.e. Warsaw, Poland)](https://www.loc.gov/pictures/item/2001697530/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "belgrade",
+  "country": "Serbia",
+  "region": "Europe",
+  "map": "Serbia",
+  "at": [
+   20.8,
+   44.2
+  ],
+  "near": 4.1,
+  "name": "An ox cart in Belgrade",
+  "year": "1918",
+  "word": "Дописна карта",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "env": "#e8a998",
+  "credit": "[Rapid transit in Belgrade, Serbia](https://www.loc.gov/pictures/item/96521182/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "ordino",
+  "country": "Andorra",
+  "region": "Europe",
+  "map": "Andorra",
+  "at": [
+   1.55,
+   42.54
+  ],
+  "near": 5,
+  "name": "Ordino",
+  "year": "1952",
+  "word": "Targeta postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "env": "#a9c4d6",
+  "credit": "[Andorra. Ordino](https://www.loc.gov/pictures/item/2025702819/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "baku",
+  "country": "Azerbaijan",
+  "region": "Asia",
+  "map": "Azerbaijan",
+  "at": [
+   47.7,
+   40.3
+  ],
+  "near": 3.9,
+  "name": "The Summer Centre, Baku",
+  "year": "c. 1912",
+  "word": "Poçt kartı",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "env": "#8fb4dc",
+  "credit": "[The Summer Centre for Public Gatherings, Baku, Azerbaijan](https://www.loc.gov/pictures/item/2018679932/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "sthilarion",
+  "country": "Cyprus",
+  "region": "Asia",
+  "map": "Cyprus",
+  "at": [
+   33,
+   34.9
+  ],
+  "near": 4.5,
+  "name": "St Hilarion Castle, Kyrenia",
+  "year": "1945",
+  "word": "Καρτ ποστάλ",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "env": "#86a86a",
+  "credit": "[Cyprus. Kyoenia. St. Hilarion Castle from first line of fortification](https://www.loc.gov/pictures/item/2019712647/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "tiflis",
+  "country": "Georgia",
+  "region": "Asia",
+  "map": "Georgia",
+  "at": [
+   43.5,
+   42.2
+  ],
+  "near": 4.2,
+  "name": "The old town and fortress, Tbilisi",
+  "year": "c. 1890",
+  "word": "საფოსტო ბარათი",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "env": "#e3b7bd",
+  "credit": "[Town and fortress, Tiflis, Russia, (Tbilisi, Georgia)](https://www.loc.gov/pictures/item/2001697511/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "jaffa",
+  "country": "Israel",
+  "region": "Asia",
+  "map": "Israel",
+  "at": [
+   35,
+   31.5
+  ],
+  "near": 4.5,
+  "name": "Boatmen of Jaffa",
+  "year": "c. 1890",
+  "word": "גלויה",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "env": "#ee9f6e",
+  "credit": "[Barque et Bateliers de Jaffa](https://www.loc.gov/pictures/item/2017650150/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "jerash",
+  "country": "Jordan",
+  "region": "Asia",
+  "map": "Jordan",
+  "at": [
+   36.8,
+   31.2
+  ],
+  "near": 3.9,
+  "name": "The south theatre, Jerash",
+  "year": "c. 1920",
+  "word": "بطاقة بريدية",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "env": "#6d7fa3",
+  "credit": "[Ruins of Jerash (Gerasa). Jerash, south theatre and forum. Showing the entire forum from the theatre. Village in backgro](https://www.loc.gov/pictures/item/2019693467/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "baalbek",
+  "country": "Lebanon",
+  "region": "Asia",
+  "map": "Lebanon",
+  "at": [
+   35.9,
+   33.9
+  ],
+  "near": 4.5,
+  "name": "The temples of Baalbek",
+  "year": "c. 1890",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "env": "#5b7f86",
+  "credit": "[View of the two temples, Baalbek, Holy Land, (i.e., Ba'labakk, Lebanon)](https://www.loc.gov/pictures/item/2002724956/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "bethlehem",
+  "country": "Palestine",
+  "region": "Asia",
+  "map": "Palestine",
+  "at": [
+   35.3,
+   31.9
+  ],
+  "near": 4.5,
+  "name": "Bethlehem",
+  "year": "c. 1910",
+  "word": "بطاقة بريدية",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "env": "#d98a7c",
+  "credit": "[Bethlehem: within the walls](https://www.loc.gov/pictures/item/2025714508/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "stbasil",
+  "country": "Russia",
+  "region": "Europe",
+  "map": "Russia",
+  "at": [
+   95.7,
+   65.9
+  ],
+  "near": 1.4,
+  "name": "St Basil's Cathedral, Moscow",
+  "year": "c. 1890",
+  "word": "Почтовая карточка",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "env": "#f0b06a",
+  "credit": "[St. Basil Cathedral, Moscow, Russia](https://www.loc.gov/pictures/item/90713169/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "sanmarino",
+  "country": "San Marino",
+  "region": "Europe",
+  "map": "San Marino",
+  "at": [
+   12.45,
+   43.94
+  ],
+  "near": 5,
+  "name": "The third tower, San Marino",
+  "year": "c. 1890",
+  "word": "Cartolina postale",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "env": "#d9b27c",
+  "credit": "[Repubblica di S. Marino - Terza Torre vista dalla Seconda Penna](https://www.loc.gov/pictures/item/2025715229/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "damascus",
+  "country": "Syria",
+  "region": "Asia",
+  "map": "Syria",
+  "at": [
+   38.5,
+   35
+  ],
+  "near": 3.1,
+  "name": "The Minaret of the Bride, Damascus",
+  "year": "c. 1890",
+  "word": "بطاقة بريدية",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "env": "#e9b567",
+  "credit": "[General view and Minaret of the Bride, Damascus, Holy Land, (i.e. Syria)](https://www.loc.gov/pictures/item/2002724978/) (Library of Congress, no known restrictions)"
  }
 ]
