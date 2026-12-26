@@ -147,5 +147,10 @@ These pictures come from Wikimedia Commons and the Library of Congress, under th
 | Indonesia | Watering the street, Batavia (now Jakarta) | [Batavia - man watering the street with large watering cans hanging from shoulders](https://www.loc.gov/pictures/item/2004707814/) (Library of Congress, no known restrictions) |
 | Nigeria | The people of Benin City | [Benin. cum priviligio. Africa](https://www.loc.gov/pictures/item/2022651745/) (Library of Congress, no known restrictions) |
 | Kyrgyzstan | Waiting for the eclipse, Tian Shan, 1907 | [Nabli︠u︡denīe solnechnago zatmi︠e︡nīi︠a︡ 1/I 1907 g. bliz st. Cherni︠a︡evo v gorakh Ti︠a︡nʹ-Shani︠a︡ nad Sali︠u︡ktinskim](https://www.loc.gov/pictures/item/2018680267/) (Library of Congress, no known restrictions) |
+| Tajikistan | The mausoleum of Sheikh Maslakhatdin, Khujand | [Syr-dar'inskaia oblast'. Mavzolei sviatago Sheikh-Maslakhatdina v g. Khodzhendie](https://www.loc.gov/pictures/item/94504698/) (Library of Congress, no known restrictions) |
+| Palau | The landing place, Palau | [View of the causeway or landing place, at Pelew](https://www.loc.gov/pictures/item/2002714868/) (Library of Congress, no known restrictions) |
+| Zambia | Victoria Falls | [The world's mightiest cataract - Victoria Falls, 360 feet high, in Zambesi River, Rhodesia](https://www.loc.gov/pictures/item/2003689039/) (Library of Congress, no known restrictions) |
+| Madagascar | Three young women of Madagascar | [Girls from Madagascar](https://www.loc.gov/pictures/item/92520739/) (Library of Congress, no known restrictions) |
+| Mauritius | Washing day by the river | [Hindoo custumes sic, Mauritius](https://www.loc.gov/pictures/item/2014649020/) (Library of Congress, no known restrictions) |
 
 The globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).

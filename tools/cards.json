@@ -3066,11 +3066,111 @@
   "name": "Waiting for the eclipse, Tian Shan, 1907",
   "year": "1907",
   "word": "Почта карточкасы",
-  "type": "pc",
+  "type": "tk",
   "print": "#2f6f73",
   "wax": "#b5667c",
   "paper": "#f3e8d8",
   "env": "#7fb9bd",
   "credit": "[Nabli︠u︡denīe solnechnago zatmi︠e︡nīi︠a︡ 1/I 1907 g. bliz st. Cherni︠a︡evo v gorakh Ti︠a︡nʹ-Shani︠a︡ nad Sali︠u︡ktinskim](https://www.loc.gov/pictures/item/2018680267/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "khujand",
+  "country": "Tajikistan",
+  "region": "Asia",
+  "map": "Tajikistan",
+  "at": [
+   71,
+   38.6
+  ],
+  "near": 3.4,
+  "name": "The mausoleum of Sheikh Maslakhatdin, Khujand",
+  "year": "c. 1865",
+  "word": "Корти почтӣ",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "env": "#8cc0b0",
+  "credit": "[Syr-dar'inskaia oblast'. Mavzolei sviatago Sheikh-Maslakhatdina v g. Khodzhendie](https://www.loc.gov/pictures/item/94504698/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "palau",
+  "country": "Palau",
+  "region": "Oceania",
+  "map": "Palau",
+  "at": [
+   134.58,
+   7.5
+  ],
+  "near": 5,
+  "name": "The landing place, Palau",
+  "year": "1788",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "env": "#e8a998",
+  "credit": "[View of the causeway or landing place, at Pelew](https://www.loc.gov/pictures/item/2002714868/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "victoriafalls",
+  "country": "Zambia",
+  "region": "Africa",
+  "map": "Zambia",
+  "at": [
+   27.8,
+   -13.4
+  ],
+  "near": 2,
+  "name": "Victoria Falls",
+  "year": "1911",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "env": "#a9c4d6",
+  "credit": "[The world's mightiest cataract - Victoria Falls, 360 feet high, in Zambesi River, Rhodesia](https://www.loc.gov/pictures/item/2003689039/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "madagascar",
+  "country": "Madagascar",
+  "region": "Africa",
+  "map": "Madagascar",
+  "at": [
+   46.7,
+   -19.3
+  ],
+  "near": 2.2,
+  "name": "Three young women of Madagascar",
+  "year": "c. 1910",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "env": "#8fb4dc",
+  "credit": "[Girls from Madagascar](https://www.loc.gov/pictures/item/92520739/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "mauritius",
+  "country": "Mauritius",
+  "region": "Africa",
+  "map": "Mauritius",
+  "at": [
+   57.55,
+   -20.28
+  ],
+  "near": 5,
+  "name": "Washing day by the river",
+  "year": "c. 1850",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "env": "#86a86a",
+  "credit": "[Hindoo custumes sic, Mauritius](https://www.loc.gov/pictures/item/2014649020/) (Library of Congress, no known restrictions)"
  }
 ]
