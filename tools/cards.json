@@ -2360,7 +2360,8 @@
   "paper": "#efe9d8",
   "env": "#d98a7c",
   "credit": "[Exterior of the Coliseum, Rome, Italy](https://www.loc.gov/pictures/item/2001700941/) (Library of Congress, no known restrictions)",
-  "wonder": true
+  "wonder": true,
+  "retired": true
  },
  {
   "key": "petra",
@@ -3800,5 +3801,181 @@
   "env": "#ee9f6e",
   "credit": "[Caminho de ferro Trinidade, S. Thomé](https://commons.wikimedia.org/wiki/File:Caminho_de_ferro_Trinidade,_S._Thom%C3%A9.jpg) (Wikimedia Commons, Unknown photographer, public domain)",
   "retired": true
+ },
+ {
+  "key": "inca",
+  "country": "Peru",
+  "region": "Americas",
+  "map": "Peru",
+  "at": [
+   -72.54,
+   -13.16
+  ],
+  "near": 2,
+  "name": "Machu Picchu",
+  "year": "2015",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "credit": "[Machu Picchu, Perú, 2015-07-30, DD 47](https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)",
+  "wonder": true
+ },
+ {
+  "key": "elcastillo",
+  "country": "Mexico",
+  "region": "Americas",
+  "map": "Mexico",
+  "at": [
+   -88.57,
+   20.68
+  ],
+  "near": 2,
+  "name": "El Castillo, Chichén Itzá",
+  "year": "2009",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "credit": "[Chichen Itza 3](https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg) (photograph by Daniel Schwen, CC BY-SA 4.0, cropped and tinted)",
+  "wonder": true
+ },
+ {
+  "key": "aldeir",
+  "country": "Jordan",
+  "region": "Asia",
+  "map": "Jordan",
+  "at": [
+   35.43,
+   30.34
+  ],
+  "near": 2,
+  "name": "The Monastery, Petra",
+  "year": "2013",
+  "word": "بطاقة بريدية",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "credit": "[Al Deir Petra](https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG) (photograph by Azurfrog, CC BY-SA 3.0, cropped and tinted)",
+  "wonder": true
+ },
+ {
+  "key": "jinshanling",
+  "country": "China",
+  "region": "Asia",
+  "map": "China",
+  "at": [
+   117.24,
+   40.68
+  ],
+  "near": 2,
+  "name": "The Great Wall at Jinshanling",
+  "year": "2013",
+  "word": "明信片",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "credit": "[The Great Wall of China at Jinshanling-edit](https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg) (photograph by Severin.stalder, CC BY-SA 3.0, cropped and tinted)",
+  "wonder": true
+ },
+ {
+  "key": "colosseo",
+  "country": "Italy",
+  "region": "Europe",
+  "map": "Italy",
+  "at": [
+   12.49,
+   41.89
+  ],
+  "near": 2,
+  "name": "The Colosseum, Rome",
+  "year": "2007",
+  "word": "Cartolina postale",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "credit": "[Colosseum in Rome, Italy - April 2007](https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome,_Italy_-_April_2007.jpg) (photograph by Diliff, CC BY-SA 2.5, cropped and tinted)",
+  "wonder": true
+ },
+ {
+  "key": "operahouse",
+  "country": "Australia",
+  "region": "Oceania",
+  "map": "Australia",
+  "at": [
+   134,
+   -25
+  ],
+  "near": 1.4,
+  "name": "Sydney Opera House and Harbour Bridge",
+  "year": "2019",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "credit": "[Sydney Opera House and Harbour Bridge Dusk (2) 2019-06-21](https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg) (photograph by Benh LIEU SONG, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "uluru",
+  "country": "Australia",
+  "region": "Oceania",
+  "map": "Australia",
+  "at": [
+   134,
+   -25
+  ],
+  "near": 1.4,
+  "name": "Uluru",
+  "year": "2008",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "credit": "[Uluru, helicopter view, cropped](https://commons.wikimedia.org/wiki/File:Uluru,_helicopter_view,_cropped.jpg) (photograph by Corey Leopold, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "sanpietro",
+  "country": "Vatican City",
+  "region": "Europe",
+  "map": "Vatican City",
+  "at": [
+   12.45,
+   41.9
+  ],
+  "near": 5,
+  "name": "St Peter's Basilica",
+  "year": "2015",
+  "word": "Cartolina postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[Basilica di San Pietro in Vaticano September 2015-1a](https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg) (photograph by Alvesgaspar, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "mosioatunya",
+  "country": "Zambia",
+  "region": "Africa",
+  "map": "Zambia",
+  "at": [
+   27.8,
+   -13.4
+  ],
+  "near": 2,
+  "name": "Victoria Falls",
+  "year": "2018",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "credit": "[Cataratas Victoria, Zambia-Zimbabue, 2018-07-27, DD 07](https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_07.jpg) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
  }
 ]

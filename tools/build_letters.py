@@ -44,12 +44,12 @@ for c in cards:
         d['edge'], d['foot'] = c['year'], c['name']
     if c.get('credit'): d['credit'] = c['credit']
     out[key] = d
-    if c.get('credit'): credits.append(f"| {c['country']} | {c['name']} | {c['credit']} |")
+    if c.get('credit'): credits.append(f"| {c['country']} | {c['name']}{' (retired)' if c.get('retired') else ''} | {c['credit']} |")
 with open(f'{ROOT}/letters.js', 'w', encoding='utf8') as f:
     f.write('// Made by tools/build_letters.py from tools/cards.json. Edit those, then run the script.\nself.POSTMARKED_CARDS = {\n')
     for k, d in out.items(): f.write(f'  {k}: {json.dumps(d, ensure_ascii=False)},\n')
     f.write('};\n')
 with open(f'{ROOT}/CREDITS.md', 'w', encoding='utf8') as f:
-    f.write('# Picture credits\n\nThese pictures come from Wikimedia Commons and the Library of Congress, under the names below.\n\n| Country | Card | Source |\n|---|---|---|\n' + '\n'.join(credits) + '\n\nThe globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).\n')
+    f.write('# Picture credits\n\nThese pictures come from Wikimedia Commons and the Library of Congress, under the names below. Photographs marked CC BY or CC BY-SA were cropped and lightly tinted; the cropped versions are shared under the same licence as the original.\n\n| Country | Card | Source |\n|---|---|---|\n' + '\n'.join(credits) + '\n\nThe globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).\n')
 live = [d for d in out.values() if not d.get('retired')]
 print(len(live), 'letters,', len({d['country'] for d in live}), 'countries,', len(out) - len(live), 'retired')
