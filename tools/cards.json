@@ -3394,5 +3394,205 @@
   "paper": "#f3e8d8",
   "env": "#3f6b45",
   "credit": "[116 cartes postales du Congo français, don 1907 - btv1b77021862 (094 of 114)](https://commons.wikimedia.org/wiki/File:116_cartes_postales_du_Congo_fran%C3%A7ais,_don_1907_-_btv1b77021862_(094_of_114).jpg) (Wikimedia Commons, , public domain)"
+ },
+ {
+  "key": "savannakhet",
+  "country": "Laos",
+  "region": "Asia",
+  "map": "Laos",
+  "at": [
+   103.8,
+   18.4
+  ],
+  "near": 2.9,
+  "name": "A steamboat on the Mekong, Savannakhet",
+  "year": "1927",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "env": "#e6c27a",
+  "credit": "[68 cartes postales du Laos, don 1929 - btv1b53216129c (035 of 138)](https://commons.wikimedia.org/wiki/File:68_cartes_postales_du_Laos,_don_1929_-_btv1b53216129c_(035_of_138).jpg) (Wikimedia Commons, , public domain)"
+ },
+ {
+  "key": "chisinau",
+  "country": "Moldova",
+  "region": "Europe",
+  "map": "Moldova",
+  "at": [
+   28.4,
+   47.2
+  ],
+  "near": 4.5,
+  "name": "The railway station, Chișinău",
+  "year": "1910",
+  "word": "Carte poștală",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "env": "#31577f",
+  "credit": "[Кишинёв. Вокзал. Почтовая открытка](https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D1%88%D0%B8%D0%BD%D1%91%D0%B2._%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB._%D0%9F%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BA%D0%B0.jpg) (Wikimedia Commons, Издатель неизвестен., public domain)"
+ },
+ {
+  "key": "nyamina",
+  "country": "Mali",
+  "region": "Africa",
+  "map": "Mali",
+  "at": [
+   -3.6,
+   17.2
+  ],
+  "near": 1.8,
+  "name": "The Niger River at Nyamina",
+  "year": "",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "env": "#9dc0df",
+  "credit": "[Nyamina sur le Niger (AOF)](https://commons.wikimedia.org/wiki/File:Nyamina_sur_le_Niger_(AOF).jpg) (Wikimedia Commons, François-Edmond Fortier (1862-1928), public domain)"
+ },
+ {
+  "key": "bobodioulasso",
+  "country": "Burkina Faso",
+  "region": "Africa",
+  "map": "Burkina Faso",
+  "at": [
+   -1.8,
+   12.3
+  ],
+  "near": 2.8,
+  "name": "The road to the old market, Bobo-Dioulasso",
+  "year": "c. 1900",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "env": "#27506b",
+  "credit": "[Bobo-Dioulasso.Une rue vers le vieux marché](https://commons.wikimedia.org/wiki/File:Bobo-Dioulasso.Une_rue_vers_le_vieux_march%C3%A9.jpg) (Wikimedia Commons, , public domain)"
+ },
+ {
+  "key": "kamerun",
+  "country": "Cameroon",
+  "region": "Africa",
+  "map": "Cameroon",
+  "at": [
+   12.6,
+   5.7
+  ],
+  "near": 2.4,
+  "name": "A steamer off the coast of Cameroon",
+  "year": "1918",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "env": "#b9c7dc",
+  "credit": "[Kamerun-Carte postale couleur 2](https://commons.wikimedia.org/wiki/File:Kamerun-Carte_postale_couleur_2.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+ },
+ {
+  "key": "ndjamena",
+  "country": "Chad",
+  "region": "Africa",
+  "map": "Chad",
+  "at": [
+   18.6,
+   15.3
+  ],
+  "near": 1.8,
+  "name": "A street in Fort-Lamy, now N'Djamena",
+  "year": "1952",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "env": "#8f86b5",
+  "credit": "[Ndjamena 1952](https://commons.wikimedia.org/wiki/File:Ndjamena_1952.jpg) (Wikimedia Commons, AnonymousUnknown author, public domain)"
+ },
+ {
+  "key": "banjeli",
+  "country": "Togo",
+  "region": "Africa",
+  "map": "Togo",
+  "at": [
+   1,
+   8.4
+  ],
+  "near": 4.4,
+  "name": "The iron furnaces of Banjeli",
+  "year": "",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "env": "#b9a6cf",
+  "credit": "[Hochöfen in Banjeli (Nord-Togo) im Betrieb](https://commons.wikimedia.org/wiki/File:Hoch%C3%B6fen_in_Banjeli_(Nord-Togo)_im_Betrieb.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+ },
+ {
+  "key": "djiboutitown",
+  "country": "Djibouti",
+  "region": "Africa",
+  "map": "Djibouti",
+  "at": [
+   42.5,
+   11.8
+  ],
+  "near": 4.5,
+  "name": "The seafront boulevard, Djibouti",
+  "year": "1924",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "env": "#7fb9bd",
+  "credit": "[Djibouti -1924](https://commons.wikimedia.org/wiki/File:Djibouti_-1924.jpg) (Wikimedia Commons, Auteur anonyme - éditeur Au bon Marché à Djibouti, public domain)"
+ },
+ {
+  "key": "franceville",
+  "country": "Gabon",
+  "region": "Africa",
+  "map": "Gabon",
+  "at": [
+   11.7,
+   -0.6
+  ],
+  "near": 2.8,
+  "name": "The ferryman, Franceville",
+  "year": "c. 1900",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "env": "#8cc0b0",
+  "credit": "[Franceville (Haut-Ogooué)-Le passeur de la Passa](https://commons.wikimedia.org/wiki/File:Franceville_(Haut-Ogoou%C3%A9)-Le_passeur_de_la_Passa..jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+ },
+ {
+  "key": "mogadishu",
+  "country": "Somalia",
+  "region": "Africa",
+  "map": "Somalia",
+  "at": [
+   45.7,
+   4.7
+  ],
+  "near": 2.3,
+  "name": "Palms along the avenue, Mogadishu",
+  "year": "1950",
+  "word": "Cartolina postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "env": "#e8a998",
+  "credit": "[Mogadishu, Bank of Italy](https://commons.wikimedia.org/wiki/File:Mogadishu,_Bank_of_Italy.jpg) (Wikimedia Commons, 151 cp, public domain)"
  }
 ]
