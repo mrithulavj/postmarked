@@ -3,8 +3,10 @@
 const CLAUDE_URL = 'https://claude.ai/artifact/K2Reeg9CkPsoBYKKHwqubM';
 
 const LETTERS = self.POSTMARKED_CARDS; // every card lives in letters.js
+// Retired cards can no longer be picked, but letters already written on them still open.
+const CARDS = Object.fromEntries(Object.entries(LETTERS).filter(([, L]) => !L.retired));
 const COUNTRIES = {};
-for (const k in LETTERS) (COUNTRIES[LETTERS[k].country] ||= []).push(k);
+for (const k in CARDS) (COUNTRIES[LETTERS[k].country] ||= []).push(k);
 for (const c in COUNTRIES) COUNTRIES[c].sort((a, b) => !!LETTERS[a].wonder - !!LETTERS[b].wonder); // everyday cards first
 const NAMES = Object.keys(COUNTRIES).sort((a, b) => a.localeCompare(b));
 const REGIONS = [...new Set(NAMES.map(n => LETTERS[COUNTRIES[n][0]].region))].sort();
@@ -29,6 +31,8 @@ const fresh = () => ({ letter: 'sakura', font: 0, ink: 0, stamp: OWN, to: '', fr
 
 let d = fresh();
 try { d = clean({ ...d, ...JSON.parse(localStorage.getItem(KEY)), date: today() }); } catch {}
+const current = x => (Object.hasOwn(CARDS, x.letter) ? x : { ...x, letter: (COUNTRIES[LETTERS[x.letter].country] || ['sakura'])[0] });
+d = current(d);
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch {} };
 
 // Everything arriving from a link or storage is checked here before it is shown.
@@ -110,11 +114,11 @@ const screens = {
       <div class="globe"><canvas id="globe" aria-label="Globe. Drag to turn it and tap a country, or use the list of countries below."></canvas>
         <div class="zoom"><button data-zoom="1.35" aria-label="Zoom in">+</button><button data-zoom=".74" aria-label="Zoom out">&minus;</button></div></div>
       <div id="card" aria-live="polite"></div>
-      <nav aria-label="Countries"><h2>${NAMES.length} places, ${Object.keys(LETTERS).length} letters</h2>
+      <nav aria-label="Countries"><h2>${NAMES.length} places, ${Object.keys(CARDS).length} letters</h2>
         <div class="find"><input id="find" type="search" placeholder="Find a country" aria-label="Find a country" autocomplete="off"><button data-lucky class="btn t">Surprise me</button></div>
         <div class="strip tabs">${[...REGIONS, 'World wonders'].map(n => `<button data-region="${n}">${n}</button>`).join('')}</div>
         <div class="strip" id="names"></div>
-        <details><summary>Picture credits</summary><ul>${Object.values(LETTERS).filter(x => x.credit).map(x => { const [, t, u, l] = x.credit.match(/^\[(.+)\]\((\S+)\) \((.+)\)$/); return `<li>${esc(x.name)}: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>, ${esc(l)}</li>`; }).join('')}</ul></details>${maker}</nav>`;
+        <details><summary>Picture credits</summary><ul>${Object.values(CARDS).filter(x => x.credit).map(x => { const [, t, u, l] = x.credit.match(/^\[(.+)\]\((\S+)\) \((.+)\)$/); return `<li>${esc(x.name)}: <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>, ${esc(l)}</li>`; }).join('')}</ul></details>${maker}</nav>`;
     region = L.region; list(); showCard();
     Globe.mount($('#globe'), L);
   },
@@ -150,7 +154,7 @@ function list() {
   const q = plain($('#find').value.trim()), won = region === 'World wonders';
   const on = d.letter, btn = (attr, v, label, sel) => `<button data-${attr}="${esc(v)}" ${press(sel)}>${esc(label)}</button>`;
   $('#names').innerHTML = !q && won
-    ? Object.keys(LETTERS).filter(k => LETTERS[k].wonder).map(k => btn('letter', k, LETTERS[k].name, k === on)).join('')
+    ? Object.keys(CARDS).filter(k => LETTERS[k].wonder).map(k => btn('letter', k, LETTERS[k].name, k === on)).join('')
     : NAMES.filter(n => q ? plain(n).includes(q) : LETTERS[COUNTRIES[n][0]].region === region).map(n => btn('country', n, n, n === LETTERS[on].country)).join('') || '<p class="by">No country by that name</p>';
   document.querySelectorAll('[data-region]').forEach(b => b.setAttribute('aria-pressed', !q && b.dataset.region === region));
 }
@@ -163,7 +167,7 @@ function showCard() {
 }
 function pick(k) { d.letter = k; save(); if (region !== 'World wonders') region = LETTERS[k].region; list(); showCard(); Globe.fly(LETTERS[k]); }
 const Globe = makeGlobe({
-  letters: LETTERS, calm,
+  letters: CARDS, calm,
   onPick: c => pick(COUNTRIES[c][0]),
   onMiss: n => say(`No card from ${n} yet`),
 });
@@ -198,7 +202,7 @@ async function unfold(l, mine) {
   const el = $('.letter'); el.classList.add('shut', 'arrive');
   $('[data-again]').onclick = () => { scrollTo(0, 0); openLetter(l, mine); };
   const r = $('[data-reply]');
-  if (r) r.onclick = () => { d = clean({ ...fresh(), letter: l.letter, to: l.from, from: l.to }); save(); go('choose'); };
+  if (r) r.onclick = () => { d = current(clean({ ...fresh(), letter: l.letter, to: l.from, from: l.to })); save(); go('choose'); };
   await wait(1100); el.classList.add('opening'); el.classList.remove('shut');
   await wait(1500); $('.after')?.classList.remove('w');
 }
@@ -224,7 +228,7 @@ document.addEventListener('click', async e => {
   else if (s.region) { region = s.region; $('#find').value = ''; list(); }
   else if (s.letter) { pick(s.letter); if (b.closest('#names') && innerWidth < 900) scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' }); }
   else if (s.country) { pick(COUNTRIES[s.country][0]); if (innerWidth < 900) scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' }); }
-  else if ('lucky' in s) { const o = Object.keys(LETTERS).filter(k => LETTERS[k].country !== LETTERS[d.letter].country); pick(o[Math.random() * o.length | 0]); if (innerWidth < 900) scrollTo(0, 0); }
+  else if ('lucky' in s) { const o = Object.keys(CARDS).filter(k => LETTERS[k].country !== LETTERS[d.letter].country); pick(o[Math.random() * o.length | 0]); if (innerWidth < 900) scrollTo(0, 0); }
   else if (s.zoom) Globe.zoom(+s.zoom);
   else if ('write' in s) go('write');
   else if (s.set) {

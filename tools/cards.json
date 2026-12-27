@@ -70,7 +70,8 @@
   "note": "The address to be written on this side",
   "edge": "H. A. Mirza &amp; Sons, Delhi.",
   "foot": "114",
-  "region": "Asia"
+  "region": "Asia",
+  "retired": true
  },
  {
   "key": "mosque",
@@ -114,7 +115,8 @@
   "note": "The address to be written on this side",
   "edge": "H. A. Mirza &amp; Sons, Delhi.",
   "foot": "113",
-  "region": "Asia"
+  "region": "Asia",
+  "retired": true
  },
  {
   "key": "hood",
@@ -698,7 +700,8 @@
   "paper": "#f3e8d8",
   "credit": "[StateLibQld 1 191919 Trinity Inlet, Cairns Harbour, ca. 1910.jpg](https://commons.wikimedia.org/wiki/File:StateLibQld_1_191919_Trinity_Inlet%2C_Cairns_Harbour%2C_ca._1910.jpg) (Public domain)",
   "env": "#5aa39a",
-  "region": "Oceania"
+  "region": "Oceania",
+  "retired": true
  },
  {
   "key": "madeira",
@@ -827,7 +830,8 @@
   "wax": "#345a8c",
   "paper": "#f3e8d8",
   "env": "#6d7fa3",
-  "credit": "[Minsk. Sobor](https://www.loc.gov/pictures/item/2018680077/) (Library of Congress, no known restrictions)"
+  "credit": "[Minsk. Sobor](https://www.loc.gov/pictures/item/2018680077/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "lapaz",
@@ -847,7 +851,8 @@
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
   "env": "#5b7f86",
-  "credit": "[The Cathedral at La Paz, Bolivia](https://www.loc.gov/pictures/item/2006679701/) (Library of Congress, no known restrictions)"
+  "credit": "[The Cathedral at La Paz, Bolivia](https://www.loc.gov/pictures/item/2006679701/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "valparaiso",
@@ -867,7 +872,8 @@
   "wax": "#b5667c",
   "paper": "#efe9d8",
   "env": "#d98a7c",
-  "credit": "[Milk peddlers with horses in the street, Valparaíso, Chile](https://www.loc.gov/pictures/item/97510084/) (Library of Congress, no known restrictions)"
+  "credit": "[Milk peddlers with horses in the street, Valparaíso, Chile](https://www.loc.gov/pictures/item/97510084/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "sanjose",
@@ -887,7 +893,8 @@
   "wax": "#a3352a",
   "paper": "#f7f0df",
   "env": "#f0b06a",
-  "credit": "[National Theatre at San Jose, Costa Rica](https://www.loc.gov/pictures/item/2016820962/) (Library of Congress, no known restrictions)"
+  "credit": "[National Theatre at San Jose, Costa Rica](https://www.loc.gov/pictures/item/2016820962/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "roseau",
@@ -907,7 +914,8 @@
   "wax": "#3f7d4c",
   "paper": "#f3e8d8",
   "env": "#d9b27c",
-  "credit": "[Roseau, Dominica](https://www.loc.gov/pictures/item/91790577/) (Library of Congress, no known restrictions)"
+  "credit": "[Roseau, Dominica](https://www.loc.gov/pictures/item/91790577/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "stjohns",
@@ -927,7 +935,8 @@
   "wax": "#345a8c",
   "paper": "#f5f1e6",
   "env": "#e9b567",
-  "credit": "[St. John's Harbour, Antigua](https://www.loc.gov/pictures/item/2003671765/) (Library of Congress, no known restrictions)"
+  "credit": "[St. John's Harbour, Antigua](https://www.loc.gov/pictures/item/2003671765/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "prague",
@@ -967,7 +976,8 @@
   "wax": "#b5667c",
   "paper": "#f7f0df",
   "env": "#a8c98f",
-  "credit": "[Urbs Domingo in Hispaniola; bird's-eye view of Santo Domingo](https://www.loc.gov/pictures/item/2022651722/) (Library of Congress, no known restrictions)"
+  "credit": "[Urbs Domingo in Hispaniola; bird's-eye view of Santo Domingo](https://www.loc.gov/pictures/item/2022651722/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "tallinn",
@@ -1007,7 +1017,8 @@
   "wax": "#3f7d4c",
   "paper": "#f5f1e6",
   "env": "#e6c27a",
-  "credit": "[Shipping and view of entrance, Port Stanley](https://www.loc.gov/pictures/item/2025705266/) (Library of Congress, no known restrictions)"
+  "credit": "[Shipping and view of entrance, Port Stanley](https://www.loc.gov/pictures/item/2025705266/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "helsinki",
@@ -1047,7 +1058,8 @@
   "wax": "#c98a2b",
   "paper": "#f7f0df",
   "env": "#9dc0df",
-  "credit": "[Vue du fort et ville de St. George dans l'isle de la Grenade et du Morne de l'hopital emporté d'assaut par les troupes f](https://www.loc.gov/pictures/item/2004670070/) (Library of Congress, no known restrictions)"
+  "credit": "[Vue du fort et ville de St. George dans l'isle de la Grenade et du Morne de l'hopital emporté d'assaut par les troupes f](https://www.loc.gov/pictures/item/2004670070/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "antigua",
@@ -1067,7 +1079,8 @@
   "wax": "#b5667c",
   "paper": "#f3e8d8",
   "env": "#27506b",
-  "credit": "[Arch of St. Catherine and Volcano \"Agua\", Antigua, Guatemala](https://www.loc.gov/pictures/item/2025710526/) (Library of Congress, no known restrictions)"
+  "credit": "[Arch of St. Catherine and Volcano \"Agua\", Antigua, Guatemala](https://www.loc.gov/pictures/item/2025710526/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "portauprince",
@@ -1087,7 +1100,8 @@
   "wax": "#a3352a",
   "paper": "#f5f1e6",
   "env": "#b9c7dc",
-  "credit": "[Street scene, Port-au-Prince, Hayti, W.I](https://www.loc.gov/pictures/item/2016798789/) (Library of Congress, no known restrictions)"
+  "credit": "[Street scene, Port-au-Prince, Hayti, W.I](https://www.loc.gov/pictures/item/2016798789/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "reykjavik",
@@ -1127,7 +1141,8 @@
   "wax": "#345a8c",
   "paper": "#f7f0df",
   "env": "#b9a6cf",
-  "credit": "[Boat landing, Kingston, Jamaica, W.I](https://www.loc.gov/pictures/item/2016808494/) (Library of Congress, no known restrictions)"
+  "credit": "[Boat landing, Kingston, Jamaica, W.I](https://www.loc.gov/pictures/item/2016808494/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "riga",
@@ -1167,7 +1182,8 @@
   "wax": "#b5667c",
   "paper": "#f5f1e6",
   "env": "#8cc0b0",
-  "credit": "[Cathedral de Mexico, Mexico City, Mexico](https://www.loc.gov/pictures/item/2002714360/) (Library of Congress, no known restrictions)"
+  "credit": "[Cathedral de Mexico, Mexico City, Mexico](https://www.loc.gov/pictures/item/2002714360/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "lima",
@@ -1187,7 +1203,8 @@
   "wax": "#a3352a",
   "paper": "#efe9d8",
   "env": "#e8a998",
-  "credit": "[Cathedral in the Plaza de Armas, Lima, Peru](https://www.loc.gov/pictures/item/93511954/) (Library of Congress, no known restrictions)"
+  "credit": "[Cathedral in the Plaza de Armas, Lima, Peru](https://www.loc.gov/pictures/item/93511954/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "stkitts",
@@ -1207,7 +1224,8 @@
   "wax": "#3f7d4c",
   "paper": "#f7f0df",
   "env": "#a9c4d6",
-  "credit": "[The lovely isle of St. Kitts, B. W. I](https://www.loc.gov/pictures/item/2021642021/) (Library of Congress, no known restrictions)"
+  "credit": "[The lovely isle of St. Kitts, B. W. I](https://www.loc.gov/pictures/item/2021642021/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "granpiton",
@@ -1227,7 +1245,8 @@
   "wax": "#345a8c",
   "paper": "#f3e8d8",
   "env": "#8fb4dc",
-  "credit": "[Gran Piton, St. Lucia, B.W.I. - mountain wonder of the Indies](https://www.loc.gov/pictures/item/2003681166/) (Library of Congress, no known restrictions)"
+  "credit": "[Gran Piton, St. Lucia, B.W.I. - mountain wonder of the Indies](https://www.loc.gov/pictures/item/2003681166/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "kingstown",
@@ -1247,7 +1266,8 @@
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
   "env": "#86a86a",
-  "credit": "[Kingstown, St. Vincent, B.W.I., from the heights, showing Bequia and the Grenadines](https://www.loc.gov/pictures/item/2003680298/) (Library of Congress, no known restrictions)"
+  "credit": "[Kingstown, St. Vincent, B.W.I., from the heights, showing Bequia and the Grenadines](https://www.loc.gov/pictures/item/2003680298/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "strbske",
@@ -1287,7 +1307,8 @@
   "wax": "#a3352a",
   "paper": "#f7f0df",
   "env": "#ee9f6e",
-  "credit": "[Paramaribo (Suriname) Keizerstraat](https://www.loc.gov/pictures/item/2025715629/) (Library of Congress, no known restrictions)"
+  "credit": "[Paramaribo (Suriname) Keizerstraat](https://www.loc.gov/pictures/item/2025715629/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "skansen",
@@ -1307,7 +1328,8 @@
   "wax": "#3f7d4c",
   "paper": "#f3e8d8",
   "env": "#6d7fa3",
-  "credit": "[Skansen, Stockholm, Sweden](https://www.loc.gov/pictures/item/2001700740/) (Library of Congress, no known restrictions)"
+  "credit": "[Skansen, Stockholm, Sweden](https://www.loc.gov/pictures/item/2001700740/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "portofspain",
@@ -1327,7 +1349,8 @@
   "wax": "#345a8c",
   "paper": "#f5f1e6",
   "env": "#5b7f86",
-  "credit": "[Royal palms, Port of Spain, Trinidad, W.I](https://www.loc.gov/pictures/item/2016808521/) (Library of Congress, no known restrictions)"
+  "credit": "[Royal palms, Port of Spain, Trinidad, W.I](https://www.loc.gov/pictures/item/2016808521/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "caracas",
@@ -1347,7 +1370,8 @@
   "wax": "#c98a2b",
   "paper": "#efe9d8",
   "env": "#d98a7c",
-  "credit": "[Cathedral and plaza, Caracas, Venezuela](https://www.loc.gov/pictures/item/2016798826/) (Library of Congress, no known restrictions)"
+  "credit": "[Cathedral and plaza, Caracas, Venezuela](https://www.loc.gov/pictures/item/2016798826/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "sansalvador",
@@ -1367,7 +1391,8 @@
   "wax": "#b5667c",
   "paper": "#f7f0df",
   "env": "#f0b06a",
-  "credit": "[Market at San Salvador, El Salvador](https://www.loc.gov/pictures/item/2006683813/) (Library of Congress, no known restrictions)"
+  "credit": "[Market at San Salvador, El Salvador](https://www.loc.gov/pictures/item/2006683813/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "proven",
@@ -1387,7 +1412,8 @@
   "wax": "#a3352a",
   "paper": "#f3e8d8",
   "env": "#d9b27c",
-  "credit": "[Natives and hut at Proven, Greenland, July, 1881](https://www.loc.gov/pictures/item/2009634182/) (Library of Congress, no known restrictions)"
+  "credit": "[Natives and hut at Proven, Greenland, July, 1881](https://www.loc.gov/pictures/item/2009634182/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "shkoder",
@@ -1407,7 +1433,8 @@
   "wax": "#3f7d4c",
   "paper": "#f5f1e6",
   "env": "#e9b567",
-  "credit": "[On the road between old Scutari and Scutari proper. A shepherd bringing his sheep home. He wears the white wool Albanian](https://www.loc.gov/pictures/item/2017678699/) (Library of Congress, no known restrictions)"
+  "credit": "[On the road between old Scutari and Scutari proper. A shepherd bringing his sheep home. He wears the white wool Albanian](https://www.loc.gov/pictures/item/2017678699/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "elmorro",
@@ -1427,7 +1454,8 @@
   "wax": "#345a8c",
   "paper": "#efe9d8",
   "env": "#3d7a80",
-  "credit": "[Morro, San Juan, Puerto Rico, EL](https://www.loc.gov/pictures/item/2016798806/) (Library of Congress, no known restrictions)"
+  "credit": "[Morro, San Juan, Puerto Rico, EL](https://www.loc.gov/pictures/item/2016798806/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "mostar",
@@ -1467,7 +1495,8 @@
   "wax": "#b5667c",
   "paper": "#f3e8d8",
   "env": "#3f6b45",
-  "credit": "[Sofia - Markthalle (i. Hintergrunde d. Synagoge)](https://www.loc.gov/pictures/item/2025703351/) (Library of Congress, no known restrictions)"
+  "credit": "[Sofia - Markthalle (i. Hintergrunde d. Synagoge)](https://www.loc.gov/pictures/item/2025703351/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "cartagena",
@@ -1487,7 +1516,8 @@
   "wax": "#a3352a",
   "paper": "#f5f1e6",
   "env": "#e6c27a",
-  "credit": "[Colombia - Cartagena. Ancient Spanish fort at entrance to harbor](https://www.loc.gov/pictures/item/2012647039/) (Library of Congress, no known restrictions)"
+  "credit": "[Colombia - Cartagena. Ancient Spanish fort at entrance to harbor](https://www.loc.gov/pictures/item/2012647039/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "plitvice",
@@ -1527,7 +1557,8 @@
   "wax": "#345a8c",
   "paper": "#f7f0df",
   "env": "#9dc0df",
-  "credit": "[The Merced Church. Quito, Ecuador](https://www.loc.gov/pictures/item/2025703716/) (Library of Congress, no known restrictions)"
+  "credit": "[The Merced Church. Quito, Ecuador](https://www.loc.gov/pictures/item/2025703716/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "prizren",
@@ -1547,7 +1578,8 @@
   "wax": "#c98a2b",
   "paper": "#f3e8d8",
   "env": "#27506b",
-  "credit": "[The master workman. Sitting cross-legged in his tiny shop in one of the queer streets of Prizren, this Turkish artisan w](https://www.loc.gov/pictures/item/2017677460/) (Library of Congress, no known restrictions)"
+  "credit": "[The master workman. Sitting cross-legged in his tiny shop in one of the queer streets of Prizren, this Turkish artisan w](https://www.loc.gov/pictures/item/2017677460/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "lithuania",
@@ -1567,7 +1599,8 @@
   "wax": "#b5667c",
   "paper": "#f5f1e6",
   "env": "#b9c7dc",
-  "credit": "[Peasants in village, Lithuania](https://www.loc.gov/pictures/item/96510342/) (Library of Congress, no known restrictions)"
+  "credit": "[Peasants in village, Lithuania](https://www.loc.gov/pictures/item/96510342/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "luxembourg",
@@ -1587,7 +1620,8 @@
   "wax": "#a3352a",
   "paper": "#efe9d8",
   "env": "#8f86b5",
-  "credit": "[The town, Luxembourg](https://www.loc.gov/pictures/item/2001699407/) (Library of Congress, no known restrictions)"
+  "credit": "[The town, Luxembourg](https://www.loc.gov/pictures/item/2001699407/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "monaco",
@@ -1627,7 +1661,8 @@
   "wax": "#345a8c",
   "paper": "#f3e8d8",
   "env": "#7fb9bd",
-  "credit": "[From the east, Cetinje, Montenegro](https://www.loc.gov/pictures/item/2001699409/) (Library of Congress, no known restrictions)"
+  "credit": "[From the east, Cetinje, Montenegro](https://www.loc.gov/pictures/item/2001699409/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "warsaw",
@@ -1667,7 +1702,8 @@
   "wax": "#b5667c",
   "paper": "#efe9d8",
   "env": "#e8a998",
-  "credit": "[Rapid transit in Belgrade, Serbia](https://www.loc.gov/pictures/item/96521182/) (Library of Congress, no known restrictions)"
+  "credit": "[Rapid transit in Belgrade, Serbia](https://www.loc.gov/pictures/item/96521182/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "ordino",
@@ -1687,7 +1723,8 @@
   "wax": "#a3352a",
   "paper": "#f7f0df",
   "env": "#a9c4d6",
-  "credit": "[Andorra. Ordino](https://www.loc.gov/pictures/item/2025702819/) (Library of Congress, no known restrictions)"
+  "credit": "[Andorra. Ordino](https://www.loc.gov/pictures/item/2025702819/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "baku",
@@ -1727,7 +1764,8 @@
   "wax": "#345a8c",
   "paper": "#f5f1e6",
   "env": "#86a86a",
-  "credit": "[Cyprus. Kyoenia. St. Hilarion Castle from first line of fortification](https://www.loc.gov/pictures/item/2019712647/) (Library of Congress, no known restrictions)"
+  "credit": "[Cyprus. Kyoenia. St. Hilarion Castle from first line of fortification](https://www.loc.gov/pictures/item/2019712647/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "tiflis",
@@ -1787,7 +1825,8 @@
   "wax": "#a3352a",
   "paper": "#f3e8d8",
   "env": "#6d7fa3",
-  "credit": "[Ruins of Jerash (Gerasa). Jerash, south theatre and forum. Showing the entire forum from the theatre. Village in backgro](https://www.loc.gov/pictures/item/2019693467/) (Library of Congress, no known restrictions)"
+  "credit": "[Ruins of Jerash (Gerasa). Jerash, south theatre and forum. Showing the entire forum from the theatre. Village in backgro](https://www.loc.gov/pictures/item/2019693467/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "baalbek",
@@ -1807,7 +1846,8 @@
   "wax": "#3f7d4c",
   "paper": "#f5f1e6",
   "env": "#5b7f86",
-  "credit": "[View of the two temples, Baalbek, Holy Land, (i.e., Ba'labakk, Lebanon)](https://www.loc.gov/pictures/item/2002724956/) (Library of Congress, no known restrictions)"
+  "credit": "[View of the two temples, Baalbek, Holy Land, (i.e., Ba'labakk, Lebanon)](https://www.loc.gov/pictures/item/2002724956/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "bethlehem",
@@ -1867,7 +1907,8 @@
   "wax": "#b5667c",
   "paper": "#f3e8d8",
   "env": "#d9b27c",
-  "credit": "[Repubblica di S. Marino - Terza Torre vista dalla Seconda Penna](https://www.loc.gov/pictures/item/2025715229/) (Library of Congress, no known restrictions)"
+  "credit": "[Repubblica di S. Marino - Terza Torre vista dalla Seconda Penna](https://www.loc.gov/pictures/item/2025715229/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "damascus",
@@ -1967,7 +2008,8 @@
   "wax": "#a3352a",
   "paper": "#efe9d8",
   "env": "#31577f",
-  "credit": "[Iraq. (Mesopotamia). Baghdad. River scenes on the Tigris. The Tigris. River scene on the outskirts of Baghdad](https://www.loc.gov/pictures/item/2019706807/) (Library of Congress, no known restrictions)"
+  "credit": "[Iraq. (Mesopotamia). Baghdad. River scenes on the Tigris. The Tigris. River scene on the outskirts of Baghdad](https://www.loc.gov/pictures/item/2019706807/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "hejaz",
@@ -1987,7 +2029,8 @@
   "wax": "#3f7d4c",
   "paper": "#f7f0df",
   "env": "#9dc0df",
-  "credit": "[Mecca, ca. 1910. Camel caravan of pilgrims to Mecca](https://www.loc.gov/pictures/item/2019695024/) (Library of Congress, no known restrictions)"
+  "credit": "[Mecca, ca. 1910. Camel caravan of pilgrims to Mecca](https://www.loc.gov/pictures/item/2019695024/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "bayramaly",
@@ -2027,7 +2070,8 @@
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
   "env": "#b9c7dc",
-  "credit": "[Uruguay - Montevideo--Plaza de Constitution](https://www.loc.gov/pictures/item/96500012/) (Library of Congress, no known restrictions)"
+  "credit": "[Uruguay - Montevideo--Plaza de Constitution](https://www.loc.gov/pictures/item/96500012/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "samarkand",
@@ -2067,7 +2111,8 @@
   "wax": "#a3352a",
   "paper": "#f7f0df",
   "env": "#b9a6cf",
-  "credit": "[Vatican & St. Peter's Church, Rome](https://www.loc.gov/pictures/item/2017648291/) (Library of Congress, no known restrictions)"
+  "credit": "[Vatican & St. Peter's Church, Rome](https://www.loc.gov/pictures/item/2017648291/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "valletta",
@@ -2167,7 +2212,8 @@
   "wax": "#b5667c",
   "paper": "#f7f0df",
   "env": "#a9c4d6",
-  "credit": "[Outside the South Gate, on one of the main highways of the Hermit Capitol, Seoul, Korea](https://www.loc.gov/pictures/item/2003665569/) (Library of Congress, no known restrictions)"
+  "credit": "[Outside the South Gate, on one of the main highways of the Hermit Capitol, Seoul, Korea](https://www.loc.gov/pictures/item/2003665569/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "colombo",
@@ -2207,7 +2253,8 @@
   "wax": "#3f7d4c",
   "paper": "#f5f1e6",
   "env": "#86a86a",
-  "credit": "[Street in Saigon, capital and commercial centre of French Cochin China](https://www.loc.gov/pictures/item/98507482/) (Library of Congress, no known restrictions)"
+  "credit": "[Street in Saigon, capital and commercial centre of French Cochin China](https://www.loc.gov/pictures/item/98507482/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "aden",
@@ -2227,7 +2274,8 @@
   "wax": "#345a8c",
   "paper": "#efe9d8",
   "env": "#e3b7bd",
-  "credit": "[Aden - View of camel market town](https://www.loc.gov/pictures/item/2025716397/) (Library of Congress, no known restrictions)"
+  "credit": "[Aden - View of camel market town](https://www.loc.gov/pictures/item/2025716397/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "semey",
@@ -2247,7 +2295,8 @@
   "wax": "#c98a2b",
   "paper": "#f7f0df",
   "env": "#ee9f6e",
-  "credit": "[Bazar i.e, bazaar at Semipalatinsk i.e, Seme i](https://www.loc.gov/pictures/item/99615488/) (Library of Congress, photographed 1885–86, no rights statement given)"
+  "credit": "[Bazar i.e, bazaar at Semipalatinsk i.e, Seme i](https://www.loc.gov/pictures/item/99615488/) (Library of Congress, photographed 1885–86, no rights statement given)",
+  "retired": true
  },
  {
   "key": "maimachin",
@@ -2267,7 +2316,8 @@
   "wax": "#b5667c",
   "paper": "#f3e8d8",
   "env": "#6d7fa3",
-  "credit": "[Chinese temple in Maimachin, Mongolia](https://www.loc.gov/pictures/item/99615504/) (Library of Congress, photographed 1885–86, no rights statement given)"
+  "credit": "[Chinese temple in Maimachin, Mongolia](https://www.loc.gov/pictures/item/99615504/) (Library of Congress, photographed 1885–86, no rights statement given)",
+  "retired": true
  },
  {
   "key": "greatwall",
@@ -2288,7 +2338,8 @@
   "paper": "#f5f1e6",
   "env": "#5b7f86",
   "credit": "[Top of the Great Wall](https://www.loc.gov/pictures/item/2025703650/) (Library of Congress, no known restrictions)",
-  "wonder": true
+  "wonder": true,
+  "retired": true
  },
  {
   "key": "colosseum",
@@ -2330,7 +2381,8 @@
   "paper": "#f7f0df",
   "env": "#f0b06a",
   "credit": "[Petra. Front view of Temple of el-Khazneh](https://www.loc.gov/pictures/item/2019698254/) (Library of Congress, no known restrictions)",
-  "wonder": true
+  "wonder": true,
+  "retired": true
  },
  {
   "key": "chichenitza",
@@ -2351,7 +2403,8 @@
   "paper": "#f3e8d8",
   "env": "#d9b27c",
   "credit": "[Castillo, Chichen Itza](https://www.loc.gov/pictures/item/2022637850/) (Library of Congress, no known restrictions)",
-  "wonder": true
+  "wonder": true,
+  "retired": true
  },
  {
   "key": "penang",
@@ -2371,7 +2424,8 @@
   "wax": "#b5667c",
   "paper": "#f5f1e6",
   "env": "#e9b567",
-  "credit": "[Malay boats in the harbor at Penang, Straits Settlement](https://www.loc.gov/pictures/item/2020639370/) (Library of Congress, no known restrictions)"
+  "credit": "[Malay boats in the harbor at Penang, Straits Settlement](https://www.loc.gov/pictures/item/2020639370/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "singapore",
@@ -2391,7 +2445,8 @@
   "wax": "#a3352a",
   "paper": "#efe9d8",
   "env": "#3d7a80",
-  "credit": "[Singapore. The fisheries](https://www.loc.gov/pictures/item/2025715345/) (Library of Congress, no known restrictions)"
+  "credit": "[Singapore. The fisheries](https://www.loc.gov/pictures/item/2025715345/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "algiers",
@@ -2471,7 +2526,8 @@
   "wax": "#b5667c",
   "paper": "#efe9d8",
   "env": "#31577f",
-  "credit": "[Street scene, Manila, P.I](https://www.loc.gov/pictures/item/95502347/) (Library of Congress, no known restrictions)"
+  "credit": "[Street scene, Manila, P.I](https://www.loc.gov/pictures/item/95502347/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "tunis",
@@ -2511,7 +2567,8 @@
   "wax": "#3f7d4c",
   "paper": "#f3e8d8",
   "env": "#27506b",
-  "credit": "[Gold Coast, British West Africa, fishing boats on beach, Elmina](https://www.loc.gov/pictures/item/2006678518/) (Library of Congress, no known restrictions)"
+  "credit": "[Gold Coast, British West Africa, fishing boats on beach, Elmina](https://www.loc.gov/pictures/item/2006678518/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "monrovia",
@@ -2531,7 +2588,8 @@
   "wax": "#345a8c",
   "paper": "#f5f1e6",
   "env": "#b9c7dc",
-  "credit": "[Ashmun Street, Monrovia Liberia](https://www.loc.gov/pictures/item/2002695198/) (Library of Congress, no known restrictions)"
+  "credit": "[Ashmun Street, Monrovia Liberia](https://www.loc.gov/pictures/item/2002695198/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "freetown",
@@ -2551,7 +2609,8 @@
   "wax": "#c98a2b",
   "paper": "#efe9d8",
   "env": "#8f86b5",
-  "credit": "[Free Town, Sierra Leone, November 10, 1792](https://www.loc.gov/pictures/item/2022642199/) (Library of Congress, no known restrictions)"
+  "credit": "[Free Town, Sierra Leone, November 10, 1792](https://www.loc.gov/pictures/item/2022642199/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "harar",
@@ -2571,7 +2630,8 @@
   "wax": "#b5667c",
   "paper": "#f7f0df",
   "env": "#b9a6cf",
-  "credit": "[Street scene: Harar-High St. leading to market, Abyssinia  Ethiopia](https://www.loc.gov/pictures/item/2014683643/) (Library of Congress, no known restrictions)"
+  "credit": "[Street scene: Harar-High St. leading to market, Abyssinia  Ethiopia](https://www.loc.gov/pictures/item/2014683643/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "mombasa",
@@ -2591,7 +2651,8 @@
   "wax": "#a3352a",
   "paper": "#f3e8d8",
   "env": "#7fb9bd",
-  "credit": "[Street scene, Mombasa, Kenya](https://www.loc.gov/pictures/item/95519804/) (Library of Congress, no known restrictions)"
+  "credit": "[Street scene, Mombasa, Kenya](https://www.loc.gov/pictures/item/95519804/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "khartoum",
@@ -2611,7 +2672,8 @@
   "wax": "#345a8c",
   "paper": "#efe9d8",
   "env": "#e8a998",
-  "credit": "[Sudan. Khartoum. Air view. Khartoum, Nile and R.R. i.e., railroad bridge](https://www.loc.gov/pictures/item/2019708060/) (Library of Congress, no known restrictions)"
+  "credit": "[Sudan. Khartoum. Air view. Khartoum, Nile and R.R. i.e., railroad bridge](https://www.loc.gov/pictures/item/2019708060/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "zanzibar",
@@ -2631,7 +2693,8 @@
   "wax": "#c98a2b",
   "paper": "#f7f0df",
   "env": "#a9c4d6",
-  "credit": "[Zanzibar. Sultan's palace on the sea front](https://www.loc.gov/pictures/item/2019692006/) (Library of Congress, no known restrictions)"
+  "credit": "[Zanzibar. Sultan's palace on the sea front](https://www.loc.gov/pictures/item/2019692006/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "juba",
@@ -2651,7 +2714,8 @@
   "wax": "#b5667c",
   "paper": "#f3e8d8",
   "env": "#8fb4dc",
-  "credit": "[Sudan. Juba to southern border of Sudan. The sun rises as passengers board the plane](https://www.loc.gov/pictures/item/2019708196/) (Library of Congress, no known restrictions)"
+  "credit": "[Sudan. Juba to southern border of Sudan. The sun rises as passengers board the plane](https://www.loc.gov/pictures/item/2019708196/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "kampala",
@@ -2671,7 +2735,8 @@
   "wax": "#a3352a",
   "paper": "#f5f1e6",
   "env": "#86a86a",
-  "credit": "[Uganda. Kampala. The city from Cathedral Hill](https://www.loc.gov/pictures/item/2019708217/) (Library of Congress, no known restrictions)"
+  "credit": "[Uganda. Kampala. The city from Cathedral Hill](https://www.loc.gov/pictures/item/2019708217/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "capetown",
@@ -2711,7 +2776,8 @@
   "wax": "#3f7d4c",
   "paper": "#efe9d8",
   "env": "#e3b7bd",
-  "credit": "[The Great Zimbabwe, ancient ruins](https://www.loc.gov/pictures/item/89714067/) (Library of Congress, no known restrictions)"
+  "credit": "[The Great Zimbabwe, ancient ruins](https://www.loc.gov/pictures/item/89714067/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "mozambique",
@@ -2731,7 +2797,8 @@
   "wax": "#345a8c",
   "paper": "#f7f0df",
   "env": "#ee9f6e",
-  "credit": "[A glimpse of Mozambique, the metropolis of Portuguese East Africa](https://www.loc.gov/pictures/item/2021636339/) (Library of Congress, no known restrictions)"
+  "credit": "[A glimpse of Mozambique, the metropolis of Portuguese East Africa](https://www.loc.gov/pictures/item/2021636339/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "terranova",
@@ -2751,7 +2818,8 @@
   "wax": "#c98a2b",
   "paper": "#f3e8d8",
   "env": "#6d7fa3",
-  "credit": "[Terra Nova imprisoned in the ice](https://www.loc.gov/pictures/item/2009633379/) (Library of Congress, no known restrictions)"
+  "credit": "[Terra Nova imprisoned in the ice](https://www.loc.gov/pictures/item/2009633379/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "suva",
@@ -2771,7 +2839,8 @@
   "wax": "#b5667c",
   "paper": "#f5f1e6",
   "env": "#5b7f86",
-  "credit": "[Native grass house with protected roof, near Suva, Fiji Islands](https://www.loc.gov/pictures/item/2008678942/) (Library of Congress, no known restrictions)"
+  "credit": "[Native grass house with protected roof, near Suva, Fiji Islands](https://www.loc.gov/pictures/item/2008678942/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "copan",
@@ -2831,7 +2900,8 @@
   "wax": "#345a8c",
   "paper": "#f3e8d8",
   "env": "#d9b27c",
-  "credit": "[The Konak, Monastir - Serbia](https://www.loc.gov/pictures/item/2014703187/) (Library of Congress, no known restrictions)"
+  "credit": "[The Konak, Monastir - Serbia](https://www.loc.gov/pictures/item/2014703187/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "oldpanama",
@@ -2871,7 +2941,8 @@
   "wax": "#b5667c",
   "paper": "#efe9d8",
   "env": "#3d7a80",
-  "credit": "[Remote among the waves of the Pacific - native village near Apia, Samoa](https://www.loc.gov/pictures/item/2021642090/) (Library of Congress, no known restrictions)"
+  "credit": "[Remote among the waves of the Pacific - native village near Apia, Samoa](https://www.loc.gov/pictures/item/2021642090/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "kabul",
@@ -2891,7 +2962,8 @@
   "wax": "#a3352a",
   "paper": "#f7f0df",
   "env": "#a8c98f",
-  "credit": "[The Balla Hissar and city of Caubul from the upper part of the citadel](https://www.loc.gov/pictures/item/95509498/) (Library of Congress, no known restrictions)"
+  "credit": "[The Balla Hissar and city of Caubul from the upper part of the citadel](https://www.loc.gov/pictures/item/95509498/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "bridgetown",
@@ -2911,7 +2983,8 @@
   "wax": "#3f7d4c",
   "paper": "#f3e8d8",
   "env": "#3f6b45",
-  "credit": "[A prospect of Bridge Town in Barbados 1695 by Samuel Copen](https://www.loc.gov/pictures/item/99472674/) (Library of Congress, no known restrictions)"
+  "credit": "[A prospect of Bridge Town in Barbados 1695 by Samuel Copen](https://www.loc.gov/pictures/item/99472674/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "bled",
@@ -2951,7 +3024,8 @@
   "wax": "#c98a2b",
   "paper": "#efe9d8",
   "env": "#31577f",
-  "credit": "[Paraguay, Ascuncion. Govt. bldgs](https://www.loc.gov/pictures/item/2016821420/) (Library of Congress, no known restrictions)"
+  "credit": "[Paraguay, Ascuncion. Govt. bldgs](https://www.loc.gov/pictures/item/2016821420/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "formosa",
@@ -2971,7 +3045,8 @@
   "wax": "#b5667c",
   "paper": "#f7f0df",
   "env": "#9dc0df",
-  "credit": "[Formosa -- Irrigation Pump](https://www.loc.gov/pictures/item/2014708603/) (Library of Congress, no known restrictions)"
+  "credit": "[Formosa -- Irrigation Pump](https://www.loc.gov/pictures/item/2014708603/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "bangkok",
@@ -2991,7 +3066,8 @@
   "wax": "#a3352a",
   "paper": "#f3e8d8",
   "env": "#27506b",
-  "credit": "[Bangkok - Elephant Wat exterior](https://www.loc.gov/pictures/item/2004707851/) (Library of Congress, no known restrictions)"
+  "credit": "[Bangkok - Elephant Wat exterior](https://www.loc.gov/pictures/item/2004707851/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "erivan",
@@ -3011,7 +3087,8 @@
   "wax": "#3f7d4c",
   "paper": "#f5f1e6",
   "env": "#b9c7dc",
-  "credit": "[Erivan -- Taking home spinning wheels & cotton](https://www.loc.gov/pictures/item/2014706302/) (Library of Congress, no known restrictions)"
+  "credit": "[Erivan -- Taking home spinning wheels & cotton](https://www.loc.gov/pictures/item/2014706302/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "batavia",
@@ -3051,7 +3128,8 @@
   "wax": "#b5667c",
   "paper": "#f3e8d8",
   "env": "#7fb9bd",
-  "credit": "[Benin. cum priviligio. Africa](https://www.loc.gov/pictures/item/2022651745/) (Library of Congress, no known restrictions)"
+  "credit": "[Benin. cum priviligio. Africa](https://www.loc.gov/pictures/item/2022651745/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "tianshan",
@@ -3071,7 +3149,8 @@
   "wax": "#b5667c",
   "paper": "#f3e8d8",
   "env": "#7fb9bd",
-  "credit": "[Nabli︠u︡denīe solnechnago zatmi︠e︡nīi︠a︡ 1/I 1907 g. bliz st. Cherni︠a︡evo v gorakh Ti︠a︡nʹ-Shani︠a︡ nad Sali︠u︡ktinskim](https://www.loc.gov/pictures/item/2018680267/) (Library of Congress, no known restrictions)"
+  "credit": "[Nabli︠u︡denīe solnechnago zatmi︠e︡nīi︠a︡ 1/I 1907 g. bliz st. Cherni︠a︡evo v gorakh Ti︠a︡nʹ-Shani︠a︡ nad Sali︠u︡ktinskim](https://www.loc.gov/pictures/item/2018680267/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "khujand",
@@ -3091,7 +3170,8 @@
   "wax": "#a3352a",
   "paper": "#f5f1e6",
   "env": "#8cc0b0",
-  "credit": "[Syr-dar'inskaia oblast'. Mavzolei sviatago Sheikh-Maslakhatdina v g. Khodzhendie](https://www.loc.gov/pictures/item/94504698/) (Library of Congress, no known restrictions)"
+  "credit": "[Syr-dar'inskaia oblast'. Mavzolei sviatago Sheikh-Maslakhatdina v g. Khodzhendie](https://www.loc.gov/pictures/item/94504698/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "palau",
@@ -3111,7 +3191,8 @@
   "wax": "#3f7d4c",
   "paper": "#efe9d8",
   "env": "#e8a998",
-  "credit": "[View of the causeway or landing place, at Pelew](https://www.loc.gov/pictures/item/2002714868/) (Library of Congress, no known restrictions)"
+  "credit": "[View of the causeway or landing place, at Pelew](https://www.loc.gov/pictures/item/2002714868/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "victoriafalls",
@@ -3131,7 +3212,8 @@
   "wax": "#345a8c",
   "paper": "#f7f0df",
   "env": "#a9c4d6",
-  "credit": "[The world's mightiest cataract - Victoria Falls, 360 feet high, in Zambesi River, Rhodesia](https://www.loc.gov/pictures/item/2003689039/) (Library of Congress, no known restrictions)"
+  "credit": "[The world's mightiest cataract - Victoria Falls, 360 feet high, in Zambesi River, Rhodesia](https://www.loc.gov/pictures/item/2003689039/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "madagascar",
@@ -3151,7 +3233,8 @@
   "wax": "#c98a2b",
   "paper": "#f3e8d8",
   "env": "#8fb4dc",
-  "credit": "[Girls from Madagascar](https://www.loc.gov/pictures/item/92520739/) (Library of Congress, no known restrictions)"
+  "credit": "[Girls from Madagascar](https://www.loc.gov/pictures/item/92520739/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "mauritius",
@@ -3171,7 +3254,8 @@
   "wax": "#b5667c",
   "paper": "#f5f1e6",
   "env": "#86a86a",
-  "credit": "[Hindoo custumes sic, Mauritius](https://www.loc.gov/pictures/item/2014649020/) (Library of Congress, no known restrictions)"
+  "credit": "[Hindoo custumes sic, Mauritius](https://www.loc.gov/pictures/item/2014649020/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "machupicchu",
@@ -3192,7 +3276,8 @@
   "paper": "#efe9d8",
   "env": "#e3b7bd",
   "credit": "[Machupicchu hb10](https://commons.wikimedia.org/wiki/File:Machupicchu_hb10.jpg) (Wikimedia Commons, Hiram Bingham III, public domain)",
-  "wonder": true
+  "wonder": true,
+  "retired": true
  },
  {
   "key": "redeemer",
@@ -3233,7 +3318,8 @@
   "wax": "#345a8c",
   "paper": "#f3e8d8",
   "env": "#6d7fa3",
-  "credit": "[Grand Bassam-La lagune et le village](https://commons.wikimedia.org/wiki/File:Grand_Bassam-La_lagune_et_le_village.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+  "credit": "[Grand Bassam-La lagune et le village](https://commons.wikimedia.org/wiki/File:Grand_Bassam-La_lagune_et_le_village.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)",
+  "retired": true
  },
  {
   "key": "congoforest",
@@ -3253,7 +3339,8 @@
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
   "env": "#5b7f86",
-  "credit": "[Panorama du Congo, 1911 - II Forêt, pont de lianes](https://commons.wikimedia.org/wiki/File:Panorama_du_Congo,_1911_-_II_For%C3%AAt,_pont_de_lianes.jpg) (Wikimedia Commons, D'après Paul Mathieu et Alfred Bastien., public domain)"
+  "credit": "[Panorama du Congo, 1911 - II Forêt, pont de lianes](https://commons.wikimedia.org/wiki/File:Panorama_du_Congo,_1911_-_II_For%C3%AAt,_pont_de_lianes.jpg) (Wikimedia Commons, D'après Paul Mathieu et Alfred Bastien., public domain)",
+  "retired": true
  },
  {
   "key": "conakry",
@@ -3273,7 +3360,8 @@
   "wax": "#b5667c",
   "paper": "#efe9d8",
   "env": "#d98a7c",
-  "credit": "[Konakry-Place et chantier de construction de côtres](https://commons.wikimedia.org/wiki/File:Konakry-Place_et_chantier_de_construction_de_c%C3%B4tres.jpg) (Wikimedia Commons, François-Edmond Fortier (1862-1928), public domain)"
+  "credit": "[Konakry-Place et chantier de construction de côtres](https://commons.wikimedia.org/wiki/File:Konakry-Place_et_chantier_de_construction_de_c%C3%B4tres.jpg) (Wikimedia Commons, François-Edmond Fortier (1862-1928), public domain)",
+  "retired": true
  },
  {
   "key": "brazzaville",
@@ -3293,7 +3381,8 @@
   "wax": "#a3352a",
   "paper": "#f7f0df",
   "env": "#f0b06a",
-  "credit": "[Congo. Brazzaville. Etablissement de la Société M'Poko - Vialle - btv1b101243790](https://commons.wikimedia.org/wiki/File:Congo._Brazzaville._Etablissement_de_la_Soci%C3%A9t%C3%A9_M%27Poko_-_Vialle_-_btv1b101243790.jpg) (Wikimedia Commons, Vialle. Photographe, public domain)"
+  "credit": "[Congo. Brazzaville. Etablissement de la Société M'Poko - Vialle - btv1b101243790](https://commons.wikimedia.org/wiki/File:Congo._Brazzaville._Etablissement_de_la_Soci%C3%A9t%C3%A9_M%27Poko_-_Vialle_-_btv1b101243790.jpg) (Wikimedia Commons, Vialle. Photographe, public domain)",
+  "retired": true
  },
  {
   "key": "saintlouis",
@@ -3313,7 +3402,8 @@
   "wax": "#3f7d4c",
   "paper": "#f3e8d8",
   "env": "#d9b27c",
-  "credit": "[Sénégal Saint-Louis - Arrivée du courrier du fleuve - Edmond Fortier - btv1b10123818m](https://commons.wikimedia.org/wiki/File:S%C3%A9n%C3%A9gal_Saint-Louis_-_Arriv%C3%A9e_du_courrier_du_fleuve_-_Edmond_Fortier_-_btv1b10123818m.jpg) (Wikimedia Commons, Fortier, public domain)"
+  "credit": "[Sénégal Saint-Louis - Arrivée du courrier du fleuve - Edmond Fortier - btv1b10123818m](https://commons.wikimedia.org/wiki/File:S%C3%A9n%C3%A9gal_Saint-Louis_-_Arriv%C3%A9e_du_courrier_du_fleuve_-_Edmond_Fortier_-_btv1b10123818m.jpg) (Wikimedia Commons, Fortier, public domain)",
+  "retired": true
  },
  {
   "key": "banjul",
@@ -3333,7 +3423,8 @@
   "wax": "#345a8c",
   "paper": "#f5f1e6",
   "env": "#e9b567",
-  "credit": "[Vintage postcards BATHURST Gambia 1](https://commons.wikimedia.org/wiki/File:Vintage_postcards_BATHURST_Gambia_1.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+  "credit": "[Vintage postcards BATHURST Gambia 1](https://commons.wikimedia.org/wiki/File:Vintage_postcards_BATHURST_Gambia_1.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)",
+  "retired": true
  },
  {
   "key": "zinder",
@@ -3353,7 +3444,8 @@
   "wax": "#c98a2b",
   "paper": "#efe9d8",
   "env": "#3d7a80",
-  "credit": "[18 cartes postales de Zinder (Niger), don 1922 - btv1b77022175 (10 of 17)](https://commons.wikimedia.org/wiki/File:18_cartes_postales_de_Zinder_(Niger),_don_1922_-_btv1b77022175_(10_of_17).jpg) (Wikimedia Commons, , public domain)"
+  "credit": "[18 cartes postales de Zinder (Niger), don 1922 - btv1b77022175 (10 of 17)](https://commons.wikimedia.org/wiki/File:18_cartes_postales_de_Zinder_(Niger),_don_1922_-_btv1b77022175_(10_of_17).jpg) (Wikimedia Commons, , public domain)",
+  "retired": true
  },
  {
   "key": "cotonou",
@@ -3393,7 +3485,8 @@
   "wax": "#a3352a",
   "paper": "#f3e8d8",
   "env": "#3f6b45",
-  "credit": "[116 cartes postales du Congo français, don 1907 - btv1b77021862 (094 of 114)](https://commons.wikimedia.org/wiki/File:116_cartes_postales_du_Congo_fran%C3%A7ais,_don_1907_-_btv1b77021862_(094_of_114).jpg) (Wikimedia Commons, , public domain)"
+  "credit": "[116 cartes postales du Congo français, don 1907 - btv1b77021862 (094 of 114)](https://commons.wikimedia.org/wiki/File:116_cartes_postales_du_Congo_fran%C3%A7ais,_don_1907_-_btv1b77021862_(094_of_114).jpg) (Wikimedia Commons, , public domain)",
+  "retired": true
  },
  {
   "key": "savannakhet",
@@ -3413,7 +3506,8 @@
   "wax": "#3f7d4c",
   "paper": "#f5f1e6",
   "env": "#e6c27a",
-  "credit": "[68 cartes postales du Laos, don 1929 - btv1b53216129c (035 of 138)](https://commons.wikimedia.org/wiki/File:68_cartes_postales_du_Laos,_don_1929_-_btv1b53216129c_(035_of_138).jpg) (Wikimedia Commons, , public domain)"
+  "credit": "[68 cartes postales du Laos, don 1929 - btv1b53216129c (035 of 138)](https://commons.wikimedia.org/wiki/File:68_cartes_postales_du_Laos,_don_1929_-_btv1b53216129c_(035_of_138).jpg) (Wikimedia Commons, , public domain)",
+  "retired": true
  },
  {
   "key": "chisinau",
@@ -3433,7 +3527,8 @@
   "wax": "#345a8c",
   "paper": "#efe9d8",
   "env": "#31577f",
-  "credit": "[Кишинёв. Вокзал. Почтовая открытка](https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D1%88%D0%B8%D0%BD%D1%91%D0%B2._%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB._%D0%9F%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BA%D0%B0.jpg) (Wikimedia Commons, Издатель неизвестен., public domain)"
+  "credit": "[Кишинёв. Вокзал. Почтовая открытка](https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D1%88%D0%B8%D0%BD%D1%91%D0%B2._%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB._%D0%9F%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D0%B0%D1%8F_%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BA%D0%B0.jpg) (Wikimedia Commons, Издатель неизвестен., public domain)",
+  "retired": true
  },
  {
   "key": "nyamina",
@@ -3453,7 +3548,8 @@
   "wax": "#c98a2b",
   "paper": "#f7f0df",
   "env": "#9dc0df",
-  "credit": "[Nyamina sur le Niger (AOF)](https://commons.wikimedia.org/wiki/File:Nyamina_sur_le_Niger_(AOF).jpg) (Wikimedia Commons, François-Edmond Fortier (1862-1928), public domain)"
+  "credit": "[Nyamina sur le Niger (AOF)](https://commons.wikimedia.org/wiki/File:Nyamina_sur_le_Niger_(AOF).jpg) (Wikimedia Commons, François-Edmond Fortier (1862-1928), public domain)",
+  "retired": true
  },
  {
   "key": "bobodioulasso",
@@ -3473,7 +3569,8 @@
   "wax": "#b5667c",
   "paper": "#f3e8d8",
   "env": "#27506b",
-  "credit": "[Bobo-Dioulasso.Une rue vers le vieux marché](https://commons.wikimedia.org/wiki/File:Bobo-Dioulasso.Une_rue_vers_le_vieux_march%C3%A9.jpg) (Wikimedia Commons, , public domain)"
+  "credit": "[Bobo-Dioulasso.Une rue vers le vieux marché](https://commons.wikimedia.org/wiki/File:Bobo-Dioulasso.Une_rue_vers_le_vieux_march%C3%A9.jpg) (Wikimedia Commons, , public domain)",
+  "retired": true
  },
  {
   "key": "kamerun",
@@ -3513,7 +3610,8 @@
   "wax": "#3f7d4c",
   "paper": "#efe9d8",
   "env": "#8f86b5",
-  "credit": "[Ndjamena 1952](https://commons.wikimedia.org/wiki/File:Ndjamena_1952.jpg) (Wikimedia Commons, AnonymousUnknown author, public domain)"
+  "credit": "[Ndjamena 1952](https://commons.wikimedia.org/wiki/File:Ndjamena_1952.jpg) (Wikimedia Commons, AnonymousUnknown author, public domain)",
+  "retired": true
  },
  {
   "key": "banjeli",
@@ -3533,7 +3631,8 @@
   "wax": "#345a8c",
   "paper": "#f7f0df",
   "env": "#b9a6cf",
-  "credit": "[Hochöfen in Banjeli (Nord-Togo) im Betrieb](https://commons.wikimedia.org/wiki/File:Hoch%C3%B6fen_in_Banjeli_(Nord-Togo)_im_Betrieb.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+  "credit": "[Hochöfen in Banjeli (Nord-Togo) im Betrieb](https://commons.wikimedia.org/wiki/File:Hoch%C3%B6fen_in_Banjeli_(Nord-Togo)_im_Betrieb.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)",
+  "retired": true
  },
  {
   "key": "djiboutitown",
@@ -3553,7 +3652,8 @@
   "wax": "#c98a2b",
   "paper": "#f3e8d8",
   "env": "#7fb9bd",
-  "credit": "[Djibouti -1924](https://commons.wikimedia.org/wiki/File:Djibouti_-1924.jpg) (Wikimedia Commons, Auteur anonyme - éditeur Au bon Marché à Djibouti, public domain)"
+  "credit": "[Djibouti -1924](https://commons.wikimedia.org/wiki/File:Djibouti_-1924.jpg) (Wikimedia Commons, Auteur anonyme - éditeur Au bon Marché à Djibouti, public domain)",
+  "retired": true
  },
  {
   "key": "franceville",
@@ -3573,7 +3673,8 @@
   "wax": "#b5667c",
   "paper": "#f5f1e6",
   "env": "#8cc0b0",
-  "credit": "[Franceville (Haut-Ogooué)-Le passeur de la Passa](https://commons.wikimedia.org/wiki/File:Franceville_(Haut-Ogoou%C3%A9)-Le_passeur_de_la_Passa..jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+  "credit": "[Franceville (Haut-Ogooué)-Le passeur de la Passa](https://commons.wikimedia.org/wiki/File:Franceville_(Haut-Ogoou%C3%A9)-Le_passeur_de_la_Passa..jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)",
+  "retired": true
  },
  {
   "key": "mogadishu",
@@ -3593,7 +3694,8 @@
   "wax": "#a3352a",
   "paper": "#efe9d8",
   "env": "#e8a998",
-  "credit": "[Mogadishu, Bank of Italy](https://commons.wikimedia.org/wiki/File:Mogadishu,_Bank_of_Italy.jpg) (Wikimedia Commons, 151 cp, public domain)"
+  "credit": "[Mogadishu, Bank of Italy](https://commons.wikimedia.org/wiki/File:Mogadishu,_Bank_of_Italy.jpg) (Wikimedia Commons, 151 cp, public domain)",
+  "retired": true
  },
  {
   "key": "ribeirabrava",
@@ -3633,7 +3735,8 @@
   "wax": "#345a8c",
   "paper": "#f3e8d8",
   "env": "#8fb4dc",
-  "credit": "[Lessouto-Ecole Normale Morija (été)](https://commons.wikimedia.org/wiki/File:Lessouto-Ecole_Normale_Morija_(%C3%A9t%C3%A9).jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+  "credit": "[Lessouto-Ecole Normale Morija (été)](https://commons.wikimedia.org/wiki/File:Lessouto-Ecole_Normale_Morija_(%C3%A9t%C3%A9).jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)",
+  "retired": true
  },
  {
   "key": "victoriaclock",
@@ -3653,7 +3756,8 @@
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
   "env": "#86a86a",
-  "credit": "[Post office clock tower Victoria Seychelles 1900s](https://commons.wikimedia.org/wiki/File:Post_office_clock_tower_Victoria_Seychelles_1900s.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+  "credit": "[Post office clock tower Victoria Seychelles 1900s](https://commons.wikimedia.org/wiki/File:Post_office_clock_tower_Victoria_Seychelles_1900s.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)",
+  "retired": true
  },
  {
   "key": "dumbea",
@@ -3673,7 +3777,8 @@
   "wax": "#b5667c",
   "paper": "#efe9d8",
   "env": "#e3b7bd",
-  "credit": "[Decauville menant les passagers aux courses Dumbéa](https://commons.wikimedia.org/wiki/File:Decauville_menant_les_passagers_aux_courses_Dumb%C3%A9a.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+  "credit": "[Decauville menant les passagers aux courses Dumbéa](https://commons.wikimedia.org/wiki/File:Decauville_menant_les_passagers_aux_courses_Dumb%C3%A9a.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)",
+  "retired": true
  },
  {
   "key": "trindade",
@@ -3693,6 +3798,7 @@
   "wax": "#a3352a",
   "paper": "#f7f0df",
   "env": "#ee9f6e",
-  "credit": "[Caminho de ferro Trinidade, S. Thomé](https://commons.wikimedia.org/wiki/File:Caminho_de_ferro_Trinidade,_S._Thom%C3%A9.jpg) (Wikimedia Commons, Unknown photographer, public domain)"
+  "credit": "[Caminho de ferro Trinidade, S. Thomé](https://commons.wikimedia.org/wiki/File:Caminho_de_ferro_Trinidade,_S._Thom%C3%A9.jpg) (Wikimedia Commons, Unknown photographer, public domain)",
+  "retired": true
  }
 ]

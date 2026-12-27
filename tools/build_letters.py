@@ -35,7 +35,7 @@ for c in cards:
         if im.width / im.height < 1.5:   # keep every card close to postcard shape
             h = int(im.width / 1.5); y = int((im.height - h) * c.get('focus', .5)); im = im.crop((0, y, im.width, y + h))
         im.resize((960, round(960 * im.height / im.width)), Image.LANCZOS).save(art, quality=82, optimize=True)
-    d = {k: c[k] for k in ('country', 'region', 'map', 'at', 'wonder', 'near', 'name', 'year', 'paper', 'print', 'env', 'env2', 'text', 'wax', 'head', 'note', 'edge', 'foot') if k in c}
+    d = {k: c[k] for k in ('country', 'region', 'map', 'at', 'wonder', 'retired', 'near', 'name', 'year', 'paper', 'print', 'env', 'env2', 'text', 'wax', 'head', 'note', 'edge', 'foot') if k in c}
     if 'env' not in d: d['env'], d['env2'] = envelope(art)
     if 'env2' not in d: d['env2'] = hexa([int(d['env'][i:i + 2], 16) / 255 * .9 for i in (1, 3, 5)])
     d.setdefault('text', '#1f2c2c' if lum(d['env']) > .22 else '#fbf1de')
@@ -51,4 +51,5 @@ with open(f'{ROOT}/letters.js', 'w', encoding='utf8') as f:
     f.write('};\n')
 with open(f'{ROOT}/CREDITS.md', 'w', encoding='utf8') as f:
     f.write('# Picture credits\n\nThese pictures come from Wikimedia Commons and the Library of Congress, under the names below.\n\n| Country | Card | Source |\n|---|---|---|\n' + '\n'.join(credits) + '\n\nThe globe uses [d3-geo](https://github.com/d3/d3-geo), [topojson-client](https://github.com/topojson/topojson-client) and [world-atlas](https://github.com/topojson/world-atlas) (ISC licence, Mike Bostock), with map data from Natural Earth (public domain).\n')
-print(len(out), 'letters,', len({d['country'] for d in out.values()}), 'countries')
+live = [d for d in out.values() if not d.get('retired')]
+print(len(live), 'letters,', len({d['country'] for d in live}), 'countries,', len(out) - len(live), 'retired')
