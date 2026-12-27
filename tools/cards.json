@@ -3354,5 +3354,45 @@
   "paper": "#efe9d8",
   "env": "#3d7a80",
   "credit": "[18 cartes postales de Zinder (Niger), don 1922 - btv1b77022175 (10 of 17)](https://commons.wikimedia.org/wiki/File:18_cartes_postales_de_Zinder_(Niger),_don_1922_-_btv1b77022175_(10_of_17).jpg) (Wikimedia Commons, , public domain)"
+ },
+ {
+  "key": "cotonou",
+  "country": "Benin",
+  "region": "Africa",
+  "map": "Benin",
+  "at": [
+   2.3,
+   9.6
+  ],
+  "near": 3.6,
+  "name": "The wharf at Cotonou",
+  "year": "1908",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "env": "#a8c98f",
+  "credit": "[Wharf de Cotonou - 1908](https://commons.wikimedia.org/wiki/File:Wharf_de_Cotonou_-_1908.jpg) (Wikimedia Commons, Cliché M. O, public domain)"
+ },
+ {
+  "key": "bangui",
+  "country": "Central African Republic",
+  "region": "Africa",
+  "map": "Central African Rep.",
+  "at": [
+   20.4,
+   6.5
+  ],
+  "near": 2.2,
+  "name": "The rapids at Bangui",
+  "year": "1907",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "env": "#3f6b45",
+  "credit": "[116 cartes postales du Congo français, don 1907 - btv1b77021862 (094 of 114)](https://commons.wikimedia.org/wiki/File:116_cartes_postales_du_Congo_fran%C3%A7ais,_don_1907_-_btv1b77021862_(094_of_114).jpg) (Wikimedia Commons, , public domain)"
  }
 ]
