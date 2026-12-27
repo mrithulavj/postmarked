@@ -5060,5 +5060,537 @@
   "wax": "#345a8c",
   "paper": "#efe9d8",
   "credit": "[06-วัดเบญจมบพิตรดุสิตวนารามราชวรวิหาร](https://commons.wikimedia.org/wiki/File:06-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%9A%E0%B8%8D%E0%B8%88%E0%B8%A1%E0%B8%9A%E0%B8%9E%E0%B8%B4%E0%B8%95%E0%B8%A3%E0%B8%94%E0%B8%B8%E0%B8%AA%E0%B8%B4%E0%B8%95%E0%B8%A7%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg) (photograph by BerryJ, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "namxay",
+  "country": "Laos",
+  "region": "Asia",
+  "map": "Laos",
+  "at": [
+   103.8,
+   18.4
+  ],
+  "near": 2.9,
+  "name": "Karst peaks from Mount Nam Xay",
+  "year": "2020",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "credit": "[Green karst peaks seen from the top of Mount Nam Xay a sunny morning during the monsoon Vang Vieng Laos](https://commons.wikimedia.org/wiki/File:Green_karst_peaks_seen_from_the_top_of_Mount_Nam_Xay_a_sunny_morning_during_the_monsoon_Vang_Vieng_Laos.jpg) (photograph by Basile Morin, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "hue",
+  "country": "Vietnam",
+  "region": "Asia",
+  "map": "Vietnam",
+  "at": [
+   106.3,
+   16.6
+  ],
+  "near": 2.6,
+  "name": "The Imperial Citadel, Huế",
+  "year": "2010",
+  "word": "Bưu thiếp",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "credit": "[Hue Vietnam Citadel-of-Huế-01](https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-01.jpg) (photograph by CEphoto, Uwe Aranas, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "kudat",
+  "country": "Malaysia",
+  "region": "Asia",
+  "map": "Malaysia",
+  "at": [
+   114.7,
+   3.5
+  ],
+  "near": 3,
+  "name": "Fuk Tek Kung Temple, Kudat",
+  "year": "2014",
+  "word": "Poskad",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "credit": "[Kudat Sabah Fuk-Tek-Kung-Temple-01](https://commons.wikimedia.org/wiki/File:Kudat_Sabah_Fuk-Tek-Kung-Temple-01.jpg) (photograph by CEphoto, Uwe Aranas, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "marinabay",
+  "country": "Singapore",
+  "region": "Asia",
+  "map": "Singapore",
+  "at": [
+   103.82,
+   1.35
+  ],
+  "near": 5,
+  "name": "Marina Bay",
+  "year": "2018",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[ArtScience Museum, Marina Bay Sands, Singapore](https://commons.wikimedia.org/wiki/File:ArtScience_Museum,_Marina_Bay_Sands,_Singapore.jpg) (photograph by Basile Morin, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "chermin",
+  "country": "Brunei",
+  "region": "Asia",
+  "map": "Brunei",
+  "at": [
+   114.9,
+   4.7
+  ],
+  "near": 4.5,
+  "name": "Chermin Island",
+  "year": "2022",
+  "word": "Poskad",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "credit": "[Chermin Island 01](https://commons.wikimedia.org/wiki/File:Chermin_Island_01.jpg) (photograph by Yu Chu Chin, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "manilapost",
+  "country": "Philippines",
+  "region": "Asia",
+  "map": "Philippines",
+  "at": [
+   121.6,
+   15.7
+  ],
+  "near": 3.6,
+  "name": "The old Post Office on the Pasig River, Manila",
+  "year": "2008",
+  "word": "Tarjeta postal",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "credit": "[Manila Philippines The-old-Post-Office-Building-01](https://commons.wikimedia.org/wiki/File:Manila_Philippines_The-old-Post-Office-Building-01.jpg) (photograph by CEphoto, Uwe Aranas, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "varesse",
+  "country": "Mauritania",
+  "region": "Africa",
+  "map": "Mauritania",
+  "at": [
+   -10.3,
+   20.2
+  ],
+  "near": 1.9,
+  "name": "A stone house at the Varesse oasis",
+  "year": "2010",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "credit": "[Oasis de Varesse (6)](https://commons.wikimedia.org/wiki/File:Oasis_de_Varesse_%286%29.jpg) (photograph by Ji-Elle, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "mamelles",
+  "country": "Senegal",
+  "region": "Africa",
+  "map": "Senegal",
+  "at": [
+   -14.5,
+   14.4
+  ],
+  "near": 3.1,
+  "name": "The Mamelles Lighthouse, Dakar",
+  "year": "2011",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "credit": "[Mamelles lighthouse - Dakar](https://commons.wikimedia.org/wiki/File:Mamelles_lighthouse_-_Dakar.jpg) (photograph by Jeff Attaway uploaded and derivative work: MrPanyGoff, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "gambiabeach",
+  "country": "Gambia",
+  "region": "Africa",
+  "map": "Gambia",
+  "at": [
+   -15.4,
+   13.5
+  ],
+  "near": 4.5,
+  "name": "Fishing boats on the beach",
+  "year": "2008",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "credit": "[Gambia beach](https://commons.wikimedia.org/wiki/File:Gambia_beach.jpg) (photograph by Ikiwaner, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "flametree",
+  "country": "Mali",
+  "region": "Africa",
+  "map": "Mali",
+  "at": [
+   -3.6,
+   17.2
+  ],
+  "near": 1.8,
+  "name": "A flame tree in bloom",
+  "year": "2005",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "credit": "[Flame tree mali](https://commons.wikimedia.org/wiki/File:Flame_tree_mali.jpg) (photograph by Robin Taylor, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "christchurchgh",
+  "country": "Ghana",
+  "region": "Africa",
+  "map": "Ghana",
+  "at": [
+   -1.2,
+   7.9
+  ],
+  "near": 2.9,
+  "name": "Christ Church Cathedral, Cape Coast",
+  "year": "2023",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "credit": "[Christ Church Cathedral, Cape Coast (P1100212) (cropped)](https://commons.wikimedia.org/wiki/File:Christ_Church_Cathedral,_Cape_Coast_%28P1100212%29_%28cropped%29.jpg) (photograph by Matti Blume, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "girafes",
+  "country": "Niger",
+  "region": "Africa",
+  "map": "Niger",
+  "at": [
+   9.3,
+   17.3
+  ],
+  "near": 1.8,
+  "name": "The giraffes of Niger",
+  "year": "2021",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "credit": "[Girafes du Niger 01](https://commons.wikimedia.org/wiki/File:Girafes_du_Niger_01.jpg) (photograph by Barke11, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "guanajuato",
+  "country": "Mexico",
+  "region": "Americas",
+  "map": "Mexico",
+  "at": [
+   -102.2,
+   23.9
+  ],
+  "near": 1.5,
+  "name": "A coral-red corner of Guanajuato",
+  "year": "2025",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "credit": "[Biblioteca Armando Olivares (UG), exterior](https://commons.wikimedia.org/wiki/File:Biblioteca_Armando_Olivares_%28UG%29,_exterior.jpg) (photograph by Juan Carlos Fonseca Mata, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "santaanalake",
+  "country": "El Salvador",
+  "region": "Americas",
+  "map": "El Salvador",
+  "at": [
+   -88.9,
+   13.7
+  ],
+  "near": 4.5,
+  "name": "The crater lake of Santa Ana Volcano",
+  "year": "2025",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "credit": "[Ilamatepec Lake](https://commons.wikimedia.org/wiki/File:Ilamatepec_Lake.jpg) (photograph by Dead.rabbit, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "citadelle",
+  "country": "Haiti",
+  "region": "Americas",
+  "map": "Haiti",
+  "at": [
+   -72.7,
+   18.9
+  ],
+  "near": 4.5,
+  "name": "The Citadelle Laferrière",
+  "year": "2010",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "credit": "[Citadelle Laferrière Aerial View](https://commons.wikimedia.org/wiki/File:Citadelle_Laferri%C3%A8re_Aerial_View.jpg) (photograph by SPC Gibran Torres, United States Army, Public domain, cropped and tinted)"
+ },
+ {
+  "key": "bathsheba",
+  "country": "Barbados",
+  "region": "Americas",
+  "map": "Barbados",
+  "at": [
+   -59.55,
+   13.18
+  ],
+  "near": 5,
+  "name": "The Atlantic coast at Bathsheba",
+  "year": "2010",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "credit": "[Barbados - panoramio - georama (10)](https://commons.wikimedia.org/wiki/File:Barbados_-_panoramio_-_georama_%2810%29.jpg) (photograph by georama, CC BY 3.0, cropped and tinted)"
+ },
+ {
+  "key": "mayaro",
+  "country": "Trinidad and Tobago",
+  "region": "Americas",
+  "map": "Trinidad and Tobago",
+  "at": [
+   -61.3,
+   10.4
+  ],
+  "near": 4.5,
+  "name": "Palms at Mayaro Beach",
+  "year": "2006",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "credit": "[Mayaro Beach 8; Trinidad & Tobago](https://commons.wikimedia.org/wiki/File:Mayaro_Beach_8;_Trinidad_%26_Tobago.jpg) (photograph by Kalamazadkhan, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "bequia",
+  "country": "Saint Vincent and the Grenadines",
+  "region": "Americas",
+  "map": "Saint Vincent and the Grenadines",
+  "at": [
+   -61.2,
+   13.25
+  ],
+  "near": 5,
+  "name": "Admiralty Bay, Bequia",
+  "year": "2019",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "credit": "[Admiralty Bay on Bequia, Saint Vincent and the Grenadines (47354377411)](https://commons.wikimedia.org/wiki/File:Admiralty_Bay_on_Bequia,_Saint_Vincent_and_the_Grenadines_%2847354377411%29.jpg) (photograph by David Stanley, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "grandanse",
+  "country": "Grenada",
+  "region": "Americas",
+  "map": "Grenada",
+  "at": [
+   -61.68,
+   12.11
+  ],
+  "near": 5,
+  "name": "Turquoise water near St. George's",
+  "year": "2015",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "credit": "[Caribs - panoramio (29)](https://commons.wikimedia.org/wiki/File:Caribs_-_panoramio_%2829%29.jpg) (photograph by Андрей Бобровский, CC BY 3.0, cropped and tinted)"
+ },
+ {
+  "key": "bandeamir",
+  "country": "Afghanistan",
+  "region": "Asia",
+  "map": "Afghanistan",
+  "at": [
+   66,
+   33.8
+  ],
+  "near": 2.1,
+  "name": "The cliffs of Band-e Amir",
+  "year": "2008",
+  "word": "پوست کارت",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "credit": "[Band-e-Amir 001](https://commons.wikimedia.org/wiki/File:Band-e-Amir_001.jpg) (photograph by Carl Montgomery, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "issykkul",
+  "country": "Kyrgyzstan",
+  "region": "Asia",
+  "map": "Kyrgyzstan",
+  "at": [
+   74.6,
+   41.5
+  ],
+  "near": 3.1,
+  "name": "Lake Issyk-Kul",
+  "year": "2014",
+  "word": "Почта карточкасы",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "credit": "[A363, Kyrgyzstan - panoramio (1)](https://commons.wikimedia.org/wiki/File:A363,_Kyrgyzstan_-_panoramio_%281%29.jpg) (photograph by john panfilov, CC BY 3.0, cropped and tinted)"
+ },
+ {
+  "key": "dilibeach",
+  "country": "Timor-Leste",
+  "region": "Asia",
+  "map": "Timor-Leste",
+  "at": [
+   126,
+   -8.8
+  ],
+  "near": 4.5,
+  "name": "The beach below Cristo Rei, Dili",
+  "year": "2019",
+  "word": "Bilhete postal",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "credit": "[4K UHD Strand Osttimor 2019-08-01](https://commons.wikimedia.org/wiki/File:4K_UHD_Strand_Osttimor_2019-08-01.jpg) (photograph by DrTrumpet, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "laayoune",
+  "country": "Western Sahara",
+  "region": "Africa",
+  "map": "W. Sahara",
+  "at": [
+   -12.2,
+   24.3
+  ],
+  "near": 3.8,
+  "name": "The river at Laayoune",
+  "year": "2010",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "credit": "[Laayoune,Saguia-el-Hamra](https://commons.wikimedia.org/wiki/File:Laayoune,Saguia-el-Hamra.jpg) (photograph by Bertramz, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "bobomosque",
+  "country": "Burkina Faso",
+  "region": "Africa",
+  "map": "Burkina Faso",
+  "at": [
+   -1.8,
+   12.3
+  ],
+  "near": 2.8,
+  "name": "The Grand Mosque of Bobo-Dioulasso",
+  "year": "2007",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[Moschee von Bobo-Dioulasso](https://commons.wikimedia.org/wiki/File:Moschee_von_Bobo-Dioulasso.jpg) (photograph by qiv, CC BY-SA 2.0, cropped and tinted)"
+ },
+ {
+  "key": "faycal",
+  "country": "Guinea",
+  "region": "Africa",
+  "map": "Guinea",
+  "at": [
+   -11.1,
+   10.5
+  ],
+  "near": 2.9,
+  "name": "The Grand Mosque of Conakry",
+  "year": "2025",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "credit": "[Grande Mosquée Fayçal de Conakry 3](https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_Fay%C3%A7al_de_Conakry_3.jpg) (photograph by Mohamed Finando, CC BY 4.0, cropped and tinted)"
+ },
+ {
+  "key": "rivertwo",
+  "country": "Sierra Leone",
+  "region": "Africa",
+  "map": "Sierra Leone",
+  "at": [
+   -11.8,
+   8.5
+  ],
+  "near": 4.1,
+  "name": "A canoe at River No. 2 Beach",
+  "year": "2004",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "credit": "[A Canoe At The River Number 2 - Sierra Leone](https://commons.wikimedia.org/wiki/File:A_Canoe_At_The_River_Number_2_-_Sierra_Leone.JPG) (photograph by Hussein Kefel, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "liberiapalms",
+  "country": "Liberia",
+  "region": "Africa",
+  "map": "Liberia",
+  "at": [
+   -9.4,
+   6.4
+  ],
+  "near": 3.8,
+  "name": "Palms at sunset",
+  "year": "2012",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "credit": "[Liberia, Africa - panoramio (22)](https://commons.wikimedia.org/wiki/File:Liberia,_Africa_-_panoramio_%2822%29.jpg) (photograph by blk24ga, CC BY 3.0, cropped and tinted)"
+ },
+ {
+  "key": "bassambridge",
+  "country": "Côte d'Ivoire",
+  "region": "Africa",
+  "map": "Côte d'Ivoire",
+  "at": [
+   -5.6,
+   7.6
+  ],
+  "near": 2.6,
+  "name": "A footbridge over the lagoon, Grand-Bassam",
+  "year": "2023",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "credit": "[Environnement et biodiversité - Grand Bassam 03](https://commons.wikimedia.org/wiki/File:Environnement_et_biodiversit%C3%A9_-_Grand_Bassam_03.jpg) (photograph by Durand ndri, CC BY-SA 4.0, cropped and tinted)"
  }
 ]
