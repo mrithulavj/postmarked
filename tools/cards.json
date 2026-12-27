@@ -4235,7 +4235,7 @@
    7.2
   ],
   "near": 1.9,
-  "name": "A stranded fishing boat",
+  "name": "A fishing boat ashore, Margarita Island",
   "year": "2014",
   "word": "Tarjeta postal",
   "type": "pc",
@@ -4338,5 +4338,385 @@
   "wax": "#c98a2b",
   "paper": "#f7f0df",
   "credit": "[04. Playa Pocitos Pano](https://commons.wikimedia.org/wiki/File:04._Playa_Pocitos_Pano.jpg) (photograph by Elemaki, CC BY 3.0, cropped and tinted)"
+ },
+ {
+  "key": "miscanti",
+  "country": "Chile",
+  "region": "Americas",
+  "map": "Chile",
+  "at": [
+   -71.2,
+   -35.9
+  ],
+  "near": 2.1,
+  "name": "Laguna Miscanti, Atacama",
+  "year": "2016",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "credit": "[Laguna Miscanti, Chile, 2016-02-08, DD 32](https://commons.wikimedia.org/wiki/File:Laguna_Miscanti,_Chile,_2016-02-08,_DD_32.JPG) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "whalebone",
+  "country": "Falkland Islands",
+  "region": "Americas",
+  "map": "Falkland Is.",
+  "at": [
+   -59.4,
+   -51.7
+  ],
+  "near": 4.5,
+  "name": "Christ Church Cathedral, Stanley",
+  "year": "2016",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[FAL-2016-Stanley, Falkland Islands–Christ Church Cathedral](https://commons.wikimedia.org/wiki/File:FAL-2016-Stanley,_Falkland_Islands%E2%80%93Christ_Church_Cathedral.jpg) (photograph by Godot13, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "hannglacier",
+  "country": "Greenland",
+  "region": "Americas",
+  "map": "Greenland",
+  "at": [
+   -42,
+   73.2
+  ],
+  "near": 1.5,
+  "name": "Hann Glacier",
+  "year": "2016",
+  "word": "Postkort",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "credit": "[Hann glacier](https://commons.wikimedia.org/wiki/File:Hann_glacier.jpg) (photograph by Clemens Stockner, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "beachhuts",
+  "country": "Sweden",
+  "region": "Europe",
+  "map": "Sweden",
+  "at": [
+   16.1,
+   62.4
+  ],
+  "near": 2.4,
+  "name": "Red boat huts at Stångehuvud",
+  "year": "2017",
+  "word": "Brevkort",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "credit": "[Beach huts at Stångehuvud 3](https://commons.wikimedia.org/wiki/File:Beach_huts_at_St%C3%A5ngehuvud_3.jpg) (photograph by W.carter, CC0, cropped and tinted)"
+ },
+ {
+  "key": "hillofcrosses",
+  "country": "Lithuania",
+  "region": "Europe",
+  "map": "Lithuania",
+  "at": [
+   23.9,
+   55.3
+  ],
+  "near": 4.3,
+  "name": "The Hill of Crosses, Šiauliai",
+  "year": "2012",
+  "word": "Atvirukas",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "credit": "[Colina de las Cruces, Lituania, 2012-08-09, DD 12](https://commons.wikimedia.org/wiki/File:Colina_de_las_Cruces,_Lituania,_2012-08-09,_DD_12.JPG) (photograph by Diego Delso, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "bienica",
+  "country": "Belarus",
+  "region": "Europe",
+  "map": "Belarus",
+  "at": [
+   28,
+   53.5
+  ],
+  "near": 3,
+  "name": "A painted cottage in Bienica",
+  "year": "2025",
+  "word": "Паштоўка",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "credit": "[2025.05.16 Bienica Benitsa Беніца Беница Maladziečna District Minsk Region Belarus 10](https://commons.wikimedia.org/wiki/File:2025.05.16_Bienica_Benitsa_%D0%91%D0%B5%D0%BD%D1%96%D1%86%D0%B0_%D0%91%D0%B5%D0%BD%D0%B8%D1%86%D0%B0_Maladzie%C4%8Dna_District_Minsk_Region_Belarus_10.jpg) (photograph by Tess Mattew, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "nisfortress",
+  "country": "Serbia",
+  "region": "Europe",
+  "map": "Serbia",
+  "at": [
+   20.8,
+   44.2
+  ],
+  "near": 4.1,
+  "name": "The gate of Niš Fortress",
+  "year": "2011",
+  "word": "Дописна карта",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "credit": "[Niš Fortress, Niš, Serbia](https://commons.wikimedia.org/wiki/File:Ni%C5%A1_Fortress,_Ni%C5%A1,_Serbia.jpg) (photograph by MrPanyGoff, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "kotor",
+  "country": "Montenegro",
+  "region": "Europe",
+  "map": "Montenegro",
+  "at": [
+   19.3,
+   42.8
+  ],
+  "near": 4.5,
+  "name": "The Island of Saint George, Perast",
+  "year": "2009",
+  "word": "Дописна карта",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "credit": "[Wyspa św. Jerzego w Peraście 02](https://commons.wikimedia.org/wiki/File:Wyspa_%C5%9Bw._Jerzego_w_Pera%C5%9Bcie_02.jpg) (photograph by Marcin Konsek, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "decani",
+  "country": "Kosovo",
+  "region": "Europe",
+  "map": "Kosovo",
+  "at": [
+   20.9,
+   42.6
+  ],
+  "near": 4.5,
+  "name": "Visoki Dečani monastery",
+  "year": "2008",
+  "word": "Kartolinë postare",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "credit": "[Visoki Dečani monastery, 2008](https://commons.wikimedia.org/wiki/File:Visoki_De%C4%8Dani_monastery,_2008.jpg) (photograph by a.dombrowski, CC BY-SA 2.0, cropped and tinted)"
+ },
+ {
+  "key": "pelister",
+  "country": "North Macedonia",
+  "region": "Europe",
+  "map": "Macedonia",
+  "at": [
+   21.7,
+   41.6
+  ],
+  "near": 4.5,
+  "name": "The Big Lake, Pelister",
+  "year": "2013",
+  "word": "Поштенска картичка",
+  "type": "tk",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "credit": "[Pogled kon Golemo ezero Pelister](https://commons.wikimedia.org/wiki/File:Pogled_kon_Golemo_ezero_Pelister.jpg) (photograph by Ptahhotep, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "gjipe",
+  "country": "Albania",
+  "region": "Europe",
+  "map": "Albania",
+  "at": [
+   20,
+   41.1
+  ],
+  "near": 4.5,
+  "name": "Gjipe Beach",
+  "year": "2014",
+  "word": "Kartolinë postare",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "credit": "[Gjipe beach, Albania](https://commons.wikimedia.org/wiki/File:Gjipe_beach,_Albania.JPG) (photograph by Pudelek, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "tarnovo",
+  "country": "Bulgaria",
+  "region": "Europe",
+  "map": "Bulgaria",
+  "at": [
+   25.2,
+   42.8
+  ],
+  "near": 3.7,
+  "name": "The old town of Veliko Tarnovo",
+  "year": "2011",
+  "word": "Пощенска карта",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "credit": "[Church of Saints Constantine and Helena Veliko Tarnovo](https://commons.wikimedia.org/wiki/File:Church_of_Saints_Constantine_and_Helena_Veliko_Tarnovo.jpg) (photograph by MrPanyGoff, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "nativity",
+  "country": "Moldova",
+  "region": "Europe",
+  "map": "Moldova",
+  "at": [
+   28.4,
+   47.2
+  ],
+  "near": 4.5,
+  "name": "The Nativity Cathedral, Chișinău",
+  "year": "2016",
+  "word": "Carte poștală",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "credit": "[Nativity Cathedral, Chișinău](https://commons.wikimedia.org/wiki/File:Nativity_Cathedral,_Chi%C8%99in%C4%83u.jpg) (photograph by Pudelek, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "thungen",
+  "country": "Luxembourg",
+  "region": "Europe",
+  "map": "Luxembourg",
+  "at": [
+   6,
+   49.8
+  ],
+  "near": 4.5,
+  "name": "Fort Thüngen at dusk",
+  "year": "2023",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "credit": "[Fuerte Thüngen, ciudad de Luxemburgo, Luxemburgo, 2023-12-16, DD 149-151 HDR](https://commons.wikimedia.org/wiki/File:Fuerte_Th%C3%BCngen,_ciudad_de_Luxemburgo,_Luxemburgo,_2023-12-16,_DD_149-151_HDR.jpg) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "vaduz",
+  "country": "Liechtenstein",
+  "region": "Europe",
+  "map": "Liechtenstein",
+  "at": [
+   9.55,
+   47.16
+  ],
+  "near": 5,
+  "name": "Vaduz Castle",
+  "year": "2022",
+  "word": "Postkarte",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "credit": "[Liechtenstein asv2022-10 img22 Vaduz Schloss](https://commons.wikimedia.org/wiki/File:Liechtenstein_asv2022-10_img22_Vaduz_Schloss.jpg) (photograph by A.Savin, FAL, cropped and tinted)"
+ },
+ {
+  "key": "ordinotown",
+  "country": "Andorra",
+  "region": "Europe",
+  "map": "Andorra",
+  "at": [
+   1.55,
+   42.54
+  ],
+  "near": 5,
+  "name": "The village of Ordino",
+  "year": "2013",
+  "word": "Targeta postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "credit": "[Buildings in Ordino. Andorra 214](https://commons.wikimedia.org/wiki/File:Buildings_in_Ordino._Andorra_214.jpg) (photograph by Luis Miguel Bugallo Sánchez, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "guaita",
+  "country": "San Marino",
+  "region": "Europe",
+  "map": "San Marino",
+  "at": [
+   12.45,
+   43.94
+  ],
+  "near": 5,
+  "name": "Guaita Fortress",
+  "year": "2013",
+  "word": "Cartolina postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "credit": "[Fortress of Guaita 2013-09-19](https://commons.wikimedia.org/wiki/File:Fortress_of_Guaita_2013-09-19.jpg) (photograph by Max_Ryazanov, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "paphos",
+  "country": "Cyprus",
+  "region": "Asia",
+  "map": "Cyprus",
+  "at": [
+   33,
+   34.9
+  ],
+  "near": 4.5,
+  "name": "The harbour fort, Paphos",
+  "year": "2019",
+  "word": "Καρτ ποστάλ",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "credit": "[Fort Paphos in Cyprus](https://commons.wikimedia.org/wiki/File:Fort_Paphos_in_Cyprus.jpg) (photograph by Michal Klajban, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "khorvirap",
+  "country": "Armenia",
+  "region": "Asia",
+  "map": "Armenia",
+  "at": [
+   45,
+   40.2
+  ],
+  "near": 4.5,
+  "name": "Khor Virap and Mount Ararat",
+  "year": "2016",
+  "word": "Բացիկ",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "credit": "[Monasterio Khor Virap, Armenia, 2016-10-01, DD 25](https://commons.wikimedia.org/wiki/File:Monasterio_Khor_Virap,_Armenia,_2016-10-01,_DD_25.jpg) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "bsharri",
+  "country": "Lebanon",
+  "region": "Asia",
+  "map": "Lebanon",
+  "at": [
+   35.9,
+   33.9
+  ],
+  "near": 4.5,
+  "name": "Bsharri, in the Kadisha Valley",
+  "year": "2008",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "credit": "[Bsharri (Becharre, Bsharre) village, Kadisha Valley, Lebanon](https://commons.wikimedia.org/wiki/File:Bsharri_%28Becharre,_Bsharre%29_village,_Kadisha_Valley,_Lebanon.jpg) (photograph by Vyacheslav Argenberg, CC BY 4.0, cropped and tinted)"
  }
 ]
