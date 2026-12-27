@@ -6029,5 +6029,480 @@
   "wax": "#345a8c",
   "paper": "#f3e8d8",
   "credit": "[Maletsunyanefalls](https://commons.wikimedia.org/wiki/File:Maletsunyanefalls.JPG) (photograph by BagelBelt, Public domain, cropped and tinted)"
+ },
+ {
+  "key": "okavango",
+  "country": "Botswana",
+  "region": "Africa",
+  "map": "Botswana",
+  "at": [
+   23.8,
+   -22.1
+  ],
+  "near": 2.2,
+  "name": "Sunrise in the Okavango Delta",
+  "year": "2018",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "credit": "[Salida de sol, delta del Okavango, Botsuana, 2018-08-01, DD 21](https://commons.wikimedia.org/wiki/File:Salida_de_sol,_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_21.jpg) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "sossusvlei",
+  "country": "Namibia",
+  "region": "Africa",
+  "map": "Namibia",
+  "at": [
+   17.1,
+   -22
+  ],
+  "near": 2,
+  "name": "The great dune at Sossusvlei",
+  "year": "2018",
+  "word": "Postkarte",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "credit": "[Duna en Sossusvlei, Namibia, 2018-08-06, DD 002](https://commons.wikimedia.org/wiki/File:Duna_en_Sossusvlei,_Namibia,_2018-08-06,_DD_002.jpg) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "mlilwane",
+  "country": "Eswatini",
+  "region": "Africa",
+  "map": "eSwatini",
+  "at": [
+   31.4,
+   -26.5
+  ],
+  "near": 4.5,
+  "name": "A lake in Mlilwane Wildlife Sanctuary",
+  "year": "2017",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "credit": "[Lake in Mlilwane Wildlife Sanctuary](https://commons.wikimedia.org/wiki/File:Lake_in_Mlilwane_Wildlife_Sanctuary.jpg) (photograph by Bernard Gagnon, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "nosyiranja",
+  "country": "Madagascar",
+  "region": "Africa",
+  "map": "Madagascar",
+  "at": [
+   46.7,
+   -19.3
+  ],
+  "near": 2.2,
+  "name": "A leaning palm on Nosy Iranja",
+  "year": "2025",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "credit": "[Nosy Iranja, Madagascar, 2025-09-17, DD 21](https://commons.wikimedia.org/wiki/File:Nosy_Iranja,_Madagascar,_2025-09-17,_DD_21.jpg) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "blackriver",
+  "country": "Mauritius",
+  "region": "Africa",
+  "map": "Mauritius",
+  "at": [
+   57.55,
+   -20.28
+  ],
+  "near": 5,
+  "name": "Black River Gorges",
+  "year": "2013",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "credit": "[Mauritius Black-River-Gorges-National-Park-01](https://commons.wikimedia.org/wiki/File:Mauritius_Black-River-Gorges-National-Park-01.jpg) (photograph by CEphoto, Uwe Aranas, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "rabaul",
+  "country": "Papua New Guinea",
+  "region": "Oceania",
+  "map": "Papua New Guinea",
+  "at": [
+   144.3,
+   -6.6
+  ],
+  "near": 2.5,
+  "name": "Rabaul and Simpson Harbour",
+  "year": "2012",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "credit": "[Rabaul from Vulcanology Observatory](https://commons.wikimedia.org/wiki/File:Rabaul_from_Vulcanology_Observatory.jpg) (photograph by Stefan Krasowski, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "lungga",
+  "country": "Solomon Islands",
+  "region": "Oceania",
+  "map": "Solomon Is.",
+  "at": [
+   159.1,
+   -7.9
+  ],
+  "near": 4.5,
+  "name": "The Lungga River, Guadalcanal",
+  "year": "2009",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "credit": "[Creek lor lungga - panoramio](https://commons.wikimedia.org/wiki/File:Creek_lor_lungga_-_panoramio.jpg) (photograph by Joshua Fang, CC BY 3.0, cropped and tinted)"
+ },
+ {
+  "key": "isleofpines",
+  "country": "New Caledonia",
+  "region": "Oceania",
+  "map": "New Caledonia",
+  "at": [
+   165.5,
+   -21.3
+  ],
+  "near": 4.5,
+  "name": "The natural pool of Oro, Isle of Pines",
+  "year": "2007",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "credit": "[Ile des Pins - Piscine naturelle d'Oro 1](https://commons.wikimedia.org/wiki/File:Ile_des_Pins_-_Piscine_naturelle_d%27Oro_1.jpg) (photograph by Teuxe, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "haamonga",
+  "country": "Tonga",
+  "region": "Oceania",
+  "map": "Tonga",
+  "at": [
+   -175.2,
+   -21.18
+  ],
+  "near": 5,
+  "name": "The Haʻamonga ʻa Maui trilithon",
+  "year": "2009",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "credit": "[Ha'amonga 'a Maui2](https://commons.wikimedia.org/wiki/File:Ha%27amonga_%27a_Maui2.jpg) (photograph by Sarah Kelemen, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "upolu",
+  "country": "Samoa",
+  "region": "Oceania",
+  "map": "Samoa",
+  "at": [
+   -172.1,
+   -13.75
+  ],
+  "near": 5,
+  "name": "A white beach on Upolu",
+  "year": "2009",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "credit": "[Beach on Upolu Island, Samoa, 2009](https://commons.wikimedia.org/wiki/File:Beach_on_Upolu_Island,_Samoa,_2009.jpg) (photograph by Stephen Glauser, CC BY-SA 2.0, cropped and tinted)"
+ },
+ {
+  "key": "funafuti",
+  "country": "Tuvalu",
+  "region": "Oceania",
+  "map": "Tuvalu",
+  "at": [
+   179.2,
+   -8.52
+  ],
+  "near": 5,
+  "name": "Funafuti atoll from the air",
+  "year": "2011",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "credit": "[Aerial view of Tuvalu’s capital, Funafuti, 2011. Tuvalu is a remote country of low lying atolls, making it vulnerable to climate change. Photo- Lily-Anne Homasi - DFAT (12779656093)](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Tuvalu%E2%80%99s_capital,_Funafuti,_2011._Tuvalu_is_a_remote_country_of_low_lying_atolls,_making_it_vulnerable_to_climate_change._Photo-_Lily-Anne_Homasi_-_DFAT_%2812779656093%29.jpg) (photograph by Lily-Anne Homasi/DFAT, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "nauru",
+  "country": "Nauru",
+  "region": "Oceania",
+  "map": "Nauru",
+  "at": [
+   166.93,
+   -0.53
+  ],
+  "near": 5,
+  "name": "Coral pinnacles in blue water",
+  "year": "2013",
+  "word": "Postkarte",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "credit": "[Living on a Blue Planet - Nauru](https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg) (photograph by Hadi Zaher, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "majuro",
+  "country": "Marshall Islands",
+  "region": "Oceania",
+  "map": "Marshall Islands",
+  "at": [
+   171.2,
+   7.1
+  ],
+  "near": 5,
+  "name": "Blue water between two houses, Majuro",
+  "year": "2000",
+  "word": "Postkarte",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[Building in Majuro, Marshall Islands](https://commons.wikimedia.org/wiki/File:Building_in_Majuro,_Marshall_Islands.jpg) (photograph by mrlins, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "nanmadol",
+  "country": "Micronesia",
+  "region": "Oceania",
+  "map": "Micronesia",
+  "at": [
+   158.2,
+   6.88
+  ],
+  "near": 5,
+  "name": "Nan Madol, Pohnpei",
+  "year": "2011",
+  "word": "Postkarte",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "credit": "[Nan Madol megalithic site, Pohnpei (Federated States of Micronesia) 15](https://commons.wikimedia.org/wiki/File:Nan_Madol_megalithic_site,_Pohnpei_%28Federated_States_of_Micronesia%29_15.jpg) (photograph by NOAA Photo Library, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "rockislands",
+  "country": "Palau",
+  "region": "Oceania",
+  "map": "Palau",
+  "at": [
+   134.58,
+   7.5
+  ],
+  "near": 5,
+  "name": "The Rock Islands from the air",
+  "year": "2016",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "credit": "[Ngerukewid-2016-aerial-view-Luka-Peternel](https://commons.wikimedia.org/wiki/File:Ngerukewid-2016-aerial-view-Luka-Peternel.jpg) (photograph by Luka Peternel, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "fivearch",
+  "country": "Chad",
+  "region": "Africa",
+  "map": "Chad",
+  "at": [
+   18.6,
+   15.3
+  ],
+  "near": 1.8,
+  "name": "Five Arch Rock, Ennedi",
+  "year": "2015",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "credit": "[Five Arch Rock in the Ennedi Mountains - northeastern Chad 2015](https://commons.wikimedia.org/wiki/File:Five_Arch_Rock_in_the_Ennedi_Mountains_-_northeastern_Chad_2015.jpg) (photograph by David Stanley, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "mondayfalls",
+  "country": "Paraguay",
+  "region": "Americas",
+  "map": "Paraguay",
+  "at": [
+   -58.4,
+   -23.2
+  ],
+  "near": 2.5,
+  "name": "The Monday Falls",
+  "year": "",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "credit": "[Monday Falls in Paraguay](https://commons.wikimedia.org/wiki/File:Monday_Falls_in_Paraguay.jpg) (photograph by FF MM, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "lemaire",
+  "country": "Antarctica",
+  "region": "Antarctica",
+  "map": "Antarctica",
+  "at": [
+   83.1,
+   -84.8
+  ],
+  "near": 1.4,
+  "name": "The Lemaire Channel",
+  "year": "2005",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "credit": "[00 3324 Lemaire Channel - Antarctic](https://commons.wikimedia.org/wiki/File:00_3324_Lemaire_Channel_-_Antarctic.jpg) (photograph by W. Bulach, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "eratap",
+  "country": "Vanuatu",
+  "region": "Oceania",
+  "map": "Vanuatu",
+  "at": [
+   166.9,
+   -15.2
+  ],
+  "near": 4.5,
+  "name": "The beach at Eratap, Efate",
+  "year": "2008",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "credit": "[Eratap, Efate, Vanuatu, 13 April 2008](https://commons.wikimedia.org/wiki/File:Eratap,_Efate,_Vanuatu,_13_April_2008.jpg) (photograph by Phillip Capper, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "kiribatipalms",
+  "country": "Kiribati",
+  "region": "Oceania",
+  "map": "Kiribati",
+  "at": [
+   173.0,
+   1.4
+  ],
+  "near": 5,
+  "name": "A thatched house by the lagoon",
+  "year": "2013",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "credit": "[Kiribati Adaptation Program (10707136963)](https://commons.wikimedia.org/wiki/File:Kiribati_Adaptation_Program_%2810707136963%29.jpg) (photograph by Department of Foreign Affairs and Trade, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "berbera",
+  "country": "Somalia",
+  "region": "Africa",
+  "map": "Somalia",
+  "at": [
+   45.7,
+   4.7
+  ],
+  "near": 2.3,
+  "name": "Berbera and the Gulf of Aden",
+  "year": "2011",
+  "word": "Cartolina postale",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "credit": "[Berbera Somaliland view northeast](https://commons.wikimedia.org/wiki/File:Berbera_Somaliland_view_northeast.JPG) (photograph by Brian Dell, CC0, cropped and tinted)"
+ },
+ {
+  "key": "boali",
+  "country": "Central African Republic",
+  "region": "Africa",
+  "map": "Central African Rep.",
+  "at": [
+   20.4,
+   6.5
+  ],
+  "near": 2.2,
+  "name": "The Boali Falls",
+  "year": "2021",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "credit": "[Chute boali](https://commons.wikimedia.org/wiki/File:Chute_boali.jpg) (photograph by Kondotikodro, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "malabo",
+  "country": "Equatorial Guinea",
+  "region": "Africa",
+  "map": "Eq. Guinea",
+  "at": [
+   10.4,
+   1.6
+  ],
+  "near": 4.5,
+  "name": "Gardens in Malabo",
+  "year": "2015",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "credit": "[Malabo2015 (15890406064)](https://commons.wikimedia.org/wiki/File:Malabo2015_%2815890406064%29.jpg) (photograph by Ben Sutherland, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "caogrande",
+  "country": "São Tomé and Príncipe",
+  "region": "Africa",
+  "map": "São Tomé and Príncipe",
+  "at": [
+   6.6,
+   0.2
+  ],
+  "near": 5,
+  "name": "Pico Cão Grande",
+  "year": "2012",
+  "word": "Bilhete postal",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "credit": "[2012SaoTome-308 (8042899981)](https://commons.wikimedia.org/wiki/File:2012SaoTome-308_%288042899981%29.jpg) (photograph by Helena Van Eykeren, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "sourcedargent",
+  "country": "Seychelles",
+  "region": "Africa",
+  "map": "Seychelles",
+  "at": [
+   55.45,
+   -4.68
+  ],
+  "near": 5,
+  "name": "Anse Source d'Argent, La Digue",
+  "year": "2008",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "credit": "[Anse Source d'Argent 2-La Digue](https://commons.wikimedia.org/wiki/File:Anse_Source_d%27Argent_2-La_Digue.jpg) (photograph by Tobias Alt, Tobi 87, CC BY-SA 4.0, cropped and tinted)"
  }
 ]
