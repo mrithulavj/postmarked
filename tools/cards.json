@@ -3314,5 +3314,45 @@
   "paper": "#f3e8d8",
   "env": "#d9b27c",
   "credit": "[Sénégal Saint-Louis - Arrivée du courrier du fleuve - Edmond Fortier - btv1b10123818m](https://commons.wikimedia.org/wiki/File:S%C3%A9n%C3%A9gal_Saint-Louis_-_Arriv%C3%A9e_du_courrier_du_fleuve_-_Edmond_Fortier_-_btv1b10123818m.jpg) (Wikimedia Commons, Fortier, public domain)"
+ },
+ {
+  "key": "banjul",
+  "country": "Gambia",
+  "region": "Africa",
+  "map": "Gambia",
+  "at": [
+   -15.4,
+   13.5
+  ],
+  "near": 4.5,
+  "name": "Sailing for the river, Bathurst (now Banjul)",
+  "year": "",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "env": "#e9b567",
+  "credit": "[Vintage postcards BATHURST Gambia 1](https://commons.wikimedia.org/wiki/File:Vintage_postcards_BATHURST_Gambia_1.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+ },
+ {
+  "key": "zinder",
+  "country": "Niger",
+  "region": "Africa",
+  "map": "Niger",
+  "at": [
+   9.3,
+   17.3
+  ],
+  "near": 1.8,
+  "name": "A gathering beneath the walls of Zinder",
+  "year": "1922",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "env": "#3d7a80",
+  "credit": "[18 cartes postales de Zinder (Niger), don 1922 - btv1b77022175 (10 of 17)](https://commons.wikimedia.org/wiki/File:18_cartes_postales_de_Zinder_(Niger),_don_1922_-_btv1b77022175_(10_of_17).jpg) (Wikimedia Commons, , public domain)"
  }
 ]
