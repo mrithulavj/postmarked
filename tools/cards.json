@@ -159,7 +159,8 @@
   "paper": "#f7f0df",
   "credit": "[Hagia Sophia, Constantinople, Turkey, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Hagia_Sophia%2C_Constantinople%2C_Turkey%2C_ca._1897.jpg) (Public domain)",
   "env": "#9dc0df",
-  "region": "Asia"
+  "region": "Asia",
+  "retired": true
  },
  {
   "key": "bosphorus",
@@ -180,7 +181,8 @@
   "paper": "#f3e8d8",
   "credit": "[Bosphorus, Rumelian & Anatolian Citadels, Constantinople, Turkey, ca. 1899.jpg](https://commons.wikimedia.org/wiki/File:Bosphorus%2C_Rumelian_%26_Anatolian_Citadels%2C_Constantinople%2C_Turkey%2C_ca._1899.jpg) (Public domain)",
   "env": "#e8a998",
-  "region": "Asia"
+  "region": "Asia",
+  "retired": true
  },
  {
   "key": "fjaerland",
@@ -201,7 +203,8 @@
   "paper": "#f5f1e6",
   "credit": "[Flickr - …trialsanderrors - Mundal, Fjaerland, Sognefjord, Norway, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Mundal%2C_Fjaerland%2C_Sognefjord%2C_Norway%2C_ca._1897.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
   "env": "#5b7f86",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "glacier",
@@ -222,7 +225,8 @@
   "paper": "#efe9d8",
   "credit": "[Loen, Kjenndalsbreen, Nordfjord, Norway, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Loen%2C_Kjenndalsbreen%2C_Nordfjord%2C_Norway%2C_ca._1897.jpg) (Public domain)",
   "env": "#2f4d5c",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "peles",
@@ -265,7 +269,8 @@
   "paper": "#f3e8d8",
   "credit": "[Flickr - …trialsanderrors - Richelieu Stairs, Odessa, Ukraine, Russian Empire, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Richelieu_Stairs%2C_Odessa%2C_Ukraine%2C_Russian_Empire%2C_ca._1895.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
   "env": "#b9a6cf",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "vienna",
@@ -308,7 +313,8 @@
   "credit": "[City hall, Rothenburg ob der Tauber, Bavaria, Germany, 1890s.jpg](https://commons.wikimedia.org/wiki/File:City_hall%2C_Rothenburg_ob_der_Tauber%2C_Bavaria%2C_Germany%2C_1890s.jpg) (Public domain)",
   "focus": 0.35,
   "env": "#e9b567",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "heidelberg",
@@ -329,7 +335,8 @@
   "paper": "#f3e8d8",
   "credit": "[Heidelberg, seen from the Terrace, Germany, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Heidelberg%2C_seen_from_the_Terrace%2C_Germany%2C_1890s.jpg) (Public domain)",
   "env": "#6f9a5b",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "amsterdam",
@@ -350,7 +357,8 @@
   "paper": "#f5f1e6",
   "credit": "[Groen Burgwal, Amsterdam, North Holland, the Netherlands, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Groen_Burgwal%2C_Amsterdam%2C_North_Holland%2C_the_Netherlands%2C_1890s.jpg) (Public domain)",
   "env": "#27506b",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "dordrecht",
@@ -372,7 +380,8 @@
   "credit": "[Dam and Maashaven, Dordrecht, Holland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Dam_and_Maashaven%2C_Dordrecht%2C_Holland%2C_1890s.jpg) (Public domain)",
   "focus": 0.35,
   "env": "#a9c4d6",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "taj",
@@ -443,7 +452,8 @@
   "paper": "#f5f1e6",
   "credit": "[Doge's Palace and piazzetta, Venice, Italy, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Doge%27s_Palace_and_piazzetta%2C_Venice%2C_Italy%2C_1890s.jpg) (Public domain)",
   "env": "#7fb9bd",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "rio",
@@ -513,7 +523,8 @@
   "paper": "#f3e8d8",
   "credit": "[Lugano, San Salvatore, Ticino, Switzerland, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Lugano%2C_San_Salvatore%2C_Ticino%2C_Switzerland%2C_ca._1895.jpg) (Public domain)",
   "env": "#b9c7dc",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "glendalough",
@@ -534,7 +545,8 @@
   "paper": "#f5f1e6",
   "credit": "[Glendalough, County Wicklow, Ireland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Glendalough%2C_County_Wicklow%2C_Ireland%2C_1890s.jpg) (Public domain)",
   "env": "#4d7a4f",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "acropolis",
@@ -561,7 +573,8 @@
    0.95
   ],
   "env": "#8fb4dc",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "canefield",
@@ -589,7 +602,8 @@
   ],
   "focus": 0.8,
   "env": "#f0b06a",
-  "region": "Americas"
+  "region": "Americas",
+  "retired": true
  },
  {
   "key": "copenhagen",
@@ -631,7 +645,8 @@
   "paper": "#f5f1e6",
   "credit": "[Dunottar Castle, Stonehaven, Scotland, 1890s.jpg](https://commons.wikimedia.org/wiki/File:Dunottar_Castle%2C_Stonehaven%2C_Scotland%2C_1890s.jpg) (Public domain)",
   "env": "#6d7fa3",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "teahouse",
@@ -679,7 +694,8 @@
   "paper": "#f7f0df",
   "credit": "[Flickr - …trialsanderrors - The harbor, San Sebastián, Basque Country, Spain, ca. 1898.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_The_harbor%2C_San_Sebasti%C3%A1n%2C_Basque_Country%2C_Spain%2C_ca._1898.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
   "env": "#f2a58c",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "cairns",
@@ -790,7 +806,8 @@
   "wax": "#a3352a",
   "paper": "#efe9d8",
   "env": "#e3b7bd",
-  "credit": "[Buenos Aires. Plaza Libertad](https://www.loc.gov/pictures/item/2017656789/) (Library of Congress, no known restrictions)"
+  "credit": "[Buenos Aires. Plaza Libertad](https://www.loc.gov/pictures/item/2017656789/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "nassau",
@@ -956,7 +973,8 @@
   "wax": "#c98a2b",
   "paper": "#efe9d8",
   "env": "#3d7a80",
-  "credit": "[National Theatre, Prague, Bohemia, Austro-Hungary](https://www.loc.gov/pictures/item/2002708489/) (Library of Congress, no known restrictions)"
+  "credit": "[National Theatre, Prague, Bohemia, Austro-Hungary](https://www.loc.gov/pictures/item/2002708489/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "santodomingo",
@@ -1038,7 +1056,8 @@
   "wax": "#345a8c",
   "paper": "#efe9d8",
   "env": "#31577f",
-  "credit": "[The new cathedral, Helsingfors, Russia, i.e., Helsinki, Finland](https://www.loc.gov/pictures/item/2001697412/) (Library of Congress, no known restrictions)"
+  "credit": "[The new cathedral, Helsingfors, Russia, i.e., Helsinki, Finland](https://www.loc.gov/pictures/item/2001697412/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "stgeorges",
@@ -1121,7 +1140,8 @@
   "wax": "#3f7d4c",
   "paper": "#efe9d8",
   "env": "#8f86b5",
-  "credit": "[Reykjavik](https://www.loc.gov/pictures/item/2025710652/) (Library of Congress, no known restrictions)"
+  "credit": "[Reykjavik](https://www.loc.gov/pictures/item/2025710652/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "kingston",
@@ -1162,7 +1182,8 @@
   "wax": "#c98a2b",
   "paper": "#f3e8d8",
   "env": "#7fb9bd",
-  "credit": "[Panorama by the quay, Riga, Russia, (i.e., Latvia)](https://www.loc.gov/pictures/item/2001697480/) (Library of Congress, no known restrictions)"
+  "credit": "[Panorama by the quay, Riga, Russia, (i.e., Latvia)](https://www.loc.gov/pictures/item/2001697480/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "mexicocity",
@@ -1287,7 +1308,8 @@
   "wax": "#b5667c",
   "paper": "#efe9d8",
   "env": "#e3b7bd",
-  "credit": "[Csorber (i.e., Csorba) See, Tatra, Austro-Hungary](https://www.loc.gov/pictures/item/2002710902/) (Library of Congress, no known restrictions)"
+  "credit": "[Csorber (i.e., Csorba) See, Tatra, Austro-Hungary](https://www.loc.gov/pictures/item/2002710902/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "paramaribo",
@@ -1475,7 +1497,8 @@
   "wax": "#c98a2b",
   "paper": "#f7f0df",
   "env": "#a8c98f",
-  "credit": "[Mostar, with old Narenta Bridge, Herzegowina, Austro-Hungary](https://www.loc.gov/pictures/item/2002710851/) (Library of Congress, no known restrictions)"
+  "credit": "[Mostar, with old Narenta Bridge, Herzegowina, Austro-Hungary](https://www.loc.gov/pictures/item/2002710851/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "sofia",
@@ -1537,7 +1560,8 @@
   "wax": "#3f7d4c",
   "paper": "#efe9d8",
   "env": "#31577f",
-  "credit": "[Pletvicerseen (i.e., Plitvice Lake), Ermitensee, Croatia, Austro-Hungary](https://www.loc.gov/pictures/item/2002710744/) (Library of Congress, no known restrictions)"
+  "credit": "[Pletvicerseen (i.e., Plitvice Lake), Ermitensee, Croatia, Austro-Hungary](https://www.loc.gov/pictures/item/2002710744/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "quito",
@@ -1641,7 +1665,8 @@
   "wax": "#3f7d4c",
   "paper": "#f7f0df",
   "env": "#b9a6cf",
-  "credit": "[Monte Carlo, from Fort Antoine, Monaco (Riviera)](https://www.loc.gov/pictures/item/2002715106/) (Library of Congress, no known restrictions)"
+  "credit": "[Monte Carlo, from Fort Antoine, Monaco (Riviera)](https://www.loc.gov/pictures/item/2002715106/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "cetinje",
@@ -1682,7 +1707,8 @@
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
   "env": "#8cc0b0",
-  "credit": "[The Late Royal Castle, Warsaw, Russia (i.e. Warsaw, Poland)](https://www.loc.gov/pictures/item/2001697530/) (Library of Congress, no known restrictions)"
+  "credit": "[The Late Royal Castle, Warsaw, Russia (i.e. Warsaw, Poland)](https://www.loc.gov/pictures/item/2001697530/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "belgrade",
@@ -1785,7 +1811,8 @@
   "wax": "#c98a2b",
   "paper": "#efe9d8",
   "env": "#e3b7bd",
-  "credit": "[Town and fortress, Tiflis, Russia, (Tbilisi, Georgia)](https://www.loc.gov/pictures/item/2001697511/) (Library of Congress, no known restrictions)"
+  "credit": "[Town and fortress, Tiflis, Russia, (Tbilisi, Georgia)](https://www.loc.gov/pictures/item/2001697511/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "jaffa",
@@ -1805,7 +1832,8 @@
   "wax": "#b5667c",
   "paper": "#f7f0df",
   "env": "#ee9f6e",
-  "credit": "[Barque et Bateliers de Jaffa](https://www.loc.gov/pictures/item/2017650150/) (Library of Congress, no known restrictions)"
+  "credit": "[Barque et Bateliers de Jaffa](https://www.loc.gov/pictures/item/2017650150/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "jerash",
@@ -1887,7 +1915,8 @@
   "wax": "#c98a2b",
   "paper": "#f7f0df",
   "env": "#f0b06a",
-  "credit": "[St. Basil Cathedral, Moscow, Russia](https://www.loc.gov/pictures/item/90713169/) (Library of Congress, no known restrictions)"
+  "credit": "[St. Basil Cathedral, Moscow, Russia](https://www.loc.gov/pictures/item/90713169/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "sanmarino",
@@ -1928,7 +1957,8 @@
   "wax": "#a3352a",
   "paper": "#f5f1e6",
   "env": "#e9b567",
-  "credit": "[General view and Minaret of the Bride, Damascus, Holy Land, (i.e. Syria)](https://www.loc.gov/pictures/item/2002724978/) (Library of Congress, no known restrictions)"
+  "credit": "[General view and Minaret of the Bride, Damascus, Holy Land, (i.e. Syria)](https://www.loc.gov/pictures/item/2002724978/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "phnompenh",
@@ -2050,7 +2080,8 @@
   "wax": "#345a8c",
   "paper": "#f3e8d8",
   "env": "#27506b",
-  "credit": "[Tekin yurts, Bairam-Ali area, Turkmenistan](https://www.loc.gov/pictures/item/2018681228/) (Library of Congress, no known restrictions)"
+  "credit": "[Tekin yurts, Bairam-Ali area, Turkmenistan](https://www.loc.gov/pictures/item/2018681228/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "montevideo",
@@ -2091,7 +2122,8 @@
   "wax": "#b5667c",
   "paper": "#efe9d8",
   "env": "#8f86b5",
-  "credit": "[Hazrat-i-Hizr mosque. Samarkand](https://www.loc.gov/pictures/item/2018680107/) (Library of Congress, no known restrictions)"
+  "credit": "[Hazrat-i-Hizr mosque. Samarkand](https://www.loc.gov/pictures/item/2018680107/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "stpeters",
@@ -2132,7 +2164,8 @@
   "wax": "#a3352a",
   "paper": "#f7f0df",
   "env": "#b9a6cf",
-  "credit": "[Valletta - Malta - Entrance Grand Harbour](https://www.loc.gov/pictures/item/2025713609/) (Library of Congress, no known restrictions)"
+  "credit": "[Valletta - Malta - Entrance Grand Harbour](https://www.loc.gov/pictures/item/2025713609/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "edengardens",
@@ -2152,7 +2185,8 @@
   "wax": "#3f7d4c",
   "paper": "#f3e8d8",
   "env": "#7fb9bd",
-  "credit": "[Calcutta Eden Garden with Burmese pagoda](https://www.loc.gov/pictures/item/2017658186/) (Library of Congress, no known restrictions)"
+  "credit": "[Calcutta Eden Garden with Burmese pagoda](https://www.loc.gov/pictures/item/2017658186/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "mandalay",
@@ -2233,7 +2267,8 @@
   "wax": "#a3352a",
   "paper": "#f3e8d8",
   "env": "#8fb4dc",
-  "credit": "[Ceylon. Colombo. Street Scene](https://www.loc.gov/pictures/item/2017657635/) (Library of Congress, no known restrictions)"
+  "credit": "[Ceylon. Colombo. Street Scene](https://www.loc.gov/pictures/item/2017657635/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "saigon",
@@ -2467,7 +2502,8 @@
   "wax": "#3f7d4c",
   "paper": "#f7f0df",
   "env": "#a8c98f",
-  "credit": "[The harbor and admiralty, Algiers, Algeria](https://www.loc.gov/pictures/item/2001696369/) (Library of Congress, no known restrictions)"
+  "credit": "[The harbor and admiralty, Algiers, Algeria](https://www.loc.gov/pictures/item/2001696369/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "tripoli",
@@ -2487,7 +2523,8 @@
   "wax": "#345a8c",
   "paper": "#f3e8d8",
   "env": "#3f6b45",
-  "credit": "[Tripoli - Lybia](https://www.loc.gov/pictures/item/2025713563/) (Library of Congress, no known restrictions)"
+  "credit": "[Tripoli - Lybia](https://www.loc.gov/pictures/item/2025713563/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "tangier",
@@ -2548,7 +2585,8 @@
   "wax": "#a3352a",
   "paper": "#f7f0df",
   "env": "#9dc0df",
-  "credit": "[Bab Suika-Suker Square, Tunis, Tunisia](https://www.loc.gov/pictures/item/2001699385/) (Library of Congress, no known restrictions)"
+  "credit": "[Bab Suika-Suker Square, Tunis, Tunisia](https://www.loc.gov/pictures/item/2001699385/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "elmina",
@@ -2757,7 +2795,8 @@
   "wax": "#3f7d4c",
   "paper": "#efe9d8",
   "env": "#e3b7bd",
-  "credit": "[Government Avenue, Cape Town](https://www.loc.gov/pictures/item/2017657655/) (Library of Congress, no known restrictions)"
+  "credit": "[Government Avenue, Cape Town](https://www.loc.gov/pictures/item/2017657655/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "greatzimbabwe",
@@ -3005,7 +3044,8 @@
   "wax": "#345a8c",
   "paper": "#f5f1e6",
   "env": "#e6c27a",
-  "credit": "[Veldes, general view, Carniola, Austro-Hungary](https://www.loc.gov/pictures/item/2002710717/) (Library of Congress, no known restrictions)"
+  "credit": "[Veldes, general view, Carniola, Austro-Hungary](https://www.loc.gov/pictures/item/2002710717/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "asuncion",
@@ -6504,5 +6544,689 @@
   "wax": "#345a8c",
   "paper": "#f5f1e6",
   "credit": "[Anse Source d'Argent 2-La Digue](https://commons.wikimedia.org/wiki/File:Anse_Source_d%27Argent_2-La_Digue.jpg) (photograph by Tobias Alt, Tobi 87, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "santorini",
+  "country": "Greece",
+  "region": "Europe",
+  "map": "Greece",
+  "at": [
+   22.5,
+   39.3
+  ],
+  "near": 3,
+  "name": "A blue-domed church in Emporio, Santorini",
+  "year": "2012",
+  "word": "Καρτ ποστάλ",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "credit": "[07-17-2012 - Emborio - Emporio - Santorini - Greece - 21](https://commons.wikimedia.org/wiki/File:07-17-2012_-_Emborio_-_Emporio_-_Santorini_-_Greece_-_21.jpg) (photograph by Norbert Nagel, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "medenine",
+  "country": "Tunisia",
+  "region": "Africa",
+  "map": "Tunisia",
+  "at": [
+   9.5,
+   34.1
+  ],
+  "near": 3.3,
+  "name": "The old granaries of Medenine",
+  "year": "2025",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "credit": "[Gasr Mednine 5](https://commons.wikimedia.org/wiki/File:Gasr_Mednine_5.jpg) (photograph by Cheima fezzani, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "poppies",
+  "country": "Czechia",
+  "region": "Europe",
+  "map": "Czechia",
+  "at": [
+   15.3,
+   49.8
+  ],
+  "near": 4,
+  "name": "Poppies near Koryčany",
+  "year": "2022",
+  "word": "Dopisnice",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "credit": "[Czech Republic - landscape near Koryčany](https://commons.wikimedia.org/wiki/File:Czech_Republic_-_landscape_near_Kory%C4%8Dany.jpg) (photograph by Pudelek, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "aguelmim",
+  "country": "Algeria",
+  "region": "Africa",
+  "map": "Algeria",
+  "at": [
+   2.6,
+   28.1
+  ],
+  "near": 1.5,
+  "name": "Aguelmim Lake, Tikjda",
+  "year": "2014",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "credit": "[The Aguelmim Lake, Tikjda, Algeria](https://commons.wikimedia.org/wiki/File:The_Aguelmim_Lake,_Tikjda,_Algeria.jpg) (photograph by KEBIR, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "leptis",
+  "country": "Libya",
+  "region": "Africa",
+  "map": "Libya",
+  "at": [
+   18,
+   27
+  ],
+  "near": 1.6,
+  "name": "Roman ruins at Leptis Magna",
+  "year": "2016",
+  "word": "Cartolina postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "credit": "[00IMGL4379](https://commons.wikimedia.org/wiki/File:00IMGL4379.jpg) (photograph by Abdulfatah Amr, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "toothtemple",
+  "country": "Sri Lanka",
+  "region": "Asia",
+  "map": "Sri Lanka",
+  "at": [
+   80.7,
+   7.7
+  ],
+  "near": 4.3,
+  "name": "The Temple of the Tooth, Kandy",
+  "year": "2020",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "credit": "[SL Kandy asv2020-01 img34 Sacred Tooth Temple](https://commons.wikimedia.org/wiki/File:SL_Kandy_asv2020-01_img34_Sacred_Tooth_Temple.jpg) (photograph by A.Savin, FAL, cropped and tinted)"
+ },
+ {
+  "key": "neuschwanstein",
+  "country": "Germany",
+  "region": "Europe",
+  "map": "Germany",
+  "at": [
+   10.3,
+   51
+  ],
+  "near": 3,
+  "name": "Neuschwanstein Castle",
+  "year": "2025",
+  "word": "Postkarte",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "credit": "[Schwangau - Schloss Neuschwanstein (b)](https://commons.wikimedia.org/wiki/File:Schwangau_-_Schloss_Neuschwanstein_%28b%29.JPG) (photograph by C.Stadler/Bwag, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "monacoharbour",
+  "country": "Monaco",
+  "region": "Europe",
+  "map": "Monaco",
+  "at": [
+   7.42,
+   43.74
+  ],
+  "near": 5,
+  "name": "The harbour from La Turbie",
+  "year": "2011",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[Hafen und Felsen von Monaco-La Turbie](https://commons.wikimedia.org/wiki/File:Hafen_und_Felsen_von_Monaco-La_Turbie.jpg) (photograph by Tobi 87, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "malecon",
+  "country": "Cuba",
+  "region": "Americas",
+  "map": "Cuba",
+  "at": [
+   -79,
+   21.9
+  ],
+  "near": 2.6,
+  "name": "A classic car on the Malecón, Havana",
+  "year": "2017",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "credit": "[AvMalecon-LaHabanaCuba-04735](https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg) (photograph by Ezarate This is a retouched picture, which means that it has, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "helsinkicath",
+  "country": "Finland",
+  "region": "Europe",
+  "map": "Finland",
+  "at": [
+   26.1,
+   64.3
+  ],
+  "near": 2.6,
+  "name": "Helsinki Cathedral",
+  "year": "2013",
+  "word": "Postikortti",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "credit": "[Helsinki July 2013-27a](https://commons.wikimedia.org/wiki/File:Helsinki_July_2013-27a.jpg) (photograph by Alvesgaspar, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "habonim",
+  "country": "Israel",
+  "region": "Asia",
+  "map": "Israel",
+  "at": [
+   35,
+   31.5
+  ],
+  "near": 4.5,
+  "name": "A shipwreck off Habonim Beach",
+  "year": "2018",
+  "word": "גלויה",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "credit": "[Habonim-Dor Beach](https://commons.wikimedia.org/wiki/File:Habonim-Dor_Beach.jpg) (photograph by טל שמע, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "tbilisi",
+  "country": "Georgia",
+  "region": "Asia",
+  "map": "Georgia",
+  "at": [
+   43.5,
+   42.2
+  ],
+  "near": 4.2,
+  "name": "The Kura River at Tbilisi",
+  "year": "2014",
+  "word": "საფოსტო ბარათი",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "credit": "[2014 Tbilisi, Widok z Mostu Pokoju na rzekę Kura i jej okolice (05)](https://commons.wikimedia.org/wiki/File:2014_Tbilisi,_Widok_z_Mostu_Pokoju_na_rzek%C4%99_Kura_i_jej_okolice_%2805%29.jpg) (photograph by Marcin Konsek, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "chillon",
+  "country": "Switzerland",
+  "region": "Europe",
+  "map": "Switzerland",
+  "at": [
+   8.2,
+   46.8
+  ],
+  "near": 4,
+  "name": "Chillon Castle, Lake Geneva",
+  "year": "2024",
+  "word": "Postkarte",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "credit": "[Château de Chillon - Veytaux 12](https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Chillon_-_Veytaux_12.jpg) (photograph by Llez, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "digermulen",
+  "country": "Norway",
+  "region": "Europe",
+  "map": "Norway",
+  "at": [
+   8.5,
+   61
+  ],
+  "near": 2.4,
+  "name": "Autumn at Digermulen, Hinnøya",
+  "year": "2015",
+  "word": "Brevkort",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "credit": "[Boat with autumny mountains at Digermulen, Hinnøya, Norway, Norway, 2015 September](https://commons.wikimedia.org/wiki/File:Boat_with_autumny_mountains_at_Digermulen,_Hinn%C3%B8ya,_Norway,_Norway,_2015_September.jpg) (photograph by Ximonic, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "zliechov",
+  "country": "Slovakia",
+  "region": "Europe",
+  "map": "Slovakia",
+  "at": [
+   19.5,
+   48.7
+  ],
+  "near": 4.5,
+  "name": "Morning mist in Zliechov",
+  "year": "2015",
+  "word": "Dopisnica",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "credit": "[Kostol sv. Vavrinca, Zliechov](https://commons.wikimedia.org/wiki/File:Kostol_sv._Vavrinca,_Zliechov.jpg) (photograph by Volodka22, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "dubrovnik",
+  "country": "Croatia",
+  "region": "Europe",
+  "map": "Croatia",
+  "at": [
+   16.6,
+   45
+  ],
+  "near": 4.4,
+  "name": "The old town of Dubrovnik",
+  "year": "2014",
+  "word": "Dopisnica",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "credit": "[Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07](https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG) (photograph by Diego Delso, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "vistula",
+  "country": "Poland",
+  "region": "Europe",
+  "map": "Poland",
+  "at": [
+   19.3,
+   52.1
+  ],
+  "near": 2.7,
+  "name": "The lower Vistula valley",
+  "year": "2022",
+  "word": "Karta pocztowa",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "credit": "[Dolina-dolnej-wisly-2](https://commons.wikimedia.org/wiki/File:Dolina-dolnej-wisly-2.jpg) (photograph by Mariusz Guć, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "riomaggiore",
+  "country": "Italy",
+  "region": "Europe",
+  "map": "Italy",
+  "at": [
+   12.3,
+   43
+  ],
+  "near": 2.8,
+  "name": "Riomaggiore, Cinque Terre",
+  "year": "2023",
+  "word": "Cartolina postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "credit": "[Riomaggiore From Ferry Cinque Terre Italy Sep23 A7C 07414](https://commons.wikimedia.org/wiki/File:Riomaggiore_From_Ferry_Cinque_Terre_Italy_Sep23_A7C_07414.jpg) (photograph by This Photo was taken by Timothy A. Gonsalves. Feel free to u, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "dingle",
+  "country": "Ireland",
+  "region": "Europe",
+  "map": "Ireland",
+  "at": [
+   -8,
+   53.3
+  ],
+  "near": 3.2,
+  "name": "Dingle Lighthouse",
+  "year": "2019",
+  "word": "Cárta poist",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "credit": "[2019-07-20-Dingle Lighthouse-0673](https://commons.wikimedia.org/wiki/File:2019-07-20-Dingle_Lighthouse-0673.jpg) (photograph by Superbass, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "basilcath",
+  "country": "Russia",
+  "region": "Europe",
+  "map": "Russia",
+  "at": [
+   95.7,
+   65.9
+  ],
+  "near": 1.4,
+  "name": "Saint Basil's Cathedral, Moscow",
+  "year": "2025",
+  "word": "Почтовая карточка",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "credit": "[Moscow - 2025 - Daytime view of St. Basil's Cathedral from Vasilyevsky Spusk3](https://commons.wikimedia.org/wiki/File:Moscow_-_2025_-_Daytime_view_of_St._Basil%27s_Cathedral_from_Vasilyevsky_Spusk3.jpg) (photograph by Юрий Д.К., CC BY 4.0, cropped and tinted)"
+ },
+ {
+  "key": "palmyra",
+  "country": "Syria",
+  "region": "Asia",
+  "map": "Syria",
+  "at": [
+   38.5,
+   35
+  ],
+  "near": 3.1,
+  "name": "The Temple of Baalshamin, Palmyra",
+  "year": "2010",
+  "word": "بطاقة بريدية",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "credit": "[Temple of Baal-Shamin, Palmyra](https://commons.wikimedia.org/wiki/File:Temple_of_Baal-Shamin,_Palmyra.jpg) (photograph by Bernard Gagnon, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "vallettadome",
+  "country": "Malta",
+  "region": "Europe",
+  "map": "Malta",
+  "at": [
+   14.4,
+   35.9
+  ],
+  "near": 5,
+  "name": "The domes of Valletta",
+  "year": "2015",
+  "word": "Kartolina",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "credit": "[Our Lady of Mount Carmel and St Pauls Pro-Cathedral](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Mount_Carmel_and_St_Pauls_Pro-Cathedral.jpg) (photograph by This photo was taken by Anton Zelenov. Please credit this wi, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "skofjaloka",
+  "country": "Slovenia",
+  "region": "Europe",
+  "map": "Slovenia",
+  "at": [
+   14.9,
+   46.1
+  ],
+  "near": 4.5,
+  "name": "The Capuchin Bridge, Škofja Loka",
+  "year": "2016",
+  "word": "Dopisnica",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "credit": "[Cappuchin Bridge (30706076020)](https://commons.wikimedia.org/wiki/File:Cappuchin_Bridge_%2830706076020%29.jpg) (photograph by Bernd Thaller, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "walestreet",
+  "country": "South Africa",
+  "region": "Africa",
+  "map": "South Africa",
+  "at": [
+   25.2,
+   -28.9
+  ],
+  "near": 1.8,
+  "name": "A pink house on Wale Street, Cape Town",
+  "year": "2024",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "credit": "[Cape Town (ZA), Wale Street -- 2024 -- 3536](https://commons.wikimedia.org/wiki/File:Cape_Town_%28ZA%29,_Wale_Street_--_2024_--_3536.jpg) (photograph by Dietmar Rabich, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "towerbridge",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "map": "United Kingdom",
+  "at": [
+   -2.5,
+   54.5
+  ],
+  "near": 2.8,
+  "name": "Tower Bridge, London",
+  "year": "2015",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "credit": "[Tower Bridge from Shad Thames](https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_Shad_Thames.jpg) (photograph by Colin, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "llaollao",
+  "country": "Argentina",
+  "region": "Americas",
+  "map": "Argentina",
+  "at": [
+   -64.7,
+   -34.6
+  ],
+  "near": 1.4,
+  "name": "The Llao Llao Peninsula, Patagonia",
+  "year": "2023",
+  "word": "Tarjeta postal",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "credit": "[Llao Llao Peninsula](https://commons.wikimedia.org/wiki/File:Llao_Llao_Peninsula.jpg) (photograph by Fernando, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "cesvaine",
+  "country": "Latvia",
+  "region": "Europe",
+  "map": "Latvia",
+  "at": [
+   24.8,
+   56.8
+  ],
+  "near": 4.3,
+  "name": "Cesvaine Palace",
+  "year": "2015",
+  "word": "Pastkarte",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "credit": "[Cesvaine loss 5015 06](https://commons.wikimedia.org/wiki/File:Cesvaine_loss_5015_06.jpg) (photograph by Vaido Otsar, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "starimost",
+  "country": "Bosnia and Herzegovina",
+  "region": "Europe",
+  "map": "Bosnia and Herz.",
+  "at": [
+   17.8,
+   44.2
+  ],
+  "near": 4.5,
+  "name": "Stari Most, the old bridge of Mostar",
+  "year": "2024",
+  "word": "Dopisnica",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[Mostar Stari Most BW 2024-10-01 13-00-05](https://commons.wikimedia.org/wiki/File:Mostar_Stari_Most_BW_2024-10-01_13-00-05.jpg) (photograph by Berthold Werner, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "dzukou",
+  "country": "India",
+  "region": "Asia",
+  "map": "India",
+  "at": [
+   78.04,
+   27.17
+  ],
+  "near": 1.7,
+  "name": "The green hills of Dzükou Valley",
+  "year": "2016",
+  "word": "पोस्टकार्ड",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "credit": "[Breathtaking beauty of Dzukou Valley in Manipur-Nagaland border (edit)](https://commons.wikimedia.org/wiki/File:Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%28edit%29.jpg) (photograph by Original: Samudra Bikash Hazarika Derivative work: Unpetitpr, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "keukenhof",
+  "country": "Netherlands",
+  "region": "Europe",
+  "map": "Netherlands",
+  "at": [
+   5.4,
+   52.3
+  ],
+  "near": 3.6,
+  "name": "Hyacinths in bloom at Keukenhof",
+  "year": "2018",
+  "word": "Briefkaart",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "credit": "[Keukenhof 2018 DSC 0165](https://commons.wikimedia.org/wiki/File:Keukenhof_2018_DSC_0165.jpg) (photograph by Atamari, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "yedigoller",
+  "country": "Turkey",
+  "region": "Asia",
+  "map": "Turkey",
+  "at": [
+   33.5,
+   39
+  ],
+  "near": 2.2,
+  "name": "Autumn at Yedigöller, the Seven Lakes",
+  "year": "2021",
+  "word": "Kartpostal",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "credit": "[TR Yedigöller asv2021-10 img16](https://commons.wikimedia.org/wiki/File:TR_Yedig%C3%B6ller_asv2021-10_img16.jpg) (photograph by A.Savin, FAL, cropped and tinted)"
+ },
+ {
+  "key": "mervcamels",
+  "country": "Turkmenistan",
+  "region": "Asia",
+  "map": "Turkmenistan",
+  "at": [
+   59.3,
+   39.1
+  ],
+  "near": 2.3,
+  "name": "Camels among the ruins of Merv",
+  "year": "2010",
+  "word": "Açyk hat",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "credit": "[Grazing camels in the ruins of Merv](https://commons.wikimedia.org/wiki/File:Grazing_camels_in_the_ruins_of_Merv.jpg) (photograph by octopuzz, CC BY 2.0, cropped and tinted)"
+ },
+ {
+  "key": "alhambra",
+  "country": "Spain",
+  "region": "Europe",
+  "map": "Spain",
+  "at": [
+   -3.8,
+   40.2
+  ],
+  "near": 2.8,
+  "name": "The Alhambra at dawn, Granada",
+  "year": "2014",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "credit": "[Dawn Charles V Palace Alhambra Granada Andalusia Spain](https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg) (photograph by Jebulon, CC0, cropped and tinted)"
+ },
+ {
+  "key": "synevyr",
+  "country": "Ukraine",
+  "region": "Europe",
+  "map": "Ukraine",
+  "at": [
+   31.5,
+   49
+  ],
+  "near": 2.6,
+  "name": "Autumn in the Carpathians, Synevyr",
+  "year": "2017",
+  "word": "Поштова листівка",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "credit": "[21-224-5054 NNP Synevyr RB 18](https://commons.wikimedia.org/wiki/File:21-224-5054_NNP_Synevyr_RB_18.jpg) (photograph by Rbrechko, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "registan",
+  "country": "Uzbekistan",
+  "region": "Asia",
+  "map": "Uzbekistan",
+  "at": [
+   63.4,
+   41.8
+  ],
+  "near": 2.4,
+  "name": "The Registan, Samarkand",
+  "year": "2026",
+  "word": "Pochta kartasi",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "credit": "[Decorated walls of Registan Square in Samarkand, Uzbekistan - 08](https://commons.wikimedia.org/wiki/File:Decorated_walls_of_Registan_Square_in_Samarkand,_Uzbekistan_-_08.jpg) (photograph by Koshkinhome, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "bulandshofdi",
+  "country": "Iceland",
+  "region": "Europe",
+  "map": "Iceland",
+  "at": [
+   -18.8,
+   65.1
+  ],
+  "near": 3.7,
+  "name": "Horses near Búlandshöfði",
+  "year": "2014",
+  "word": "Póstkort",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "credit": "[Búlandshöfði, Vesturland, Islandia, 2014-08-14, DD 085](https://commons.wikimedia.org/wiki/File:B%C3%BAlandsh%C3%B6f%C3%B0i,_Vesturland,_Islandia,_2014-08-14,_DD_085.JPG) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
  }
 ]
