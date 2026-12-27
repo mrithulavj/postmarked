@@ -3172,5 +3172,147 @@
   "paper": "#f5f1e6",
   "env": "#86a86a",
   "credit": "[Hindoo custumes sic, Mauritius](https://www.loc.gov/pictures/item/2014649020/) (Library of Congress, no known restrictions)"
+ },
+ {
+  "key": "machupicchu",
+  "country": "Peru",
+  "region": "Americas",
+  "map": "Peru",
+  "at": [
+   -72.54,
+   -13.16
+  ],
+  "near": 2,
+  "name": "Machu Picchu",
+  "year": "1912",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "env": "#e3b7bd",
+  "credit": "[Machupicchu hb10](https://commons.wikimedia.org/wiki/File:Machupicchu_hb10.jpg) (Wikimedia Commons, Hiram Bingham III, public domain)",
+  "wonder": true
+ },
+ {
+  "key": "redeemer",
+  "country": "Brazil",
+  "region": "Americas",
+  "map": "Brazil",
+  "at": [
+   -43.21,
+   -22.95
+  ],
+  "near": 2,
+  "name": "Christ the Redeemer, Rio de Janeiro",
+  "year": "2015",
+  "word": "Cartão postal",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "env": "#ee9f6e",
+  "credit": "[Cristo Redentor on the Corcovado, Rio de Janeiro](https://commons.wikimedia.org/wiki/File:Cristo_Redentor_on_the_Corcovado,_Rio_de_Janeiro.jpg) (Wikimedia Commons, Wilfredo Rodríguez (Wilfredor), CC0)",
+  "wonder": true
+ },
+ {
+  "key": "grandbassam",
+  "country": "Côte d'Ivoire",
+  "region": "Africa",
+  "map": "Côte d'Ivoire",
+  "at": [
+   -5.6,
+   7.6
+  ],
+  "near": 2.6,
+  "name": "The lagoon and village, Grand-Bassam",
+  "year": "c. 1892",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "env": "#6d7fa3",
+  "credit": "[Grand Bassam-La lagune et le village](https://commons.wikimedia.org/wiki/File:Grand_Bassam-La_lagune_et_le_village.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+ },
+ {
+  "key": "congoforest",
+  "country": "DR Congo",
+  "region": "Africa",
+  "map": "Dem. Rep. Congo",
+  "at": [
+   23.6,
+   -2.8
+  ],
+  "near": 1.5,
+  "name": "A vine bridge in the forest",
+  "year": "1911",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "env": "#5b7f86",
+  "credit": "[Panorama du Congo, 1911 - II Forêt, pont de lianes](https://commons.wikimedia.org/wiki/File:Panorama_du_Congo,_1911_-_II_For%C3%AAt,_pont_de_lianes.jpg) (Wikimedia Commons, D'après Paul Mathieu et Alfred Bastien., public domain)"
+ },
+ {
+  "key": "conakry",
+  "country": "Guinea",
+  "region": "Africa",
+  "map": "Guinea",
+  "at": [
+   -11.1,
+   10.5
+  ],
+  "near": 2.9,
+  "name": "The boatyard, Conakry",
+  "year": "",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "env": "#d98a7c",
+  "credit": "[Konakry-Place et chantier de construction de côtres](https://commons.wikimedia.org/wiki/File:Konakry-Place_et_chantier_de_construction_de_c%C3%B4tres.jpg) (Wikimedia Commons, François-Edmond Fortier (1862-1928), public domain)"
+ },
+ {
+  "key": "brazzaville",
+  "country": "Republic of the Congo",
+  "region": "Africa",
+  "map": "Congo",
+  "at": [
+   15.1,
+   -0.8
+  ],
+  "near": 2.6,
+  "name": "A trading house, Brazzaville",
+  "year": "",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "env": "#f0b06a",
+  "credit": "[Congo. Brazzaville. Etablissement de la Société M'Poko - Vialle - btv1b101243790](https://commons.wikimedia.org/wiki/File:Congo._Brazzaville._Etablissement_de_la_Soci%C3%A9t%C3%A9_M%27Poko_-_Vialle_-_btv1b101243790.jpg) (Wikimedia Commons, Vialle. Photographe, public domain)"
+ },
+ {
+  "key": "saintlouis",
+  "country": "Senegal",
+  "region": "Africa",
+  "map": "Senegal",
+  "at": [
+   -14.5,
+   14.4
+  ],
+  "near": 3.1,
+  "name": "The river mail arrives, Saint-Louis",
+  "year": "1906",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "env": "#d9b27c",
+  "credit": "[Sénégal Saint-Louis - Arrivée du courrier du fleuve - Edmond Fortier - btv1b10123818m](https://commons.wikimedia.org/wiki/File:S%C3%A9n%C3%A9gal_Saint-Louis_-_Arriv%C3%A9e_du_courrier_du_fleuve_-_Edmond_Fortier_-_btv1b10123818m.jpg) (Wikimedia Commons, Fortier, public domain)"
  }
 ]
