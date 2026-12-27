@@ -248,7 +248,8 @@
   "credit": "[Flickr - …trialsanderrors - Peleş Castle, Sinaia, Romania, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Pele%C5%9F_Castle%2C_Sinaia%2C_Romania%2C_ca._1895.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
   "focus": 0.4,
   "env": "#3f6b45",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "odesa",
@@ -291,7 +292,8 @@
   "paper": "#f5f1e6",
   "credit": "[Flickr - …trialsanderrors - The Graben, Vienna, Austria-Hungary, ca. 1895.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_The_Graben%2C_Vienna%2C_Austria-Hungary%2C_ca._1895.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
   "env": "#e3b7bd",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "rothenburg",
@@ -403,7 +405,8 @@
   "credit": "[Taj Mahal, Agra, India, ca. 1900.jpg](https://commons.wikimedia.org/wiki/File:Taj_Mahal%2C_Agra%2C_India%2C_ca._1900.jpg) (Public domain)",
   "env": "#d98a7c",
   "region": "Asia",
-  "wonder": true
+  "wonder": true,
+  "retired": true
  },
  {
   "key": "giza",
@@ -431,7 +434,8 @@
   ],
   "env": "#e6c27a",
   "region": "Africa",
-  "wonder": true
+  "wonder": true,
+  "retired": true
  },
  {
   "key": "venice",
@@ -475,7 +479,8 @@
   "credit": "[Vista Chinesa em cartão postal de 1911.jpg](https://commons.wikimedia.org/wiki/File:Vista_Chinesa_em_cart%C3%A3o_postal_de_1911.jpg) (Public domain)",
   "focus": 0.6,
   "env": "#ee9f6e",
-  "region": "Americas"
+  "region": "Americas",
+  "retired": true
  },
  {
   "key": "moraine",
@@ -502,7 +507,8 @@
    0.95
   ],
   "env": "#3d7a80",
-  "region": "Americas"
+  "region": "Americas",
+  "retired": true
  },
  {
   "key": "lugano",
@@ -624,7 +630,8 @@
   "paper": "#efe9d8",
   "credit": "[Flickr - …trialsanderrors - Royal Theatre, Copenhagen, Denmark, ca. 1897.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Royal_Theatre%2C_Copenhagen%2C_Denmark%2C_ca._1897.jpg) (CC BY 2.0, digitised by …trialsanderrors)",
   "env": "#d8a0a0",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "dunnottar",
@@ -673,7 +680,8 @@
    0.66
   ],
   "env": "#c9493c",
-  "region": "Asia"
+  "region": "Asia",
+  "retired": true
  },
  {
   "key": "sansebastian",
@@ -738,7 +746,8 @@
   "paper": "#f5f1e6",
   "credit": "[Lavadeiras da Madeira.jpg](https://commons.wikimedia.org/wiki/File:Lavadeiras_da_Madeira.jpg) (Public domain)",
   "env": "#a8c98f",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "manapouri",
@@ -765,7 +774,8 @@
    0.77
   ],
   "env": "#8f86b5",
-  "region": "Oceania"
+  "region": "Oceania",
+  "retired": true
  },
  {
   "key": "visegrad",
@@ -786,7 +796,8 @@
   "paper": "#f5f1e6",
   "credit": "[Visegrad 1900.jpg](https://commons.wikimedia.org/wiki/File:Visegrad_1900.jpg) (Public domain)",
   "env": "#d9b27c",
-  "region": "Europe"
+  "region": "Europe",
+  "retired": true
  },
  {
   "key": "buenosaires",
@@ -827,7 +838,8 @@
   "wax": "#3f7d4c",
   "paper": "#f7f0df",
   "env": "#ee9f6e",
-  "credit": "[Bay Street, Nassau, Bahama Islands](https://www.loc.gov/pictures/item/2008679534/) (Library of Congress, no known restrictions)"
+  "credit": "[Bay Street, Nassau, Bahama Islands](https://www.loc.gov/pictures/item/2008679534/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "minsk",
@@ -1015,7 +1027,8 @@
   "wax": "#a3352a",
   "paper": "#f3e8d8",
   "env": "#3f6b45",
-  "credit": "[Tallinn. Viru varav. Reval. Lempforie](https://www.loc.gov/pictures/item/2025705231/) (Library of Congress, no known restrictions)"
+  "credit": "[Tallinn. Viru varav. Reval. Lempforie](https://www.loc.gov/pictures/item/2025705231/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "stanley",
@@ -1770,7 +1783,8 @@
   "wax": "#3f7d4c",
   "paper": "#f3e8d8",
   "env": "#8fb4dc",
-  "credit": "[The Summer Centre for Public Gatherings, Baku, Azerbaijan](https://www.loc.gov/pictures/item/2018679932/) (Library of Congress, no known restrictions)"
+  "credit": "[The Summer Centre for Public Gatherings, Baku, Azerbaijan](https://www.loc.gov/pictures/item/2018679932/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "sthilarion",
@@ -1895,7 +1909,8 @@
   "wax": "#345a8c",
   "paper": "#efe9d8",
   "env": "#d98a7c",
-  "credit": "[Bethlehem: within the walls](https://www.loc.gov/pictures/item/2025714508/) (Library of Congress, no known restrictions)"
+  "credit": "[Bethlehem: within the walls](https://www.loc.gov/pictures/item/2025714508/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "stbasil",
@@ -1978,7 +1993,8 @@
   "wax": "#345a8c",
   "paper": "#f7f0df",
   "env": "#a8c98f",
-  "credit": "[Phnom-Penh (Cambodge). National Museum main front](https://www.loc.gov/pictures/item/2025703358/) (Library of Congress, no known restrictions)"
+  "credit": "[Phnom-Penh (Cambodge). National Museum main front](https://www.loc.gov/pictures/item/2025703358/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "cairo",
@@ -1998,7 +2014,8 @@
   "wax": "#c98a2b",
   "paper": "#f3e8d8",
   "env": "#3f6b45",
-  "credit": "[Cairo. Arab Street](https://www.loc.gov/pictures/item/2025704119/) (Library of Congress, no known restrictions)"
+  "credit": "[Cairo. Arab Street](https://www.loc.gov/pictures/item/2025704119/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "isfahan",
@@ -2018,7 +2035,8 @@
   "wax": "#b5667c",
   "paper": "#f5f1e6",
   "env": "#e6c27a",
-  "credit": "[Sbikh Lotfolah Mosqua i.e. Sheikh Lotfollah Mosque Isfahan](https://www.loc.gov/pictures/item/2025710713/) (Library of Congress, no known restrictions)"
+  "credit": "[Sbikh Lotfolah Mosqua i.e. Sheikh Lotfollah Mosque Isfahan](https://www.loc.gov/pictures/item/2025710713/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "baghdad",
@@ -2206,7 +2224,8 @@
   "wax": "#345a8c",
   "paper": "#f5f1e6",
   "env": "#8cc0b0",
-  "credit": "[Mogoung Kyoung, Mandalay](https://www.loc.gov/pictures/item/2025703355/) (Library of Congress, no known restrictions)"
+  "credit": "[Mogoung Kyoung, Mandalay](https://www.loc.gov/pictures/item/2025703355/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "kumgang",
@@ -2226,7 +2245,8 @@
   "wax": "#c98a2b",
   "paper": "#efe9d8",
   "env": "#e8a998",
-  "credit": "[Manmulsang in autumn (Mt. Kumgang-san)](https://www.loc.gov/pictures/item/2025714213/) (Library of Congress, no known restrictions)"
+  "credit": "[Manmulsang in autumn (Mt. Kumgang-san)](https://www.loc.gov/pictures/item/2025714213/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "seoul",
@@ -2544,7 +2564,8 @@
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
   "env": "#e6c27a",
-  "credit": "[Tangier - street scene](https://www.loc.gov/pictures/item/2004707575/) (Library of Congress, no known restrictions)"
+  "credit": "[Tangier - street scene](https://www.loc.gov/pictures/item/2004707575/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "manila",
@@ -2900,7 +2921,8 @@
   "wax": "#a3352a",
   "paper": "#efe9d8",
   "env": "#d98a7c",
-  "credit": "[Honduras, C.A. Vista Panoramica de la Plaza Principal. Copan Ruinas, Honduras. Copan central view of the Mayan ruins](https://www.loc.gov/pictures/item/2025710588/) (Library of Congress, no known restrictions)"
+  "credit": "[Honduras, C.A. Vista Panoramica de la Plaza Principal. Copan Ruinas, Honduras. Copan central view of the Mayan ruins](https://www.loc.gov/pictures/item/2025710588/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "corinto",
@@ -2920,7 +2942,8 @@
   "wax": "#3f7d4c",
   "paper": "#f7f0df",
   "env": "#f0b06a",
-  "credit": "[Casa Comercial, Corinto Nic. C.A](https://www.loc.gov/pictures/item/2025714186/) (Library of Congress, no known restrictions)"
+  "credit": "[Casa Comercial, Corinto Nic. C.A](https://www.loc.gov/pictures/item/2025714186/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "bitola",
@@ -2961,7 +2984,8 @@
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
   "env": "#e9b567",
-  "credit": "[Ruins of the Tower and Cathedral of St. Anastasius, Old Panama](https://www.loc.gov/pictures/item/2025714645/) (Library of Congress, no known restrictions)"
+  "credit": "[Ruins of the Tower and Cathedral of St. Anastasius, Old Panama](https://www.loc.gov/pictures/item/2025714645/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "apia",
@@ -3149,7 +3173,8 @@
   "wax": "#c98a2b",
   "paper": "#f7f0df",
   "env": "#b9a6cf",
-  "credit": "[Batavia - man watering the street with large watering cans hanging from shoulders](https://www.loc.gov/pictures/item/2004707814/) (Library of Congress, no known restrictions)"
+  "credit": "[Batavia - man watering the street with large watering cans hanging from shoulders](https://www.loc.gov/pictures/item/2004707814/) (Library of Congress, no known restrictions)",
+  "retired": true
  },
  {
   "key": "benincity",
@@ -3506,7 +3531,8 @@
   "wax": "#b5667c",
   "paper": "#f7f0df",
   "env": "#a8c98f",
-  "credit": "[Wharf de Cotonou - 1908](https://commons.wikimedia.org/wiki/File:Wharf_de_Cotonou_-_1908.jpg) (Wikimedia Commons, Cliché M. O, public domain)"
+  "credit": "[Wharf de Cotonou - 1908](https://commons.wikimedia.org/wiki/File:Wharf_de_Cotonou_-_1908.jpg) (Wikimedia Commons, Cliché M. O, public domain)",
+  "retired": true
  },
  {
   "key": "bangui",
@@ -3631,7 +3657,8 @@
   "wax": "#a3352a",
   "paper": "#f5f1e6",
   "env": "#b9c7dc",
-  "credit": "[Kamerun-Carte postale couleur 2](https://commons.wikimedia.org/wiki/File:Kamerun-Carte_postale_couleur_2.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+  "credit": "[Kamerun-Carte postale couleur 2](https://commons.wikimedia.org/wiki/File:Kamerun-Carte_postale_couleur_2.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)",
+  "retired": true
  },
  {
   "key": "ndjamena",
@@ -3756,7 +3783,8 @@
   "wax": "#3f7d4c",
   "paper": "#f7f0df",
   "env": "#a9c4d6",
-  "credit": "[Cabo Verde S. Nicolau, Vista parcial Ribeira Brava Chansinha, asset L1liYNWbb7SjbDQf7ajgVOn9](https://commons.wikimedia.org/wiki/File:Cabo_Verde_S._Nicolau,_Vista_parcial_Ribeira_Brava_Chansinha,_asset_L1liYNWbb7SjbDQf7ajgVOn9.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)"
+  "credit": "[Cabo Verde S. Nicolau, Vista parcial Ribeira Brava Chansinha, asset L1liYNWbb7SjbDQf7ajgVOn9](https://commons.wikimedia.org/wiki/File:Cabo_Verde_S._Nicolau,_Vista_parcial_Ribeira_Brava_Chansinha,_asset_L1liYNWbb7SjbDQf7ajgVOn9.jpg) (Wikimedia Commons, Unknown authorUnknown author, public domain)",
+  "retired": true
  },
  {
   "key": "morija",
@@ -7228,5 +7256,539 @@
   "wax": "#c98a2b",
   "paper": "#f5f1e6",
   "credit": "[Búlandshöfði, Vesturland, Islandia, 2014-08-14, DD 085](https://commons.wikimedia.org/wiki/File:B%C3%BAlandsh%C3%B6f%C3%B0i,_Vesturland,_Islandia,_2014-08-14,_DD_085.JPG) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "yangshuo",
+  "country": "China",
+  "region": "Asia",
+  "map": "China",
+  "at": [
+   104,
+   34
+  ],
+  "near": 1.5,
+  "name": "The Li River and karst hills of Yangshuo",
+  "year": "2016",
+  "word": "明信片",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "credit": "[1 aerial yangshuo panorama 2017](https://commons.wikimedia.org/wiki/File:1_aerial_yangshuo_panorama_2017.jpg) (photograph by Chensiyuan, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "bahamascove",
+  "country": "Bahamas",
+  "region": "Americas",
+  "map": "Bahamas",
+  "at": [
+   -77.9,
+   24.5
+  ],
+  "near": 4.5,
+  "name": "A turquoise cove, Paradise Island",
+  "year": "2007",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "credit": "[Atlantis beach cove - panoramio](https://commons.wikimedia.org/wiki/File:Atlantis_beach_cove_-_panoramio.jpg) (photograph by Greg Ball, CC BY 3.0, cropped and tinted)"
+ },
+ {
+  "key": "cathedralcove",
+  "country": "New Zealand",
+  "region": "Oceania",
+  "map": "New Zealand",
+  "at": [
+   172,
+   -42
+  ],
+  "near": 2.2,
+  "name": "Cathedral Cove, Coromandel",
+  "year": "2019",
+  "word": "Post Card",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "credit": "[Cathedral Cove 06](https://commons.wikimedia.org/wiki/File:Cathedral_Cove_06.jpg) (photograph by Krzysztof Golik, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "meiktila",
+  "country": "Myanmar",
+  "region": "Asia",
+  "map": "Myanmar",
+  "at": [
+   96.5,
+   20.9
+  ],
+  "near": 2.1,
+  "name": "The golden barge of Phaung Daw U, Meiktila",
+  "year": "2016",
+  "word": "Post Card",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "credit": "[20160803 - Meiktila, Myanmar - Phaung Daw U Pagoda - 7321](https://commons.wikimedia.org/wiki/File:20160803_-_Meiktila,_Myanmar_-_Phaung_Daw_U_Pagoda_-_7321.jpg) (photograph by Jakub Hałun, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "lakelouise",
+  "country": "Canada",
+  "region": "Americas",
+  "map": "Canada",
+  "at": [
+   -108,
+   57
+  ],
+  "near": 1.4,
+  "name": "Lake Louise, Banff",
+  "year": "2019",
+  "word": "Post Card",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "credit": "[1 lake louise pano 2019](https://commons.wikimedia.org/wiki/File:1_lake_louise_pano_2019.jpg) (photograph by Chensiyuan, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "pyongyang",
+  "country": "North Korea",
+  "region": "Asia",
+  "map": "North Korea",
+  "at": [
+   127.1,
+   40.1
+  ],
+  "near": 3.5,
+  "name": "The Pyongyang skyline",
+  "year": "2015",
+  "word": "우편엽서",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#b5667c",
+  "paper": "#f7f0df",
+  "credit": "[1231 - Nordkorea 2015 - Pjöngjang - Ryugyong Hotel (22984038571)](https://commons.wikimedia.org/wiki/File:1231_-_Nordkorea_2015_-_Pj%C3%B6ngjang_-_Ryugyong_Hotel_%2822984038571%29.jpg) (photograph by Uwe Brodrecht, CC BY-SA 2.0, cropped and tinted)"
+ },
+ {
+  "key": "bakuview",
+  "country": "Azerbaijan",
+  "region": "Asia",
+  "map": "Azerbaijan",
+  "at": [
+   47.7,
+   40.3
+  ],
+  "near": 3.9,
+  "name": "The funicular above Baku Bay",
+  "year": "2016",
+  "word": "Poçt kartı",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "credit": "[Vista de Baku, Azerbaiyán, 2016-09-26, DD 138](https://commons.wikimedia.org/wiki/File:Vista_de_Baku,_Azerbaiy%C3%A1n,_2016-09-26,_DD_138.jpg) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "shahfirooz",
+  "country": "Iran",
+  "region": "Asia",
+  "map": "Iran",
+  "at": [
+   54.5,
+   32.5
+  ],
+  "near": 1.6,
+  "name": "Sunset over a desert dome",
+  "year": "2020",
+  "word": "کارت پستال",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "credit": "[Shahfirooz](https://commons.wikimedia.org/wiki/File:Shahfirooz.jpg) (photograph by Ebi.eftekhari, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "angkorwat",
+  "country": "Cambodia",
+  "region": "Asia",
+  "map": "Cambodia",
+  "at": [
+   104.9,
+   12.7
+  ],
+  "near": 3.1,
+  "name": "Angkor Wat and its reflection",
+  "year": "2022",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#345a8c",
+  "paper": "#efe9d8",
+  "credit": "[Angkor Wat with its reflection (cropped)](https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_%28cropped%29.jpg) (photograph by Satdeep Gill, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "padar",
+  "country": "Indonesia",
+  "region": "Asia",
+  "map": "Indonesia",
+  "at": [
+   114,
+   -0.3
+  ],
+  "near": 2.3,
+  "name": "Padar Island, Komodo National Park",
+  "year": "2025",
+  "word": "Briefkaart",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#c98a2b",
+  "paper": "#f7f0df",
+  "credit": "[Padar Island, Komodo National Park, Indonesia, 20250822 0929 2659](https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0929_2659.jpg) (photograph by Jakub Hałun, CC BY 4.0, cropped and tinted)"
+ },
+ {
+  "key": "espartel",
+  "country": "Morocco",
+  "region": "Africa",
+  "map": "Morocco",
+  "at": [
+   -8.7,
+   29.8
+  ],
+  "near": 2.2,
+  "name": "Cape Spartel Lighthouse, Tangier",
+  "year": "2015",
+  "word": "Carte postale",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#b5667c",
+  "paper": "#f3e8d8",
+  "credit": "[Faro del cabo Espartel, Marruecos, 2015-12-11, DD 02](https://commons.wikimedia.org/wiki/File:Faro_del_cabo_Espartel,_Marruecos,_2015-12-11,_DD_02.JPG) (photograph by Diego Delso, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "parliamenthu",
+  "country": "Hungary",
+  "region": "Europe",
+  "map": "Hungary",
+  "at": [
+   19.3,
+   47.1
+  ],
+  "near": 3.8,
+  "name": "The Parliament at night, Budapest",
+  "year": "2023",
+  "word": "Levelezőlap",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#a3352a",
+  "paper": "#f5f1e6",
+  "credit": "[Hungarian Parliament Building 2023-9](https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_2023-9.jpg) (photograph by Pierre Blaché, CC0, cropped and tinted)"
+ },
+ {
+  "key": "corvin",
+  "country": "Romania",
+  "region": "Europe",
+  "map": "Romania",
+  "at": [
+   25,
+   45.8
+  ],
+  "near": 3,
+  "name": "Corvin Castle, Hunedoara",
+  "year": "2016",
+  "word": "Carte poștală",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#3f7d4c",
+  "paper": "#efe9d8",
+  "credit": "[Hunedoara Castle (Vajdahunyadi vár) by Pudelek](https://commons.wikimedia.org/wiki/File:Hunedoara_Castle_%28Vajdahunyadi_v%C3%A1r%29_by_Pudelek.jpg) (photograph by Pudelek, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "douro",
+  "country": "Portugal",
+  "region": "Europe",
+  "map": "Portugal",
+  "at": [
+   -8.2,
+   39.6
+  ],
+  "near": 3.2,
+  "name": "Terraced vineyards of the Douro, Pinhão",
+  "year": "2026",
+  "word": "Bilhete postal",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#345a8c",
+  "paper": "#f7f0df",
+  "credit": "[Douro river at Pinhão 74](https://commons.wikimedia.org/wiki/File:Douro_river_at_Pinh%C3%A3o_74.jpg) (photograph by Kent Wang, CC BY 4.0, cropped and tinted)"
+ },
+ {
+  "key": "altja",
+  "country": "Estonia",
+  "region": "Europe",
+  "map": "Estonia",
+  "at": [
+   25.8,
+   58.6
+  ],
+  "near": 4.5,
+  "name": "The Altja River, Lahemaa",
+  "year": "2014",
+  "word": "Postkaart",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#c98a2b",
+  "paper": "#f3e8d8",
+  "credit": "[Altja jõgi Lahemaal](https://commons.wikimedia.org/wiki/File:Altja_j%C3%B5gi_Lahemaal.jpg) (photograph by Margus Opp, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "copanruins",
+  "country": "Honduras",
+  "region": "Americas",
+  "map": "Honduras",
+  "at": [
+   -86.6,
+   14.8
+  ],
+  "near": 3.6,
+  "name": "The Maya ruins of Copán",
+  "year": "2004",
+  "word": "Tarjeta postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#b5667c",
+  "paper": "#f5f1e6",
+  "credit": "[Copan Ruins - panoramio](https://commons.wikimedia.org/wiki/File:Copan_Ruins_-_panoramio.jpg) (photograph by ogwen, CC BY-SA 3.0, cropped and tinted)"
+ },
+ {
+  "key": "ometepe",
+  "country": "Nicaragua",
+  "region": "Americas",
+  "map": "Nicaragua",
+  "at": [
+   -85,
+   12.8
+  ],
+  "near": 3.5,
+  "name": "Volcán Concepción from Ometepe",
+  "year": "2011",
+  "word": "Tarjeta postal",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#a3352a",
+  "paper": "#efe9d8",
+  "credit": "[Altagracia Finca Magdalena y Volcan Concepcion](https://commons.wikimedia.org/wiki/File:Altagracia_Finca_Magdalena_y_Volcan_Concepcion.jpg) (photograph by Martin Kulldorff, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "taboga",
+  "country": "Panama",
+  "region": "Americas",
+  "map": "Panama",
+  "at": [
+   -80.1,
+   8.5
+  ],
+  "near": 4.1,
+  "name": "Painted houses on Taboga Island",
+  "year": "2012",
+  "word": "Tarjeta postal",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#3f7d4c",
+  "paper": "#f7f0df",
+  "credit": "[TabogaBeach](https://commons.wikimedia.org/wiki/File:TabogaBeach.JPG) (photograph by Ayaita, CC BY 3.0, cropped and tinted)"
+ },
+ {
+  "key": "iguacu",
+  "country": "Brazil",
+  "region": "Americas",
+  "map": "Brazil",
+  "at": [
+   -52,
+   -10
+  ],
+  "near": 1.4,
+  "name": "Iguaçu Falls",
+  "year": "2015",
+  "word": "Cartão postal",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#345a8c",
+  "paper": "#f3e8d8",
+  "credit": "[Cataratas do Iguaçu - Vista de cima alt](https://commons.wikimedia.org/wiki/File:Cataratas_do_Igua%C3%A7u_-_Vista_de_cima_alt.jpg) (photograph by Mayra Villas Boas Francisco Zamulko Alt version WB, shadowns, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "domeofrock",
+  "country": "Palestine",
+  "region": "Asia",
+  "map": "Palestine",
+  "at": [
+   35.3,
+   31.9
+  ],
+  "near": 4.5,
+  "name": "The Dome of the Rock, Jerusalem",
+  "year": "2022",
+  "word": "بطاقة بريدية",
+  "type": "tk",
+  "print": "#2e7a45",
+  "wax": "#c98a2b",
+  "paper": "#f5f1e6",
+  "credit": "[Dome of the Rock 2022](https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_2022.jpg) (photograph by Middle East Minorities, CC BY 4.0, cropped and tinted)"
+ },
+ {
+  "key": "schonenbach",
+  "country": "Austria",
+  "region": "Europe",
+  "map": "Austria",
+  "at": [
+   14.5,
+   47.5
+  ],
+  "near": 3.4,
+  "name": "Alpine meadows at Schönenbach, Bezau",
+  "year": "2018",
+  "word": "Postkarte",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#b5667c",
+  "paper": "#efe9d8",
+  "credit": "[Bezau Vorsäß Schönenbach Panorama 02](https://commons.wikimedia.org/wiki/File:Bezau_Vors%C3%A4%C3%9F_Sch%C3%B6nenbach_Panorama_02.jpg) (photograph by Uoaei1, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "gizapyramids",
+  "country": "Egypt",
+  "region": "Africa",
+  "map": "Egypt",
+  "at": [
+   31.13,
+   29.98
+  ],
+  "near": 2,
+  "name": "The Pyramids of Giza",
+  "year": "2006",
+  "word": "بطاقة بريدية",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#a3352a",
+  "paper": "#f7f0df",
+  "credit": "[All Gizah Pyramids-3](https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids-3.jpg) (photograph by Ricardo Liberato, CC BY-SA 2.0, cropped and tinted)",
+  "wonder": true
+ },
+ {
+  "key": "nubianhouse",
+  "country": "Egypt",
+  "region": "Africa",
+  "map": "Egypt",
+  "at": [
+   31.13,
+   29.98
+  ],
+  "near": 2,
+  "name": "A painted Nubian house, Aswan",
+  "year": "2023",
+  "word": "بطاقة بريدية",
+  "type": "tk",
+  "print": "#7a3350",
+  "wax": "#3f7d4c",
+  "paper": "#f3e8d8",
+  "credit": "[Art on Nubian house, Nagaa Suhayl Gharb, Egypt](https://commons.wikimedia.org/wiki/File:Art_on_Nubian_house,_Nagaa_Suhayl_Gharb,_Egypt.jpg) (photograph by Petar Milošević, CC BY-SA 4.0, cropped and tinted)"
+ },
+ {
+  "key": "ganvie",
+  "country": "Benin",
+  "region": "Africa",
+  "map": "Benin",
+  "at": [
+   2.3,
+   9.6
+  ],
+  "near": 3.6,
+  "name": "Stilt houses on the water, Ganvié",
+  "year": "2017",
+  "word": "Carte postale",
+  "type": "di",
+  "print": "#9a5a1c",
+  "wax": "#345a8c",
+  "paper": "#f5f1e6",
+  "credit": "[20170319-2017 A630455 (33565390982)](https://commons.wikimedia.org/wiki/File:20170319-2017_A630455_%2833565390982%29.jpg) (photograph by Dan Sloan, CC BY-SA 2.0, cropped and tinted)"
+ },
+ {
+  "key": "lobefalls",
+  "country": "Cameroon",
+  "region": "Africa",
+  "map": "Cameroon",
+  "at": [
+   12.6,
+   5.7
+  ],
+  "near": 2.4,
+  "name": "Lobé Falls, Kribi",
+  "year": "",
+  "word": "Carte postale",
+  "type": "pc",
+  "print": "#2f6f73",
+  "wax": "#c98a2b",
+  "paper": "#efe9d8",
+  "credit": "[Chutes de la Lobe](https://commons.wikimedia.org/wiki/File:Chutes_de_la_Lobe.jpg) (photograph by unknown photographer, Public domain, cropped and tinted)"
+ },
+ {
+  "key": "tajmahal",
+  "country": "India",
+  "region": "Asia",
+  "map": "India",
+  "at": [
+   78.04,
+   27.17
+  ],
+  "near": 1.7,
+  "name": "Taj Mahal, Agra",
+  "year": "2010",
+  "word": "पोस्टकार्ड",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "credit": "[Taj Mahal (Edited)](https://commons.wikimedia.org/wiki/File:Taj_Mahal_%28Edited%29.jpeg) (photograph by Yann; edited by Jim Carter, CC BY-SA 4.0, cropped and tinted)",
+  "wonder": true
+ },
+ {
+  "key": "egeskov",
+  "country": "Denmark",
+  "region": "Europe",
+  "map": "Denmark",
+  "at": [
+   9.4,
+   56
+  ],
+  "near": 3.8,
+  "name": "Egeskov Castle, Funen",
+  "year": "2012",
+  "word": "Postkort",
+  "type": "di",
+  "print": "#a2402f",
+  "wax": "#a3352a",
+  "paper": "#f3e8d8",
+  "credit": "[Egeskov Castle - panoramio (3)](https://commons.wikimedia.org/wiki/File:Egeskov_Castle_-_panoramio_%283%29.jpg) (photograph by Tanya Dedyukhina, CC BY 3.0, cropped and tinted)"
+ },
+ {
+  "key": "saofilipe",
+  "country": "Cabo Verde",
+  "region": "Africa",
+  "map": "Cabo Verde",
+  "at": [
+   -23.6,
+   15.1
+  ],
+  "near": 5,
+  "name": "The blue church of São Filipe, Fogo",
+  "year": "2011",
+  "word": "Bilhete postal",
+  "type": "pc",
+  "print": "#2b4f86",
+  "wax": "#3f7d4c",
+  "paper": "#f5f1e6",
+  "credit": "[Cape Verde Fogo São Filipe Nossa Senhora da Conceição 2011](https://commons.wikimedia.org/wiki/File:Cape_Verde_Fogo_S%C3%A3o_Filipe_Nossa_Senhora_da_Concei%C3%A7%C3%A3o_2011.jpg) (photograph by Cayambe, CC BY-SA 3.0, cropped and tinted)"
  }
 ]

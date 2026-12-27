@@ -1,6 +1,6 @@
 # Postmarked
 
-Spin a globe, pick a vintage postcard from that country, write a letter on it and send it as a link. Whoever opens the link turns over the envelope, breaks the wax seal and unfolds the letter.
+Spin a globe, pick a postcard from that country, write a letter on it and send it as a link. Whoever opens the link turns over the envelope, breaks the wax seal and unfolds the letter.
 
 It is a plain static site: no build step, no server and no database. The whole letter is packed into the part of the link after `#`, so anyone who has the link can read the letter.
 
