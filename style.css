@@ -129,6 +129,14 @@ details{font-size:16px;text-align:left}summary{cursor:pointer;padding:10px 0;wid
 .count{font-size:16px;color:var(--soft);margin:12px 0 18px;min-height:24px;text-align:center}
 @media(max-width:1000px){.write{grid-template-columns:minmax(0,760px)}.tools{position:static}}
 
+/* a song */
+.song{display:grid;gap:12px;justify-items:center;text-align:center;margin:0 auto 30px;width:100%;max-width:460px}
+.song label{font-size:20px;font-style:italic}
+#song{width:100%;min-height:50px;padding:0 14px;font:400 18px/1.2 var(--ui);color:var(--ink);background:#fffef8;border:1px solid #4f5f3a80;border-radius:3px;text-overflow:ellipsis}
+#songbox{width:100%;display:grid;gap:10px;justify-items:center}
+.song iframe{display:block;width:100%;border:0;border-radius:12px;color-scheme:normal}.spot{height:152px}.tube{aspect-ratio:16/9;min-height:200px}
+.song a:not(.btn){color:var(--rose);text-underline-offset:4px;padding:6px 0}
+
 /* envelope */
 .env{position:relative;width:min(84vw,460px);aspect-ratio:3/2;perspective:1400px;filter:drop-shadow(0 5px 10px #1b1a1733)}
 .env>*{position:absolute}

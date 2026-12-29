@@ -4,6 +4,8 @@ Spin a globe, pick a postcard from that country, write a letter on it and send i
 
 It is a plain static site: no build step, no server and no database. The whole letter is packed into the part of the link after `#`, so anyone who has the link can read the letter.
 
+A letter can carry a song too: paste a Spotify or YouTube link and the reader gets that service's own player. Only the song's id goes in the link, so no API key is needed.
+
 ## Run it
 
 ```

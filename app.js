@@ -19,6 +19,8 @@ const FONTS = [
 const INKS = [['Black', '#1f1d1a'], ['Navy', '#2a3a72'], ['Oxblood', '#8a2323'], ['Forest', '#2f5538'], ['Plum', '#6d3a68']];
 const STAMPS = [['sakura', 'Blossom'], ['lily', 'Lily'], ['lace', 'Lace'], ['bunny', 'Bunny'], ['pagoda', 'Pagoda'],
   ['ghar', 'Green dome'], ['mosque', 'Mosque'], ['hood', 'Mountain'], ['rose', 'Rhododendron'], ['', 'Same as the card']];
+// A song is kept as 's:track:<id>' (Spotify) or 'y:<id>' (YouTube), never as a raw address.
+const SONG = /^(s:(track|album|playlist|episode):[A-Za-z0-9]{22}|y:[\w-]{11})$/;
 const OWN = 9, MAX = 1500, KEY = 'digiletter-draft';
 
 const app = document.getElementById('app');
@@ -27,7 +29,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 const wait = ms => new Promise(r => setTimeout(r, calm() ? 0 : ms));
 const today = () => new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-const fresh = () => ({ letter: 'sakura', font: 0, ink: 0, stamp: OWN, to: '', from: '', date: today(), msg: '' });
+const fresh = () => ({ letter: 'sakura', font: 0, ink: 0, stamp: OWN, to: '', from: '', date: today(), msg: '', song: '' });
 
 let d = fresh();
 try { d = clean({ ...d, ...JSON.parse(localStorage.getItem(KEY)), date: today() }); } catch {}
@@ -40,13 +42,13 @@ function clean(x) {
   const n = (v, len) => Number.isInteger(v) && v >= 0 && v < len ? v : 0;
   const s = (v, len) => typeof v === 'string' ? v.slice(0, len) : '';
   return { letter: Object.hasOwn(LETTERS, x.letter) ? x.letter : 'sakura', font: n(x.font, FONTS.length), ink: n(x.ink, INKS.length),
-    stamp: n(x.stamp, STAMPS.length), to: s(x.to, 40), from: s(x.from, 40), date: s(x.date, 24), msg: s(x.msg, MAX) };
+    stamp: n(x.stamp, STAMPS.length), to: s(x.to, 40), from: s(x.from, 40), date: s(x.date, 24), msg: s(x.msg, MAX), song: SONG.test(x.song) ? x.song : '' };
 }
 
 /* ---- letter <-> link: the whole letter is squeezed into the part after # ---- */
 const pipe = async (bytes, stream) => new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer());
 async function pack(l) {
-  let b = new TextEncoder().encode(JSON.stringify([l.letter, l.font, l.ink, l.stamp, l.to, l.from, l.date, l.msg])), tag = 'p-';
+  let b = new TextEncoder().encode(JSON.stringify([l.letter, l.font, l.ink, l.stamp, l.to, l.from, l.date, l.msg, ...(l.song ? [l.song] : [])])), tag = 'p-';
   if (self.CompressionStream) { b = await pipe(b, new CompressionStream('deflate-raw')); tag = 'z-'; }
   // only letters, digits and hyphens, so chat apps never cut the link short
   return tag + btoa(String.fromCharCode(...b)).replace(/=+$/, '').replace(/\+/g, '-0').replace(/\//g, '-1');
@@ -54,10 +56,33 @@ async function pack(l) {
 async function unpack(h) {
   let b = Uint8Array.from(atob(h.slice(2).replace(/-0/g, '+').replace(/-1/g, '/')), c => c.charCodeAt(0));
   if (h[0] === 'z') b = await pipe(b, new DecompressionStream('deflate-raw'));
-  const [letter, font, ink, stamp, to, from, date, msg] = JSON.parse(new TextDecoder().decode(b));
-  return clean({ letter, font, ink, stamp, to, from, date, msg });
+  const [letter, font, ink, stamp, to, from, date, msg, song] = JSON.parse(new TextDecoder().decode(b));
+  return clean({ letter, font, ink, stamp, to, from, date, msg, song });
 }
 const base = () => CLAUDE_URL && /claude/.test(location.hostname) ? CLAUDE_URL : location.href.split('#')[0];
+
+/* ---- songs: a pasted Spotify or YouTube link becomes that service's own player ---- */
+function findSong(t) {
+  const s = t.match(/open\.spotify\.com\/(?:intl-[\w-]+\/)?(?:embed\/)?(track|album|playlist|episode)\/([A-Za-z0-9]{22})(?![A-Za-z0-9])/) || t.match(/spotify:(track|album|playlist|episode):([A-Za-z0-9]{22})(?![A-Za-z0-9])/);
+  if (s) return `s:${s[1]}:${s[2]}`;
+  const y = t.match(/youtu\.be\/([\w-]{11})(?![\w-])/) || t.match(/youtube(?:-nocookie)?\.com\/(?:watch\?(?:[^\s#]*&)?v=|shorts\/|live\/|embed\/)([\w-]{11})(?![\w-])/);
+  return y ? 'y:' + y[1] : '';
+}
+const songUrl = s => { const [a, b, c] = s.split(':'); return a === 's' ? `https://open.spotify.com/${b}/${c}` : `https://www.youtube.com/watch?v=${b}`; };
+// claude.ai doesn't allow players inside its pages, so there the song is a link.
+const PLAYERS = !/claude/.test(location.hostname);
+function player(s) {
+  const [a, b, c] = s.split(':'), spot = a === 's', name = spot ? 'Spotify' : 'YouTube';
+  return (PLAYERS ? `<iframe class="${spot ? 'spot' : 'tube'}" title="${name} player" src="${spot ? `https://open.spotify.com/embed/${b}/${c}` : `https://www.youtube-nocookie.com/embed/${b}?playsinline=1&rel=0`}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>` : '')
+    + `<a href="${songUrl(s)}" target="_blank" rel="noopener">${PLAYERS ? 'Open' : 'Play the song'} ${PLAYERS ? 'in' : 'on'} ${name}</a>`;
+}
+function songBox(typed = '') {
+  const box = $('#songbox'), t = typed.trim();
+  if (d.song) return box.innerHTML = `${player(d.song)}<button class="btn t" data-unsong>Remove song</button>`;
+  if (/spotify\.(link|app\.link)\//.test(t)) return box.innerHTML = `<p class="by">That short link hides the song. <a href="${esc(t.match(/https?:\/\/\S+/)?.[0] || 'https://' + t.match(/spotify\.\S+/)[0])}" target="_blank" rel="noopener">Open it</a>, then copy the link that starts with open.spotify.com.</p>`;
+  if (/https?:|www\.|\.com\/|youtu\.be/i.test(t)) return box.innerHTML = '<p class="by">That link isn\u2019t one song. Copy the link of a song on Spotify or YouTube.</p>';
+  box.innerHTML = t ? `<div class="row"><a class="btn" href="https://open.spotify.com/search/${encodeURIComponent(t)}" target="_blank" rel="noopener">Find on Spotify</a><a class="btn" href="https://www.youtube.com/results?search_query=${encodeURIComponent(t)}" target="_blank" rel="noopener">Find on YouTube</a></div><p class="by">Pick the song there, tap Share, copy its link and paste it here.</p>` : '';
+}
 
 /* ---- pieces ---- */
 const art = l => `<img src="img/${l}.jpg" alt="${LETTERS[l].name}">`;
@@ -130,8 +155,9 @@ const screens = {
       <div><p class="lab">Ink</p><div class="strip">${INKS.map(([n, c], i) => `<button class="ink" data-set="ink" data-v="${i}" ${press(i === d.ink)} aria-label="${n}"><i style="background:${c}"></i></button>`).join('')}</div></div>
       <div><p class="lab">Stamp</p><div class="strip">${order.map(i => `<button class="st" data-set="stamp" data-v="${i}" ${press(i === d.stamp)} aria-label="${STAMPS[i][1]}">${stamp(i, d.letter)}</button>`).join('')}</div></div></div>
       <div class="desk">${letterHTML(d, true)}<p class="count"></p>
+      <div class="song"><label for="song">Tuck a song in with it</label><input id="song" value="${d.song ? songUrl(d.song) : ''}" placeholder="Paste a Spotify or YouTube link, or type a song" autocomplete="off"><div id="songbox" aria-live="polite"></div></div>
       <div class="row"><button class="btn" data-go="choose">Change card</button><button class="btn k" data-seal>Seal the letter</button></div></div></div>`;
-    grow();
+    grow(); songBox();
   },
   async send() {
     if (!d.msg.trim()) return go('write');
@@ -195,7 +221,7 @@ function openLetter(l, mine) {
 }
 async function unfold(l, mine) {
   app.className = '';
-  app.innerHTML = `${letterHTML(l)}<div class="after w"><div class="row">${mine
+  app.innerHTML = `${l.song ? `<div class="song"><p class="by">${l.from ? esc(l.from) : 'They'} tucked a song in. Press play, then read.</p>${player(l.song)}</div>` : ''}${letterHTML(l)}<div class="after w"><div class="row">${mine
     ? '<button class="btn k" data-go="send">Back to your link</button>'
     : '<button class="btn k" data-reply>Write back</button>'}<button class="btn" data-again>Fold it away</button></div>${mine ? '' : logo + maker}</div>`;
   scrollTo(0, 0);
@@ -242,9 +268,10 @@ document.addEventListener('click', async e => {
     catch { $('#link').select(); say('Press and hold the link to copy it'); }
   }
   else if ('peek' in s) { scrollTo(0, 0); openLetter(d, true); }
+  else if ('unsong' in s) { d.song = ''; save(); $('#song').value = ''; songBox(); $('#song').focus(); }
   else if ('new' in s) { d = { ...fresh(), letter: d.letter }; save(); go('choose'); }
 });
-document.addEventListener('input', e => { if (e.target.id === 'find') return list(); const k = e.target.dataset.k; if (k) { d[k] = e.target.value; save(); if (k === 'msg') grow(); } });
+document.addEventListener('input', e => { if (e.target.id === 'find') return list(); if (e.target.id === 'song') { const was = d.song; d.song = findSong(e.target.value); save(); if (!was || was !== d.song) songBox(e.target.value); return; } const k = e.target.dataset.k; if (k) { d[k] = e.target.value; save(); if (k === 'msg') grow(); } });
 addEventListener('resize', grow);
 addEventListener('hashchange', route);
 document.fonts?.ready.then(grow);
